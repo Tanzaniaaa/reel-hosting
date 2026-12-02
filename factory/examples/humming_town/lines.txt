@@ -1,0 +1,24 @@
+1|am_puck|1.1|In this town, everyone hums. All day. All night. Even in their sleep.
+2|am_puck|1.1|I'm the only one who doesn't. I can't. I've never been able to.
+3|am_puck|1.1|The baker hums. The teacher hums. Even the dogs hum.
+4|am_puck|1.1|And there's only one law in this town.
+5|am_puck|0.95|Never. Stop. Humming.
+6|am_puck|1.1|Nobody would tell me why. Not even my mom.
+7|am_puck|1.1|But every night, while the town hummed in its sleep... something outside the wall hummed back.
+8|am_puck|1.05|Deep. Slow. Like something enormous was breathing.
+9|am_puck|1.1|Then one morning, the humming started to get quieter.
+10|am_puck|1.1|People were tired. Their voices were cracking. Some fell asleep standing up.
+11|am_puck|1.1|By noon, only the old mayor was still humming.
+12|am_puck|1.0|And then... he stopped too.
+13|am_puck|1.05|For the first time in my life, the town was completely silent.
+14|am_puck|1.05|And the thing outside the wall... stopped humming too.
+15|am_puck|1.1|Then the ground moved.
+16|am_puck|1.05|The hill at the end of town... opened its eye.
+17|am_puck|1.1|It wasn't a hill. It was a head. Our whole town was built on the back of a sleeping giant.
+18|am_puck|1.1|The humming was a lullaby. And now, nobody was singing it.
+19|am_puck|1.1|I couldn't hum. I'd never been able to. But I could whistle.
+20|am_puck|1.05|The eye got heavy. And slowly... it closed.
+21|am_puck|1.1|The giant started humming in its sleep again. And the whole town cheered.
+22|am_puck|1.1|Now I'm the official town whistler. Every night, I whistle the giant to sleep.
+23|am_puck|1.1|But there's one thing that still bothers me.
+24|am_puck|1.0|Giants only hum in their sleep... when they're keeping something even bigger asleep.

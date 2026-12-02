@@ -1,0 +1,21 @@
+1|am_puck|1.1|In my house, everyone smiles. All the time. Even when they cry.
+2|am_puck|1.1|Mom smiles. Dad smiles. Even my baby sister smiles in her sleep.
+3|am_puck|1.1|I'm the only one who can't. I've never smiled. Not once.
+4|am_puck|1.1|There's one rule in our house.
+5|am_puck|0.95|Never. Stop. Smiling.
+6|am_puck|1.1|And one door upstairs that we're never allowed to open.
+7|am_puck|1.1|When Dad burned his hand on the stove, he smiled. When it rained on my birthday, Mom smiled.
+8|am_puck|1.1|But mirrors were different.
+9|am_puck|1.0|In the mirror... they weren't smiling.
+10|am_puck|1.1|And every night, at three a.m., I heard something behind the locked door. Like someone... crying.
+11|am_puck|1.1|So one night, I took Dad's keys.
+12|am_puck|1.1|Behind the door was a tiny room. And the walls were covered in smiles. Hundreds of them. Hanging like masks.
+13|am_puck|1.05|And in the middle of the room sat my family. My real family. Crying.
+14|af_sarah|0.9|They took our smiles, sweetheart. And they gave them to them.
+15|am_puck|1.0|Them?
+16|am_puck|1.1|I turned around. And in the doorway stood my family. Smiling.
+17|af_bella|0.95|Time for bed, sweetie. And don't forget to smile.
+18|am_puck|1.15|I ran to the bathroom, locked the door, and looked in the mirror.
+19|am_puck|1.0|My reflection was smiling.
+20|am_puck|0.95|I wasn't.
+21|am_puck|0.95|And then... it winked at me.

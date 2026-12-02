@@ -1,0 +1,17 @@
+1|am_puck|1.1|In this train, the most dangerous person isn't the driver. It's Grandma.
+2|am_puck|1.1|Last time, I found the driver. He was me. Just... very old.
+3|am_puck|1.1|He told me to sit down. So I did. And I looked out the front window.
+4|am_puck|1.1|There were no tracks ahead of us. None. Just grass.
+5|am_onyx|0.85|There never are, kid.
+6|am_puck|1.1|Then how does a train move without tracks?
+7|am_onyx|0.85|Ask the one who's been knitting them.
+8|am_puck|1.1|Behind the seat was a tiny door. Number five hundred and one.
+9|am_puck|1.1|Inside was Grandma. Knitting faster than I'd ever seen anyone knit.
+10|am_puck|1.1|Her scarf went out the window. Down under the train. And out in front of it.
+11|am_puck|1.1|That's when I understood. The tracks... were her scarf.
+12|bf_emma|0.88|Forty years, sweetheart. And the one time I stopped knitting, the whole train stopped with me.
+13|am_puck|1.1|Then she held out her needles.
+14|bf_emma|0.88|My hands are tired, dear. Your turn.
+15|am_puck|1.1|So now, I knit. Every day. Forever. The train never stops, because I never stop.
+16|am_puck|1.05|And if you ever find a red and white scarf lying across the train tracks...
+17|am_puck|0.95|Whatever you do. Don't pull it.
