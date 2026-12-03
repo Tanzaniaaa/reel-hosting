@@ -41,5 +41,16 @@
   "twist": "the house is a TV show watched by a giant family (quiet neighbours were cancelled); the giant kid watching looks exactly like the hero and holds the remote",
   "duration_s": 91.9,
   "file": "reels/2026-12-03_tv_watches.mp4"
+ },
+ {
+  "date": "2026-12-03",
+  "slot": "18:30",
+  "slug": "arcade_never_plugged_in",
+  "premise": "an arcade machine that was never plugged in is still on, and the high score changes every night",
+  "location": "Max's Arcade (night arcade interior, rainy street outside)",
+  "rule": "Never. Beat. The high score.",
+  "twist": "kids who beat the score get pulled inside to power the machine; the last name on the list is MAX 1962: the kind owner was the first kid trapped inside, escaped by sending someone in, and his \"never\" rule is bait. He offers the hero a coin.",
+  "duration_s": 97.0,
+  "file": "reels/2026-12-03_arcade_never_plugged_in.mp4"
  }
 ]
