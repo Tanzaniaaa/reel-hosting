@@ -2,7 +2,7 @@
 Mark an idea `[USED yyyy-mm-dd]` when it's made. Each idea: the opener line → the mystery → the reveal → the second twist.
 
 ## Strange-rule towns (08:00)
-1. In this town, nobody is allowed to sleep. → at night the streetlights watch → the town is a dream someone is having → the hero wakes up, and the dreamer is him.
+1. [USED 2026-12-03] In this town, nobody is allowed to sleep. → at night the streetlights watch → the town is a dream someone is having → the hero wakes up, and the dreamer is him.
 2. In this town, it rains upwards. → puddles on the ceiling → the town hangs under a floating island → the island is someone's umbrella.
 3. In this town, everyone walks backwards. → clocks run backwards → they're living the day in rewind to undo something → the hero is the one thing they're trying to undo.
 4. In this town, nobody can say the word "no". → a stranger asks everyone a question → the stranger collects every "yes" → the hero's first "no" breaks the spell, and the stranger was the mayor.

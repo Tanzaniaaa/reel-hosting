@@ -1,5 +1,34 @@
 [
- {"date": "2026-12-01", "slug": "train_series", "premise": "a train that never stops, never open the last door", "location": "train", "twist": "the tracks are grandma's knitted scarf"},
- {"date": "2026-12-02", "slug": "humming_town", "premise": "everyone hums, the hero can't", "location": "town on a giant's back", "twist": "the giant keeps something even bigger asleep (an eye in the ground)"},
- {"date": "2026-12-02", "slug": "smiling_house", "premise": "everyone smiles, even when crying", "location": "house", "twist": "his reflection smiles and winks"}
+ {
+  "date": "2026-12-01",
+  "slug": "train_series",
+  "premise": "a train that never stops, never open the last door",
+  "location": "train",
+  "twist": "the tracks are grandma's knitted scarf"
+ },
+ {
+  "date": "2026-12-02",
+  "slug": "humming_town",
+  "premise": "everyone hums, the hero can't",
+  "location": "town on a giant's back",
+  "twist": "the giant keeps something even bigger asleep (an eye in the ground)"
+ },
+ {
+  "date": "2026-12-02",
+  "slug": "smiling_house",
+  "premise": "everyone smiles, even when crying",
+  "location": "house",
+  "twist": "his reflection smiles and winks"
+ },
+ {
+  "date": "2026-12-03",
+  "slot": "08:00",
+  "slug": "sleepless_town",
+  "premise": "nobody is allowed to sleep, never close your eyes",
+  "location": "town with watching streetlights / bedroom on the hill",
+  "rule": "Never. Close. Your eyes.",
+  "twist": "the town is the hero's dream; he wakes up and the real streetlight outside his window turns to look at him",
+  "duration_s": 96.0,
+  "file": "reels/2026-12-03_sleepless_town.mp4"
+ }
 ]
