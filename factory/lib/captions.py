@@ -1,13 +1,13 @@
 """Word-by-word captions (house style) + colour grade string.
 make_captions(highlight={'word',...}, merges=[(('five','hundred'),'500')], line_styles={'5': 'rule', '14': 'voice2'},
-              teaser='WAIT FOR THE MIRROR...', end_text='THE END', night=[('night','wink')], dusk=[])
+              teaser='WAIT FOR THE MIRROR...', end_text='THE END', night=[('night','wink')], dusk=[], look='night')
 """
 import json, re
 STYLES = {'rule': r'\c&H2020FF&\fs130', 'voice2': r'\c&HFFD8B0&\i1', 'voice3': r'\c&HB469FF&\i1', 'whisper': r'\i1\fs96\c&HDDDDDD&'}
 def ts(x):
     x = max(0, x); h = int(x//3600); m = int(x % 3600//60); s = x % 60
     return f'{h}:{m:02d}:{s:05.2f}'
-def make_captions(highlight=(), merges=(), line_styles=None, teaser=None, end_text='THE END', night=(), dusk=(),
+def make_captions(highlight=(), merges=(), line_styles=None, teaser=None, end_text='THE END', night=(), dusk=(), look=None,
                   words='words.json', timeline='timeline.json', out_ass='caps.ass', out_grade='grade.txt'):
     W = json.load(open(words)); TL = json.load(open(timeline))
     SH = {s['name']: (s['a']/30, s['b']/30) for s in TL['shots']}
@@ -59,5 +59,10 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
         parts += [f"colorbalance=rs=0.12:rm=0.08:bs=-0.08:enable='between(t,{a:.3f},{b:.3f})'"]
     e0 = end_t - 2.4
     parts.append(f"eq=eval=frame:brightness='-1.0*clip((t-{e0:.3f})/0.25,0,1)':enable='gte(t,{e0:.3f})'")
+    if look:   # cinematic post look: 'night' | 'horror' | 'warm' | 'neon' | 'day'  (bloom + vignette + grain)
+        import os, sys
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        from look import cinema_grade
+        parts.append(cinema_grade(look))
     open(out_grade, 'w').write(','.join(parts))
     return len(ev)
