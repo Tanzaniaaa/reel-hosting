@@ -16,8 +16,8 @@ Mark an idea `[USED yyyy-mm-dd]` when it's made. Each idea: the opener line → 
 ## Creepy homes (13:00)
 11. In my house, every room has a door that leads to the same room. → a ninth door appears → the room behind it is the hero's room, from tomorrow.
 12. In my house, the stairs have 13 steps at night and 12 during the day. → the extra step is warm → it's someone's back → grandpa has been "the step" for years.
-13. In my house, we never eat the last cookie. → the jar refills itself → the jar is feeding something → the hero eats the last cookie and becomes the jar.
-14. In my house, the TV watches us. → it laughs at the wrong moments → it's a window into a family watching them as a show → the hero waves, they wave back.
+13. (note: its grandma-takes-over reveal repeats train_finale; needs a new reveal) In my house, we never eat the last cookie. → the jar refills itself → the jar is feeding something → the hero eats the last cookie and becomes the jar.
+14. [USED 2026-12-03] In my house, the TV watches us. → it laughs at the wrong moments → it's a window into a family watching them as a show → the hero waves, they wave back.
 15. In my house, the fridge talks. → it knows tomorrow's news → it's from the future → it's the hero, trapped in there, older.
 16. In my house, the photos change at night. → the family in them moves closer to the frame → they're coming out → the hero's family went in long ago.
 17. In my house, Grandma knits a new sweater every day. → nobody wears them → she's knitting a person → it's finished, and it looks like the hero.

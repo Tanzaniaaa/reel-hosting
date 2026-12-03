@@ -30,5 +30,16 @@
   "twist": "the town is the hero's dream; he wakes up and the real streetlight outside his window turns to look at him",
   "duration_s": 96.0,
   "file": "reels/2026-12-03_sleepless_town.mp4"
+ },
+ {
+  "date": "2026-12-03",
+  "slot": "13:00",
+  "slug": "tv_watches",
+  "premise": "the TV watches the family and reacts like a studio audience",
+  "location": "living room / giants' living room behind the TV",
+  "rule": "Never. Be. Boring.",
+  "twist": "the house is a TV show watched by a giant family (quiet neighbours were cancelled); the giant kid watching looks exactly like the hero and holds the remote",
+  "duration_s": 91.9,
+  "file": "reels/2026-12-03_tv_watches.mp4"
  }
 ]
