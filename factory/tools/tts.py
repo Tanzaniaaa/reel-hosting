@@ -1,5 +1,5 @@
 """lines.txt (id|voice|speed|text); add +bold to a voice (e.g. am_fenrir+bold) for the series treatment (lower, fuller, compressed). -> vo/<id>.wav.
-SERIES NARRATOR = am_eric+bold 0.95 (Case Files, owner's choice 2026-12-04). Never change it.
+SERIES NARRATOR = bm_lewis 1.05, no +bold (Case Files, owner's choice 2026-12-04 evening; replaced am_eric+bold). Never change it unless the owner asks.
 Quotes: bm_george 0.9 (men), bf_emma 0.9 (women)."""
 import sys, os, soundfile as sf
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'lib'))

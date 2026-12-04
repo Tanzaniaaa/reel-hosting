@@ -32,7 +32,8 @@ The page is one documentary series: **"Case Files"** in a dark miniature-diorama
 - **Sound:** `mystery_bed()` + `doc_theme()` (the series theme, same notes every reel) + `typewriter()` on the case card and every place stamp,
   `paper()` on inserts, `pin()` on board cards, `stamp()` on the end stamp, location ambience (`wind`, rain, sea, footsteps), a `riser()` +
   soft `hit()` before key reveals, near-silence before the final question, `end_hit()`. No cheesy stings; restraint = documentary.
-- **Narrator:** `am_eric+bold` speed **0.95**, every reel (the series voice, chosen by the owner 2026-12-04: crisp, authoritative, bold treatment from lib/voicefx.py). Quotes from documents or witnesses: `bm_george 0.9` (men) or
+- **Narrator:** `bm_lewis` speed **1.05**, plain (no +bold), every reel (the series voice: deep, dark British male, chosen by the owner 2026-12-04 evening,
+  replacing am_eric+bold). bm_lewis reads slowly: keep scripts to ~190 words so the voice stays at 55–78 s. Quotes from documents or witnesses: `bm_george 0.9` (men) or
   `bf_emma 0.9` (women), always introduced ("The search report reads...", "One witness said...").
 - **Case number:** 1 + the highest `case_no` in story_log.json (first documentary reel = 1). Shown as CASE FILE #001.
 

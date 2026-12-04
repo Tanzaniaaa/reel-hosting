@@ -69,3 +69,6 @@ All lines OK or fixed. Changes applied: 01 "a masked figure" (accomplice seen in
 (Wikipedia); 15 "FCC investigated, with help from the FBI" + penalty phrased as the maximum (FCC spokesman: $100,000, one year, or both);
 19 explains the five-year statute (DOJ default, Vice/Wikipedia). Lengths: WGN ~25–30 s; WTTW 1:22 (Vice) / ~90 s (Wikipedia, WTTW) / ~2 min (Sun-Times).
 Status 2026: nobody identified or charged. Extra source: https://www.dnainfo.com/chicago/20161124/downtown/max-headroom-1987-chicago-wgn-wttw-unsolved-mystery
+
+## Re-voice (owner feedback, 2026-12-04)
+Narrator changed to bm_lewis 1.05. Lines tightened to fit 90 s; no facts added. Line 15 now "The FCC investigated, with the FBI's help." (penalty remains on the case document insert).
