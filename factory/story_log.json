@@ -85,5 +85,30 @@
   "twist": "the ringer is the grey boy in a blue cap from the previous family (photo back: 'He answered the door'); answering swaps you: the hero ends up outside in the snow, colour draining, while a boy who looks exactly like him sits in his chair at dinner and Mom says 'Don't answer the door, sweetie.' Final line to camera: 'If your doorbell rings tonight at 9:01... please. Let me in.'",
   "duration_s": 87.3,
   "file": "reels/2026-12-04_doorbell_901.mp4"
+ },
+ {
+  "date": "2026-12-04",
+  "slot": "18:30",
+  "slug": "max_headroom_intrusion",
+  "case_no": 1,
+  "title": "The Max Headroom Incident",
+  "country": "USA",
+  "category": "broadcast / internet mystery",
+  "status": "unsolved",
+  "hook": "In 1987, a masked figure hijacked two Chicago TV stations... and was never identified.",
+  "final_question": "So... who was behind the mask?",
+  "theories": [
+   "insider (current/former station employee)",
+   "Chicago 1980s hacker scene (many online claims, none proven)"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Max_Headroom_signal_hijacking",
+   "https://news.wttw.com/node/23499",
+   "https://chicago.suntimes.com/2014/11/22/18445550/27-years-ago-saturday-chicago-tv-got-hacked-in-the-max-headroom-incident",
+   "https://www.vice.com/en/article/pgay3n/headroom-hacker",
+   "https://www.mentalfloss.com/entertainment/tv/time-max-headroom-hijacked-two-networks"
+  ],
+  "duration_s": 89.7,
+  "file": "reels/2026-12-04_max_headroom_intrusion.mp4"
  }
 ]
