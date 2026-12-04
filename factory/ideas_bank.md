@@ -1,69 +1,75 @@
-# IDEAS BANK
-Mark an idea `[USED yyyy-mm-dd]` when it's made. Each idea: the opener line → the mystery → the reveal → the second twist.
+# IDEAS BANK (v2: real cases, "Case Files" series)
+Mark a case `[USED yyyy-mm-dd #case_no]` when it's made. Each line: case · place · year → the hook detail → status note.
+**Every status note is a starting point only: research and the fact-check gate decide what goes into the reel.**
+Never: cases where children are the victims, graphic murders, recent deaths of private people.
+Cases marked ⚠ need extra care (named people, families, recent events): keep the reel about the mystery, never accuse anyone.
 
-## Strange-rule towns (08:00)
-1. [USED 2026-12-03] In this town, nobody is allowed to sleep. → at night the streetlights watch → the town is a dream someone is having → the hero wakes up, and the dreamer is him.
-2. In this town, it rains upwards. → puddles on the ceiling → the town hangs under a floating island → the island is someone's umbrella.
-3. In this town, everyone walks backwards. → clocks run backwards → they're living the day in rewind to undo something → the hero is the one thing they're trying to undo.
-4. In this town, nobody can say the word "no". → a stranger asks everyone a question → the stranger collects every "yes" → the hero's first "no" breaks the spell, and the stranger was the mayor.
-5. In this town, every house has the same number: 7. → mail arrives for "house 8" → house 8 is underground → it's where the town's real people live.
-6. In this town, the sun rises at night. → the moon at noon → they're living on the far side of a giant's lamp → the giant turns it off.
-7. In this town, everyone wears a hat, always. → the wind took one hat → people without hats float away → the hero has never worn one and has always been floating, a little.
-8. In this town, shadows go to school. → the hero's shadow skips class → shadows are learning to replace people → his shadow already did.
-9. In this town, nobody has ever seen the sea. → everyone avoids the hill → over the hill the sea is just a painting → someone is still painting it.
-10. In this town, it's always 3:15. → one clock ticks → it counts down to something → the hero stops it at 0:01, and the town finally moves.
+## 08:00 · Historical mysteries, ancient secrets, lost civilizations, discoveries
+1. The Antikythera Mechanism · Greece · found 1901 → a 2,000-year-old "computer" pulled from a shipwreck → its function is now largely understood; the open questions are who built it and why nothing like it survives. Tell it honestly.
+2. The Voynich Manuscript · Europe · 15th c. → a book in an unknown script and plants nobody can identify → carbon-dated 1404–1438; still undeciphered.
+3. The Indus Script · Indus Valley (India/Pakistan) · c. 2600 BCE → thousands of seals, nobody can read a single word → undeciphered.
+4. Roopkund "Skeleton Lake" · Uttarakhand, India → hundreds of skeletons in a Himalayan lake → 2019 DNA study: groups from different eras, including Mediterranean people; how they got there is unclear.
+5. Göbekli Tepe · Turkey · c. 9500 BCE → monumental stone pillars built before farming → why hunter-gatherers built it and why it was buried.
+6. The Nazca Lines · Peru → giant figures only visible from the air → purpose debated (ritual paths, water, astronomy).
+7. The Baghdad Battery · Iraq → clay jar with copper and iron → mainstream view: storage vessel; "ancient battery" is a popular theory. Label carefully.
+8. The Lost Colony of Roanoke · USA · 1590 → a whole colony gone, one word carved on a post: CROATOAN → unsolved; recent archaeology debated.
+9. The Dancing Plague of 1518 · Strasbourg → people danced for days → causes debated (mass psychogenic illness, ergot); some figures uncertain.
+10. The Tunguska Event · Siberia · 1908 → 80 million trees flattened, no crater → most scientists: airburst of a meteoroid/comet; no fragments found.
+11. The Copper Scroll · Dead Sea, 1952 → a treasure list engraved on copper → none of the treasure found.
+12. The Sea Peoples · Mediterranean · c. 1177 BCE → raiders tied to the Bronze Age collapse → who they were is still debated.
+13. Kaspar Hauser · Nuremberg, Germany · 1828 → a teenage boy appears claiming he grew up in a dark cell → origin unknown (DNA tests contradictory).
+14. The Green Children of Woolpit · England · 12th c. → two green-skinned children → LEGEND from medieval chroniclers; label it.
+15. The Shugborough Inscription · England · 18th c. → 10 letters under a carved painting → never decoded.
+16. Mohenjo-daro's abandonment · Pakistan → a planned city with drains and baths, abandoned → causes debated (climate, rivers).
+17. The Phaistos Disc · Crete → stamped spiral of unknown symbols → undeciphered; authenticity occasionally questioned.
+18. The Codex Gigas ("Devil's Bible") · Bohemia · 13th c. → huge book, legend says written in one night → LEGEND vs. scholarship (one scribe, decades).
 
-## Creepy homes (13:00)
-11. In my house, every room has a door that leads to the same room. → a ninth door appears → the room behind it is the hero's room, from tomorrow.
-12. In my house, the stairs have 13 steps at night and 12 during the day. → the extra step is warm → it's someone's back → grandpa has been "the step" for years.
-13. (note: its grandma-takes-over reveal repeats train_finale; needs a new reveal) In my house, we never eat the last cookie. → the jar refills itself → the jar is feeding something → the hero eats the last cookie and becomes the jar.
-14. [USED 2026-12-03] In my house, the TV watches us. → it laughs at the wrong moments → it's a window into a family watching them as a show → the hero waves, they wave back.
-15. In my house, the fridge talks. → it knows tomorrow's news → it's from the future → it's the hero, trapped in there, older.
-16. In my house, the photos change at night. → the family in them moves closer to the frame → they're coming out → the hero's family went in long ago.
-17. In my house, Grandma knits a new sweater every day. → nobody wears them → she's knitting a person → it's finished, and it looks like the hero.
-18. In my house, the basement light is always on. → it must never be switched off → something down there is afraid of the dark → the hero turns it off to be kind.
+## 13:00 · Disappearances: people, ships, flights, villages, expeditions
+19. The Mary Celeste · Atlantic · 1872 → found sailing with no one aboard, cargo intact, lifeboat gone → unsolved; theories: alcohol fumes, waterspout.
+20. The Flannan Isles lighthouse keepers · Scotland · 1900 → three keepers gone, the light out → unsolved; the "dinner on the table" detail is a later embellishment: check it.
+21. Flight 19 · Atlantic · 1945 → five Navy bombers + a rescue plane vanish → official: lost and ran out of fuel; wreck never confirmed.
+22. Malaysia Airlines MH370 · Indian Ocean · 2014 ⚠ → 239 people, the plane turned back and vanished → main wreck not found; debris confirmed. Very careful: families active; no pilot accusations.
+23. Amelia Earhart · Pacific · 1937 → last radio calls, then nothing → main theories: crashed at sea / Nikumaroro castaway; unproven.
+24. The Franklin Expedition · Arctic · 1845 → two ships, 129 men vanish → ships found 2014/2016; the full story of the end is still unknown.
+25. The SS Waratah · off South Africa · 1909 → a liner with 211 people vanishes without a trace → never found.
+26. The Carroll A. Deering · North Carolina · 1921 → ghost ship run aground, crew gone, food prepared → unsolved.
+27. The Baychimo · Arctic · 1931→1969 → abandoned cargo ship seen drifting for 38 years → last sighting 1969; status unknown.
+28. Percy Fawcett · Amazon, Brazil · 1925 → explorer searching for a lost city vanishes → never found.
+29. The Yuba County Five · California · 1978 ⚠ → five men leave a basketball game and drive into the mountains → unexplained.
+30. Jim Thompson, the "Silk King" · Cameron Highlands, Malaysia · 1967 → walked into the jungle, never seen again.
+31. Lake Anjikuni village · Canada · 1930 → "a whole village vanished" → widely considered a fabricated LEGEND (RCMP found no evidence). Tell it as "the story that wasn't".
+32. Frederick Valentich · Bass Strait, Australia · 1978 → pilot reports a strange craft over the radio, then silence → plane never found.
+33. The Ourang Medan → "a ship found with the whole crew dead, faces frozen" → likely LEGEND/hoax; no registry record. Label it.
+34. Joshua Slocum · 1909 → first man to sail solo around the world vanishes at sea → never found.
 
-## Impossible jobs / places (18:00)
-19. I work at a hotel where guests never check out. → room 0 → the hotel is a waiting room for a train → the hero is the last stop.
-20. I'm the only kid in a school where the teachers are all the same man. → the principal's office → a copying machine → the hero is the original.
-21. I deliver mail to a town where nobody lives. → every letter is answered → the letters are from the hero's future self.
-22. I work at a lost-and-found where people lose their memories. → a jar with his name → he has lost something → it's his own family.
-23. I run the only shop that's open at midnight. → customers buy "time" → he sells hours of his life → his last customer is himself.
-24. I'm the night guard at a museum where statues hold their breath. → one statue breathes out → they're people turned to stone → by whoever had this job before him.
-25. I sell ice cream to a town that's always in winter. → nobody buys → the town is inside a snow globe → someone shakes it.
-26. I'm the zookeeper at a zoo with only one cage, and it's empty. → visitors stare at him → he's the exhibit.
+## 18:30 · Internet, broadcast, scientific, psychological, government mysteries, hidden places
+35. The Max Headroom signal intrusion · Chicago · 1987 → a masked figure hijacks two TV stations → hijackers never identified.
+36. UVB-76, "The Buzzer" · Russia → a shortwave station buzzing since the 1970s, sometimes reading out words → purpose officially unexplained.
+37. The Wow! Signal · Ohio, USA · 1977 → a 72-second radio burst, never repeated → hydrogen-cloud explanation proposed in 2020s; disputed.
+38. Cicada 3301 · internet · 2012–2014 → recruiting puzzles across the world → organisers never identified.
+39. The Taos Hum · New Mexico → a low hum only some people hear → unexplained; studies inconclusive.
+40. The Hessdalen Lights · Norway → floating lights in a valley since the 1930s → studied by scientists; cause unknown (ionised dust theories).
+41. The Bloop · Pacific · 1997 → an ultra-loud underwater sound → NOAA: most likely an icequake. Tell as "the monster that wasn't".
+42. The Phantom of Heilbronn · Europe · 1993–2009 → one woman's DNA at 40 crime scenes → SOLVED: contaminated cotton swabs. Psychological/forensic twist.
+43. Jatinga · Assam, India → birds fall from the sky on misty nights → explained partly (disorientation by lights + fog); the folklore is the mystery.
+44. The Toynbee Tiles · USA/South America → messages embedded in asphalt → creator partly identified by researchers; meaning still unclear.
+45. Mass hysteria at Tanganyika · Tanzania · 1962 → a laughter epidemic closes schools → mass psychogenic illness; why it spread.
+46. The Overtoun Bridge · Scotland → dogs leap from the same bridge → theories: mink scent; label.
+47. The Lead Masks case · Niterói, Brazil · 1966 ⚠ → two men found on a hill with lead eye masks and a cryptic note → unsolved.
+48. Bhangarh Fort · Rajasthan, India → India's "most haunted" fort with a sunset rule (official ASI signboard) → LEGEND; tell the real history + the legend, labelled.
+49. Kuldhara · Rajasthan, India → a village abandoned overnight in the 1800s → reasons debated (legend of a curse vs. water/taxes).
 
-## Darkest twists (21:00)
-27. In this town, everyone has a twin, except me. → twins swap at midnight → the hero's twin was the one who left.
-28. In my school, nobody ever graduates. → seniors go "upstairs" → upstairs is the first grade again → they've done it 100 times.
-29. In this village, the bell rings every time someone lies. → it never rings → everyone is a liar except the bell → the bell is lying.
-30. In this town, the river flows uphill. → it goes into the mountain → the mountain is drinking → it's alive and thirsty.
-31. In this town, nobody is allowed to turn around. → footsteps behind everyone → it's the town's own echo → the hero turns, and there's a second town.
-32. In my family, everyone was born on the same day. → a cake with no candles → they're all the same person at different ages → the baby is the hero, again.
-33. In this city, the lights go out at 9, and nobody goes outside. → stars come down to the street → the stars are eyes → the hero waves at one.
-34. In this town, nobody can hear music. → one day the hero hears a song → music is forbidden because the town is a music box → when it ends, it closes.
-35. In this town, it snows every summer. → the snow is warm → it's paper → someone is cutting out the world.
-36. In my street, every house is a copy of mine. → one house is wrong → it's the real one → his house is the copy.
-37. In this town, people get a new face every birthday. → the hero's birthday → the face shop → he chooses not to change and becomes invisible.
-38. In this town, the moon is close enough to touch. → kids climb it → it's hollow → someone lives inside, waiting for the next kid.
-39. In this town, nobody is allowed to whistle. (a link to the Humming Town giant) → the whistle wakes the bigger thing.
-40. In my house, there's a room that only appears on rainy days. → it's always a little bigger → it's eating the house → it wants the hero's room.
-
-## NEW STYLE (2026-12-03): curiosity hooks, beat every 5–8 s, original game worlds (no real game names or characters)
-Format: HOOK (first 3 s) → small reveal → bigger question → discovery → final twist → lingering ending.
-41. (18:30) "There's a level in this game that nobody was ever meant to find..." → a block-building game's map has a door at the world border → behind it, a level made of everyone's deleted builds → the builder of it is still online. Twist: his username is the hero's, created tomorrow.
-42. (21:30) "Every agent in this game is hiding the same secret..." → in an invented tactical shooter, all 12 agents blink at the same moment → they're one person, split → the hero's chosen agent stops blinking and looks at the player.
-43. (08:00) "Nobody knows why this town disappeared overnight..." → a whole town is gone, only the streetlights remain, still on → the town was moved, not destroyed: it's under the lake → the hero sees his own bedroom light switch on, underwater.
-44. (13:00) "My house has one door... and nobody remembers building it." → it's warm, it knocks back → behind it is the same house, one day older → the hero's family there is waiting for him to come home... and they don't know about the other him.
-45. (18:30) "This server has had one player online for 9 years." → the hero joins → the player builds a perfect copy of the hero's school → it's the only way he can see outside; the hero is now the only one who can leave.
-46. (21:30) "The lighthouse keepers vanished. The dinner was still warm." (inspired by the Flannan Isles legend) → three chairs, one knocked over, the clock stopped → the light was never turned off: something is using it to call ships → the hero turns it off, and every light on the coast turns toward him.
-47. (08:00) "In this town, the map changes every night... and nobody notices." → a street appears that wasn't there → the new street is built from the hero's memories → tonight, it's drawing his house... with him missing from it.
-48. (13:00) "My grandpa's attic has a window that shows a different year." → snow in July → it shows the night grandpa disappeared as a kid → the hero waves, and the boy in the window is grandpa — he's been waving back for 60 years.
-49. [USED 2026-12-03, new twist: the owner Max was the first kid trapped inside; his "never" rule is bait] (18:30) "This arcade cabinet was never plugged in." → the high score changes every night → the initials are kids from the town who 'moved away' → the newest initials are the hero's.
-50. [USED 2026-12-03, new twist: the crew is on the upside-down ship below; the hero rowed out to the reflection] (21:30) "The ship was found with no crew... and every clock set to 3:15." (inspired by ghost-ship legends) → footprints lead into the sea → the crew didn't leave; the ship did → the hero realises the ship he's standing on is the same one.
-51. (08:00) "Nobody in this school has ever seen the fourth floor." → the elevator has a button for it → floor 4 is the school, perfect and empty, waiting → the empty classroom has a name tag on one desk: the hero's.
-52. [USED 2026-12-04, new twist: answering swaps you with the boy outside; he takes your place at dinner, you ring the bell next] (13:00) "Our new house came with one rule: never answer the doorbell after 9." → it rings at 9:01 every night → the camera shows nobody, the porch light shows a shadow → the hero answers, and it's the family that lived here before... asking to come home.
-53. (18:30) "A deleted video keeps re-uploading itself." (internet-mystery style) → it's a hallway, 3 seconds longer each time → the hallway ends at a door with the hero's street number → the newest upload was filmed from inside his house.
-54. (21:30) "In this battle-royale, the storm never closes on one tiny island." → players who land there never come back → the island is the storm's eye, and something lives in it → the hero lands... and the storm starts closing around everyone else instead.
-55. [USED 2026-12-04, new twist: self-fulfilling prophecy; trying to stop the exhibit causes it; last exhibit is the museum itself with a tiny hero in the doorway] (08:00) "This town has a museum of things that haven't happened yet." → a cracked bell, a melted clock → tomorrow's exhibit is covered with a cloth → the hero lifts it: it's his beanie.
-56. (13:00) "Every mirror in my house is three seconds late... except one." → the late mirrors show the past → the fast one shows the future → in it, the hero is looking at the same mirror, terrified, pointing behind himself.
+## 21:30 · Darkest: cold cases, unexplained deaths (respectfully), legends from real events
+50. The Dyatlov Pass incident · USSR · 1959 → nine hikers left their tent in the night → 2019–2020 Russian re-investigation: avalanche (slab); disputed by some; 2021 study supports a slab-avalanche model.
+51. The Somerton Man · Adelaide, Australia · 1948 → unknown man, a scrap reading "Tamám Shud" → identified in 2022 (Carl Webb, per researchers; not officially closed). Cause of death still unknown. Status check mandatory.
+52. The Hinterkaifeck farm · Bavaria, Germany · 1922 ⚠ → footprints leading in, none out, someone lived there after → unsolved; NO gore, no depiction of victims.
+53. The Isdal Woman · Bergen, Norway · 1970 ⚠ → a woman with nine identities, labels cut from her clothes → unidentified; isotope work traced her to southern Germany.
+55. D. B. Cooper · Washington, USA · 1971 → a hijacker jumps with $200,000 and vanishes → FBI suspended the case 2016; never name suspects as guilty.
+56. The Zodiac's unsolved ciphers · USA ⚠ → the 340 cipher was solved in 2020; the identity is not. Never name suspects.
+58. The Mothman sightings · West Virginia · 1966–67 → reports then the Silver Bridge collapse → LEGEND + real tragedy; label claims.
+59. The Bell Witch · Tennessee · 1817 → LEGEND; tell what records exist vs. what grew later.
+60. The Enfield poltergeist · London · 1977 → CLAIMS; investigators split; label.
+61. The Elisa Lam case ⚠ → SKIP (recent, private victim, heavily sensationalised).
+62. The Lady Be Good · Libyan desert · 1943 → a WWII bomber found 16 years later, 440 miles inland → crew's fate traced through diaries; a mystery of navigation (respectful).
+63. The Hoia-Baciu forest · Romania → LEGENDS + reported photos; label.
+64. The Oakville Blobs · Washington · 1994 → gelatinous rain → unverified; lab claims disputed. Label.

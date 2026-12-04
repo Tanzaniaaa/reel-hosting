@@ -282,7 +282,7 @@ def cam(name, lens=24):
 def camkey(c, f, frm, to, roll=0.0):
     c.location = Vector(frm)
     q = (Vector(to) - Vector(frm)).to_track_quat('-Z', 'Y')
-    c.rotation_euler = q.to_euler()
+    c.rotation_euler = q.to_euler('XYZ', c.rotation_euler)   # compatible with the previous key: no upside-down flips between keys
     if roll: c.rotation_euler.rotate_axis('Z', roll)
     c.keyframe_insert('location', frame=f); c.keyframe_insert('rotation_euler', frame=f)
 def campath(c, a, b, frm0, to0, frm1, to1, n=6, shake=0.0, e=True):

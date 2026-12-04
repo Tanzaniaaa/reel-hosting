@@ -103,6 +103,27 @@ class Reel:
         for k in range(3):
             st = x + k*0.22; f = 330*(1 - 0.15*np.clip(t - st, 0, 0.2)/0.2); ph = 2*np.pi*np.cumsum(f)/SR
             self.sfx += self.lp(np.sin(ph) + 0.5*np.sin(2*ph), 1200)*self.env(st, 0.2, 0.01, 0.07)*g + self.bp(self.noise(), 600, 2500)*self.env(st, 0.15, 0.01, 0.05)*g*0.4
+    # ---- case-file sounds (the page's documentary signature)
+    def typewriter(self, x, n=8, g=0.12, per=0.075):
+        for k in range(n):
+            st = x + k*per + self.rng.uniform(-0.01, 0.01)
+            self.sfx += self.bp(self.noise(), 1200, 5000)*self.env(st, 0.03, 0.001, 0.008)*g + self.tone(180)*self.env(st, 0.04, 0.001, 0.01)*g*0.4
+        self.ding(x + n*per + 0.05, f=2093, g=g*0.3, d=0.3)
+    def pin(self, x, g=0.2):
+        self.sfx += self.hp(self.noise(), 2500)*self.env(x, 0.02, 0.0005, 0.004)*g + self.tone(900)*self.env(x, 0.06, 0.001, 0.015)*g*0.2
+    def paper(self, x, g=0.1, d=0.35):
+        self.sfx += self.bp(self.noise(), 2000, 7000)*self.env(x, d, 0.03, d*0.4)*(0.6 + 0.4*np.sin(2*np.pi*23*self.t))*g
+    def stamp(self, x, g=0.8):
+        self.sfx += self.lp(self.noise(), 1500)*self.env(x, 0.12, 0.001, 0.025)*g + self.tone(70)*self.env(x, 0.4, 0.001, 0.1)*g*0.6
+    def doc_theme(self, a, b, g=0.03):
+        """THE PAGE THEME: slow low piano-like figure (D minor) - same notes every reel, the series' musical signature"""
+        seq = [(62, 2), (65, 2), (69, 4), (67, 2), (65, 2), (64, 4), (62, 2), (60, 2), (62, 8)]
+        x = a; k = 0
+        while x < b:
+            n, d = seq[k % len(seq)]; f = 440*2**((n - 69 - 12)/12)
+            self.music += (self.tone(f) + 0.5*self.tone(2*f) + 0.2*self.tone(3*f))*self.env(x, 2.5, 0.004, 0.9)*g
+            x += d*0.35; k += 1
+
     def end_hit(self):
         x = self.end_hit_t; self.hit(x, 1.5, 38)
         self.sfx += self.reverb(self.lp(self.noise(), 800)*self.env(x, 0.3, 0.001, 0.05)*1.2, 1.5)

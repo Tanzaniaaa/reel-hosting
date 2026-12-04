@@ -1,118 +1,125 @@
-# REEL FACTORY PLAYBOOK
-The complete procedure for making one reel for the page. Every automated run follows this file.
-Quality bar: story pacing at least as good as `examples/smiling_house` and `examples/humming_town`, and visuals noticeably richer
-(see 3b: light, haze, particles, set dressing, depth of field, post look). Retention comes first (0b).
+# REEL FACTORY PLAYBOOK (v2: "Case Files" documentary series, from 2026-12-04)
+Every automated run follows this file. One reel = ONE real mystery, told like a premium documentary episode in 60–90 seconds.
+Owner's direction (2026-12-04, overrides everything older): real unsolved mysteries, disappearances, cold cases, historical and
+scientific mysteries, internet mysteries, psychological phenomena, legends (clearly labelled), from around the world.
+**Accuracy beats shock value. One unforgettable question at the end. One recognizable look in every reel.**
 
-## 0. Setup (each run starts in a fresh cloud session, no PC needed)
-1. `add_repo` Tanzaniaaa/reel-hosting with push access, then `git clone --depth 1 https://github.com/Tanzaniaaa/reel-hosting ~/reel-hosting`.
-   The factory is `~/reel-hosting/factory`. Export `FACTORY=~/reel-hosting/factory`.
-2. `bash $FACTORY/tools/setup_env.sh` installs Blender (bpy), Kokoro TTS + model, and the audio libraries.
-3. Work in `~/work/<slug>/` (NOT inside the repo; only the final mp4 and the text files go into the repo).
+## 0. Setup (each run starts in a fresh cloud session)
+1. `add_repo` Tanzaniaaa/reel-hosting (push), `git clone --depth 1 https://github.com/Tanzaniaaa/reel-hosting ~/reel-hosting`. `export FACTORY=~/reel-hosting/factory`.
+2. `bash $FACTORY/tools/setup_env.sh` (Blender bpy, Kokoro TTS, audio libs). Work in `~/work/<slug>/` (outside the repo).
+3. Load the research tools: ToolSearch `select:WebSearch,WebFetch`. If web search is unavailable, STOP and tell the user (never write a real case from memory alone).
 
-## 0b. THE GOAL: RETENTION BEFORE EVERYTHING (owner's direction, 2026-12-03)
-Every creative choice must answer: "Will this make viewers stay for one more second?" If not, improve it.
-We optimise for average watch time and completion rate, not just views. Keep the page's look, voice and pacing; make each reel
-more suspenseful, more beautiful and more unforgettable than the last. The viewer should feel: "What is happening?" →
-"Why did this happen?" → "I need to know the ending." → "I wasn't expecting that."
+## 1. THE SERIES IDENTITY (fixed; never changes between reels)
+The page is one documentary series: **"Case Files"** in a dark miniature-diorama world. Only the story, location, characters and era change.
+- **Look:** everything is built with `lib/identity.py` (exec after core.py and cinema.py). Reference frames: `examples/style_reference/reference.jpg`
+  and its `scene.py`. Match them: museum-model miniatures, dark night palette, moonlight + practical warm lights, fog, particles, shallow focus.
+- **Camera:** `diorama_cam()` on EVERY shot (slow eased drift + shallow tilt-shift focus, f/1.4–2.8). Slow push-ins, gentle lateral drifts,
+  crane-ups for scale, top-down inserts for evidence. No whip pans or shaky cams except one `camshake` on the biggest reveal.
+- **People:** `person()` only: muted period clothing, calm small eyes, a nose, a thin mouth; emotion comes from brows (`mood`, `set_brows`),
+  head and body language. Never cartoon grins or frowns, never sensational poses. Real people are generic respectful figures (right era,
+  clothing, number of people), never claimed likenesses. No bodies, injuries, blood or weapons in use: imply with places and objects
+  (an empty tent, footprints, a stopped clock, a chair pushed back).
+- **The mascot** (orange hoodie, green beanie) is THE INVESTIGATOR: `investigator()` in `case_room()` only. He appears in exactly two
+  beats: the THEORIES beat (at the evidence board, pinning cards with `pin()` + `red_string()`), and the FINAL QUESTION (at the desk or board,
+  turning to the camera). He is never inserted into the real events.
+- **Evidence inserts** in every reel (at least 2): `case_doc()` (typed report lines), `photo_print()`, `map_card()` with the real place name.
+- **Grade + text:** `make_captions(case=(no, title, subtitle), labels=[...], places=[...], end_stamp=..., look='case')`. Case card at the start,
+  calm 1–3 word captions, typewriter place/date stamps, FACT/THEORY chips, red stamp at the end ("UNSOLVED", "CASE OPEN", "NEVER EXPLAINED").
+- **Sound:** `mystery_bed()` + `doc_theme()` (the series theme, same notes every reel) + `typewriter()` on the case card and every place stamp,
+  `paper()` on inserts, `pin()` on board cards, `stamp()` on the end stamp, location ambience (`wind`, rain, sea, footsteps), a `riser()` +
+  soft `hit()` before key reveals, near-silence before the final question, `end_hit()`. No cheesy stings; restraint = documentary.
+- **Narrator:** `am_michael` speed **0.95**, every reel (the series voice). Quotes from documents or witnesses: `bm_george 0.9` (men) or
+  `bf_emma 0.9` (women), always introduced ("The search report reads...", "One witness said...").
+- **Case number:** 1 + the highest `case_no` in story_log.json (first documentary reel = 1). Shown as CASE FILE #001.
 
-## 1. Pick the story (2 min)
-- Read `story_log.json`. Never repeat a premise, location or twist used in the last 30 entries (check the twist's SHAPE too, e.g. "an old relative hands over an endless job" = the train finale).
-- Read `ideas_bank.md`. Take the first unused idea that fits the slot, or invent a better one in the same spirit.
-- Universes: the page is no longer only "Roblox towns". Stories can be gaming mysteries, lost levels, haunted servers, creepypasta-style
-  legends, ARGs, internet mysteries, urban legends, and real unsolved mysteries retold in the blocky style, and they can mix these.
-- **IP rule (hard):** never draw or name real games' characters, maps, logos or studios (no Valorant agents, Fortnite skins, GTA/Rockstar,
-  Minecraft mobs, Herobrine, Slender Man, Five Nights characters...), and never present invented lore as a real company's secret.
-  Instead invent our own versions that *feel* familiar: "a block-building game", "a tactical shooter with 12 agents", "an open-world
-  crime game", a made-up battle-royale island, our own server names. Public-domain legends and real historical mysteries are fine
-  (Roanoke, Mary Celeste, Dyatlov Pass, the Flannan Isles lighthouse, ghost ships...), retold kid-friendly with no real victims shown.
-- Rotation by slot: 08:00 strange-rule world (town, school, game server) · 13:00 creepy home or building · 18:30 impossible place /
-  gaming or internet mystery (lost level, deleted map, haunted server, ARG) · 21:30 the darkest twist of the day / urban legend.
-- When `insights.md` exists, lean toward what it says performed best.
+## 2. Pick the case (research-first)
+- Slot rotation (India time): **08:00** historical mysteries, ancient secrets, lost civilizations, mysterious discoveries · **13:00** disappearances
+  (people, ships, flights, villages, expeditions) · **18:30** internet / broadcast / scientific / psychological / government mysteries, hidden places ·
+  **21:30** the darkest: cold cases, unexplained deaths (respectfully), real events behind legends, paranormal claims (labelled as claims).
+- Take the first suitable unused case for the slot in `ideas_bank.md` (or a better one), never a case in story_log.json. Mix countries and continents;
+  don't repeat a country two reels in a row. Lean on `insights.md` when it exists.
+- **Suitability rules:** the story can be told completely and accurately in 60–90 s; there are good public sources; it does not require accusing an
+  identifiable living person; avoid cases where a private victim died in the last ~15 years unless extremely widely covered, and even then keep it
+  about the mystery, not the victim's suffering. No real names of uncharged suspects. Children as victims: skip.
+- **Status check (mandatory):** search whether the case has been solved, re-opened or re-explained recently (e.g. the Somerton Man was identified
+  in 2022; the Phantom of Heilbronn was contaminated swabs). If solved, either skip it or tell it honestly as "solved" with that ending.
 
-## 2. Write the script (the retention formula, followed strictly)
-**Line 1 = THE HOOK (first 3 seconds).** Not a topic introduction: an unanswered question the viewer can only resolve by staying to the end.
-  Under 12 words, concrete, slightly impossible. Patterns:
-  - "Nobody knows why this town disappeared overnight..."
-  - "This player found a room that should not exist..."
-  - "Every kid in my school is hiding the same secret..."
-  - "There's a level in this game that nobody was ever meant to find..."
-  - "My house has one door... and nobody remembers building it."
-  The "In my house… / In this town…" rule-opener is still allowed ONLY if it already contains the impossible detail
-  ("In this town, nobody has ever seen the sun.") – never a bland setup line.
-  The hook's question must be answered only near the end (the reveal), and the first frame must SHOW the mystery (not a wide establishing shot).
-**Line 2:** the hero's stake ("I'm the only one who…", "And last night, I found out why.").
-**Beat structure, a new mystery or turn every 5–8 seconds:**
-  Hook (0–3 s) → Small reveal (3–12 s, includes THE LAW in big red words when the story has a rule) → Bigger question (12–25 s) →
-  escalation beats every 5–8 s, each a NEW strange detail, never a repeat (25–50 s) → near-silence moment → Unexpected discovery /
-  the reveal that explains the hook (50–75 s, surprising but logical) → Final twist in the last 8–10 s that flips the reveal →
-  an ending line that keeps people thinking (a question, an object that shouldn't be there, a look into the camera), then THE END. No "Part 2".
-- Each line should end on a mini-cliffhanger when possible ("…and it was still warm.", "…and the door was open.").
-- Never explain too early: if a line answers a question, the same or next line must open a new one.
-- 18–26 lines, total voice 55–75 s, total reel 75–100 s (shorter is better if the story holds; never over 2:00).
-- Plain words, short sentences, a pause in "..." before every reveal word.
-- Voices: narrator **am_puck 1.1** (THE page voice, never change it). Others: am_onyx 0.85 (old or deep man), af_sarah 0.9 (warm woman), af_bella 0.95 (creepy-sweet woman), bf_emma 0.88 (grandma). No emotion effects on voices.
-- Safety: spooky, never gory. No real people. Kid-friendly creepy (like Goosebumps).
-- Teaser text (first 6 s) must promise the payoff without spoiling it ("WAIT FOR THE LAST DOOR...").
+## 3. Research (15 min, write `research.md`)
+- At least 3 independent reputable sources (official reports, court/police statements, major newspapers, encyclopedias, academic work,
+  established museums). Fetch them; don't rely on snippets. Never use a single blog/YouTube/creepypasta site as a source for a fact.
+- `research.md` sections: Summary · Timeline (dates, places, numbers) · **Facts table** (claim | label | source URL) with labels
+  CONFIRMED / OFFICIAL FINDING / WITNESS CLAIM / THEORY (+ who proposes it) / LEGEND / UNVERIFIED / DISPUTED · Theories (2–4, with the
+  strongest evidence for and against each) · Current status · Sensitivity notes (families, names, things not to show) · Sources list.
+- Pick the ONE unforgettable question the reel will end on (true, specific, still open).
 
-Files: `lines.txt` (id|voice|speed|text), `shots.json` (list of [shot_name, [line ids], pre_s, post_s]).
-Then run: `python3 $FACTORY/tools/tts.py lines.txt vo && python3 $FACTORY/tools/timeline.py shots.json`.
+## 4. Script (`lines.txt`, documentary formula, every line must add value)
+1. **Hook (0–3 s):** a verified, concrete, strange detail as an open question. No clickbait, no false promises. Show it in the first frame.
+   ("In 1959, nine hikers cut their way OUT of their own tent... into minus thirty degrees.")
+2. **Case card + setup (3–10 s):** who, where, when, in one or two lines.
+3. **Verified facts (10–35 s):** escalating, each line a new detail, each ends on a mini-cliffhanger. Attribution words built in:
+   "Investigators found...", "The search report notes...", "Records show...".
+4. **The impossible part (35–50 s):** the details nobody can explain. Witness claims are introduced as claims ("One witness claimed...").
+5. **Theories (50–70 s, case room):** 2–3 leading theories, each named as a theory, with one fact for and one problem against. Never present
+   speculation as fact; never accuse a named person.
+6. **Unresolved ending (last 8 s):** the one question, asked plainly, then silence, then the stamp. No "Part 2", no "follow for more" in the voice.
+- 16–24 lines, voice 55–78 s, reel 60–90 s. Plain, calm, intelligent sentences. "..." before reveal words. No filler, no hype adjectives
+  ("terrifying", "insane"); let the facts do it. Numbers and dates exact as in research.md.
+- Format: `id|voice|speed|text`; `shots.json` as before. Then `python3 $FACTORY/tools/tts.py lines.txt vo && python3 $FACTORY/tools/timeline.py shots.json`.
 
-## 3. Build the scene (`scene.py`)
-- Start the file with `exec(open(os.path.join(os.environ['FACTORY'],'lib','core.py')).read())`.
-  core gives: mat/box/cyl/sphere/text/empty, K (keyframe), Hero (blocky character: .head .eyes .mouth .arms .legs .walk() .shock() .smile()),
-  npc(), carriage(), face_kit(h,'smile'|'frown'|'flat', tears, wide), set_face, wink, member() pattern (see examples/smiling_house/scene.py),
-  cam/camkey/campath/camshake, vis_tree(root,a,b), localize/darken (per-room lights out), sh(name)->(a,b) frames, vf(line,frac)->frame,
-  CAM_SWITCH list, life_pass(punches=[(cam,frame)]), finish(world_col, exposure).
-- **Reuse the sets in the examples**: town and street (humming_town), house rooms, mirror world and mask room (smiling_house), train carriages and engine (train series).
-- Hero (orange hoodie, green beanie) is the page's mascot and must be the main character in every reel.
-- Every shot gets its own camera, appended to CAM_SWITCH at the shot start. Vary shot types: wide establishing → close-up → over-the-shoulder → insert → high aerial for reveals.
-- Faces must be visible in close-ups. A character faces -Y when face=0, so a camera in front of them sits at -Y.
-- Use `vis_tree` for every character that is only in some shots. **Call it after parenting any extra props to them**, or the props stay visible.
-- End with `life_pass(punches=[...reveal cams...])` then `cinema_finish(world_col, exposure)` (deeper shadows, directional key light) –
-  or `finish()` for bright daytime scenes.
+## 5. FACT-CHECK GATE (mandatory, before building the scene)
+Spawn ONE independent agent (Agent tool, general-purpose) with only: lines.txt, research.md, and this instruction: "Verify every factual claim in
+lines.txt with your own web searches (WebSearch/WebFetch). For each line: OK / WRONG / UNSUPPORTED / NEEDS LABEL (speculation or claim stated
+as fact) / SENSITIVE (accusation, victim treatment). Give corrections with sources." Fix every flagged line and re-run TTS. If a core fact cannot be
+verified, change the case. Save the agent's report into research.md.
 
-### 3b. CINEMATIC WORLDS (mandatory, `lib/cinema.py`, exec it right after core.py)
-The renderer is Workbench (fast). EEVEE does real volumetrics but costs ~40 s/frame in the cloud (~30 h per reel), so never use it.
-We fake the movie look with in-scene layers + a post look. Every location must feel like a movie set the viewer enjoys looking at:
-- **Light:** `beam()` for moonlight through windows, street-lamp cones, flashlights (`outfit(h,('flashlight',))` gives the tip to aim from),
-  light from a door crack. `glow_window()` and `neon()` for warm windows and signs (bloom in post makes them glow).
-  At night use DARK material colours (walls ~0.1, floors ~0.08) so lights and characters pop; `cinema_finish(light_dir=...)` sets the moon/sun direction.
-- **Atmosphere:** `fog_cards()` BEHIND the subject for depth haze (never between camera and face), `low_fog()` for ground mist,
-  `particles()` in every shot: dust in light shafts, rain, snow, embers, fireflies, ash.
-- **Set dressing, no empty spaces:** every frame has foreground, midground and background detail (debris, furniture, pictures, plants,
-  cables, signs, clutter, abandoned objects). Build wide sets once, then reuse them from many angles.
-- **Camera:** slow push-ins on every talking shot, dramatic reveals (pull back / crane up / whip to the thing), `dof(cam, subject, 1.4–2.8)`
-  on close-ups so the background softens, low angles for menace, high aerials for scale. Vary shot length; cut on every new beat.
-- **Characters:** the hero keeps the orange hoodie + green beanie (the mascot) but gets story accessories via `outfit()` (backpack, scarf,
-  flashlight, headphones, glasses, cap, cape, badge). Give every other character one unmistakable silhouette item and a colour of its own.
-  Faces must be expressive on every beat (shock, smile, frown, tears, wink) and visible in close-ups.
-- **Post look:** pass `look='night' | 'horror' | 'warm' | 'neon' | 'day'` to `make_captions()` – it adds bloom, vignette, film grain and the colour look to grade.txt.
+## 6. Build the scene (`scene.py`)
+- Header: exec `lib/core.py`, `lib/cinema.py`, `lib/identity.py` (in that order). Use the style_reference scene as the template.
+- Sets: the real location(s) as miniature dioramas (ground/hills/forest/rocks/sea/buildings + custom props of the real place and era),
+  the `case_room()` (for theories + ending), and the evidence inserts. Every frame has foreground, midground, background detail,
+  `particles()` (snow, rain, dust, ash), `fog_cards()` behind subjects, `low_fog()` outdoors, practical lights with `beam()` / `glow_window()`.
+- Shot plan: first frame = the mystery itself (the place / the object / the empty scene) with the case card over it. Vary: wide establishing
+  aerial → medium → close-up on a face (brows!) → top-down insert → aerial reveal. New shot on every beat (every 3–6 s).
+- `vis_tree` characters per shot (after parenting props). `life_pass(punches=[...])` (punches only on 1–2 reveals), then `id_finish()`.
 
+## 7. QUALITY GATE (mandatory)
+1. Test stills of every shot: `TIMELINE=timeline.json python3 scene.py -- 0.4 $PWD/tst/a_ 0 <NF> f1,f2,...` (one per shot; two for long shots).
+2. Grade them with `cinema_grade('case')`, tile, and LOOK. Each shot: subject framed and in focus, faces visible in close-ups, nothing blocking
+   faces, no camera inside walls, text on documents/cards readable, no empty or flat frame, no fog over faces, first frame shows the mystery,
+   **it matches reference.jpg** (same palette, same figures, same feel), nothing gory or disrespectful, period details right (clothes, vehicles).
+3. Fix and re-render until all pass (max 4 rounds). Camera tip: `camkey` in core keeps Euler angles continuous; if a shot still looks upside down,
+   check the keys.
 
-## 4. QUALITY GATE (mandatory, this is what makes it look professional)
-1. Render test stills of every shot: `TIMELINE=timeline.json python3 scene.py -- 0.4 $PWD/tst/a_ 0 <NF> f1,f2,...` (one frame in the middle of each shot).
-2. Tile them (ffmpeg hstack) and **look at them** (apply the grade to the stills too: `ffmpeg -i still.jpg -vf "$(python3 -c 'import sys;sys.path.insert(0,"$FACTORY/lib");from look import cinema_grade;print(cinema_grade("night"))')" -frames:v 1 x.png`). For every shot check: subject visible and framed, no camera inside walls or props, no object blocking the face, the rule sign readable, faces have the right expression, **no empty or flat-looking frame (add light, haze, particles or props), fog never washing out a face, the first frame shows the mystery**.
-3. Fix problems (move cameras, characters or props) and re-render until every shot passes. At most 4 rounds.
+## 8. Render, sound, captions, assemble
+- `bash $FACTORY/tools/render.sh scene.py` in the background (`nohup ... &`), poll with sleeps; never end the turn while it runs.
+- `audio.py` with `lib/audio.py` (Section 1 sound rules). Save `mix.wav`.
+- `captions.py`: `make_captions(case=('001','DYATLOV PASS','URAL MOUNTAINS, USSR · FEB 1959'), labels=[('4','8','CONFIRMED'),('15','15','WITNESS CLAIM'),
+  ('17','19','THEORY')], places=[('slope','KHOLAT SYAKHL · 1 FEB 1959')], highlight={...}, merges=[...], line_styles={'<quote id>':'voice2'},
+  teaser='DON\'T SKIP THE LAST DETAIL', end_stamp='UNSOLVED')`. Every line that is not plain confirmed fact is inside a labels range.
+- `bash $FACTORY/tools/assemble.sh <slug>.mp4`. **Then compress for hosting:** `ffmpeg -i <slug>.mp4 -c:v libx264 -preset veryfast -crf 24
+  -maxrate 3500k -bufsize 7000k -pix_fmt yuv420p -c:a copy -movflags +faststart final.mp4` (the grain makes the raw file ~500 MB; GitHub max 100 MB).
+- `bash $FACTORY/tools/contact_sheet.sh final.mp4 sheet.jpg` and LOOK at it (final check: identity, captions, chips, stamp).
 
-## 5. Render, sound, captions, assemble
-- `bash $FACTORY/tools/render.sh scene.py` (about 35–50 min; two halves in parallel; run it in the background and poll).
-- `audio.py` uses `lib/audio.py` (Reel class). Mandatory layers: `mystery_bed()` (the page's signature sound), `ticks()`, `cut_whooshes()`, a `riser()` before every reveal, `hit()` + `sting()` on reveals, scene SFX (footsteps, creaks, slams, whispers…), a recurring melodic motif (`music_box` or a hummed or whistled tune) that becomes warped near the twist, near-silence before the final twist, then `end_hit()`. Save to `mix.wav`.
-- `captions.py`: `make_captions(look='night', highlight={...key words...}, merges=[(('five','hundred'),'500')], line_styles={'<law line id>':'rule','<other voice id>':'voice2'}, teaser='WAIT FOR THE ...', end_text='THE END', night=[(shot_a, shot_b)])`.
-  The teaser is a promise about the ending ("WAIT FOR THE MIRROR...", "DON'T SKIP THE ENDING..."), shown for the first 6 s.
-- `bash $FACTORY/tools/assemble.sh <slug>.mp4`, then `bash $FACTORY/tools/contact_sheet.sh <slug>.mp4 sheet.jpg` and **look at the sheet** as the final check.
+## 9. Caption, deliver
+- `post.txt`: CAPTION = factual hook line (≤125 chars) + "Watch till the end: ..." only if true + one discussion question + a short honesty line
+  ("Based on public records. Theories are labelled as theories.") + 7–9 hashtags (#unsolvedmysteries #mystery #unsolved #documentary #history
+  #animation #casefiles + 1–2 topic tags such as #truecrime #coldcase #ancienthistory #internetmystery). Then PINNED COMMENT IDEA (the open question
+  + one detail that didn't fit), COVER FRAME IDEA, and SOURCES (the URLs).
+- Push to the repo: `reels/<date>_<slug>.mp4` (the compressed final.mp4), `reels/<date>_<slug>_post.txt`, `reels/<date>_<slug>_research.md`,
+  updated `factory/story_log.json` and `factory/ideas_bank.md`. Check the raw.githubusercontent.com URL returns 200 and the right size.
+- Buffer: org 6b1093d12f50aa0f8cc6bfa4, Instagram channel 6b1096578541f09ecb243f2e. `create_post` with `saveToDraft: true`, schedulingType automatic,
+  metadata.instagram {type:'reel', shouldShareToFeed:true, isAiGenerated:true}, assets [{video:{url:<raw url>}}], text = the CAPTION.
+  **Never publish or queue: the user approves drafts.**
+- story_log.json entry: {date, slot, slug, case_no, title, country, category, status ("unsolved"/"solved"/"disputed"), hook, final_question,
+  theories, sources, duration_s, file}. Mark the idea USED in ideas_bank.md.
+- Notify the user (PushNotification in scheduled runs): title, case number, hook, length, pinned-comment idea, "Draft ready: Buffer → Drafts → Add to Queue".
 
-## 6. Caption, deliver, post
-- `post.txt`: hook line (≤125 chars, includes "wait for/watch till the …"), a question that invites comments, 6–9 hashtags (#animation #storytime #plottwist #creepy #mystery #animatedstory #blocky #shorts #fyp + 1–2 topic tags). Also a pinned-comment idea and a cover-frame idea.
-- Upload the mp4 to the public GitHub repo `reel-hosting` (path `reels/<date>_<slug>.mp4`) and use its raw URL.
-- Buffer: organization "My organization", channel = the Instagram channel (list_channels). `create_post` with `saveToDraft: true`,
-  schedulingType automatic, metadata.instagram {type:'reel', shouldShareToFeed:true, isAiGenerated:true, firstComment:<pinned comment idea>},
-  assets [{video:{url:<raw url>}}], text = post.txt caption. **Never publish without approval: always a draft.** The user approves in Buffer ("Add to Queue").
-- Append to `factory/story_log.json`: {date, slot, slug, premise, location, rule, twist, duration_s, file} (it is pushed with the reel).
-- Send a short notification to the user: the title, the hook and "draft ready in Buffer".
-
-## 7. Weekly learning (Sunday 21:00 run only)
-- `get_aggregated_post_metrics` + `list_posts(includeMetrics)` for the last 7 days. Rank reels by views, average watch time, shares and comments.
-- Write `factory/insights.md` (commit and push it): which openers, rules, twists, lengths and slots won, and what to do more and less of next week. Update `ideas_bank.md` with 30 fresh ideas in the winning styles.
+## 10. Weekly learning (Sunday 21:30-slot run only, after the reel)
+- `get_aggregated_post_metrics` + `list_posts` (with metrics) for the last 7 days. Rank by views, average watch time, shares, saves, comments.
+- Write `factory/insights.md`: which categories, countries, hooks, lengths, slots and ending questions won; what to do more/less. Refill
+  `ideas_bank.md` to 40+ unused cases in the winning styles (each with a one-line status note). Commit and push.
 
 ## Never
-- Never reuse another creator's audio, voice or characters. Never post without the user's approval. Never skip the quality gate.
+- Never present speculation, legends or witness claims as fact. Never accuse identifiable people. Never show gore or victims' bodies.
+- Never change the series look, narrator, theme or text style. Never put the investigator inside real events.
+- Never reuse another creator's footage, audio or characters; never draw real people's likeness from photos. Never post without approval.
+- The old fictional examples (smiling_house, humming_town, train_finale) are for set-building technique only, not for story or tone.
