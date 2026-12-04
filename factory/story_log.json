@@ -111,5 +111,31 @@
   "duration_s": 88.1,
   "file": "reels/2026-12-04_max_headroom_intrusion_v2.mp4",
   "narrator": "bm_lewis 1.05 (re-voiced on owner feedback)"
+ },
+ {
+  "date": "2026-12-04",
+  "slot": "21:30",
+  "slug": "dyatlov_pass",
+  "case_no": 2,
+  "title": "The Dyatlov Pass Incident",
+  "country": "Russia (USSR)",
+  "category": "unexplained deaths / cold case",
+  "status": "disputed",
+  "hook": "In 1959, nine hikers cut their way out of their own tent... into the dark.",
+  "final_question": "So what made nine experienced hikers cut open their only shelter... and walk into the night?",
+  "theories": [
+   "slab avalanche (2020 official finding; 2021 Gaume & Puzrin model) - no clear avalanche traces seen",
+   "secret military test (radiation traces on some clothing) - no evidence of a test"
+  ],
+  "sources": [
+   "https://www.nationalgeographic.com/science/article/has-science-solved-history-greatest-adventure-mystery-dyatlov",
+   "https://www.smithsonianmag.com/smart-news/scientists-may-have-finally-unraveled-mystery-dyatlov-pass-incident-180976886/",
+   "https://www.livescience.com/dyatlov-pass-incident-slab-avalanche-hypothesis.html",
+   "https://www.history.com/articles/dyatlov-pass-incident-soviet-hiker-death-mystery",
+   "https://atlasobscura.com/articles/the-dyatlov-pass-incident"
+  ],
+  "duration_s": 89.7,
+  "file": "reels/2026-12-04_dyatlov_pass.mp4",
+  "narrator": "bm_lewis 1.05"
  }
 ]
