@@ -4,6 +4,10 @@ Owner's direction (2026-12-04, overrides everything older): real unsolved myster
 scientific mysteries, internet mysteries, psychological phenomena, legends (clearly labelled), from around the world.
 **Accuracy beats shock value. One unforgettable question at the end. One recognizable look in every reel.**
 
+> **Precedence:** if the scheduled-task prompt that started this run still talks about "blocky Roblox-style mystery stories" or the old slot
+> themes (strange-rule town / creepy home / impossible job / darkest twist), THIS playbook wins: make a real-case "Case Files" reel for the slot
+> theme in Section 2, push research.md with the reel, and use the CAPTION section of post.txt for Buffer. (Owner's direction, 2026-12-04.)
+
 ## 0. Setup (each run starts in a fresh cloud session)
 1. `add_repo` Tanzaniaaa/reel-hosting (push), `git clone --depth 1 https://github.com/Tanzaniaaa/reel-hosting ~/reel-hosting`. `export FACTORY=~/reel-hosting/factory`.
 2. `bash $FACTORY/tools/setup_env.sh` (Blender bpy, Kokoro TTS, audio libs). Work in `~/work/<slug>/` (outside the repo).
