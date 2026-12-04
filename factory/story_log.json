@@ -63,5 +63,16 @@
   "twist": "under the water floats the same ship upside down with the whole crew looking up; the captain's rule reads 'never look UP at 3:15' and the hero's rowing boat is tied to THEIR ship: he rowed out to the reflection. The camera rolls: which one is upside down?",
   "duration_s": 80.3,
   "file": "reels/2026-12-03_ghost_ship_315.mp4"
+ },
+ {
+  "date": "2026-12-04",
+  "slot": "08:00",
+  "slug": "museum_of_tomorrow",
+  "premise": "a town museum shows things that haven't happened yet; every exhibit comes true the next day; the newest one always arrives covered",
+  "location": "night museum hall with glass cases / snowy museum exterior / day town square with clock tower / gear room inside the clock",
+  "rule": "Never. Lift. The cloth.",
+  "twist": "self-fulfilling prophecy: the hero lifts the cloth (tiny clock tower broken in half), tries to stop it by jamming the clock's gears and breaks the tower himself; the museum shows what happens when someone tries to stop it. Final exhibit: the museum itself cracked in half, with a tiny him in the doorway. 'So... do I try to stop it?'",
+  "duration_s": 95.8,
+  "file": "reels/2026-12-04_museum_of_tomorrow.mp4"
  }
 ]
