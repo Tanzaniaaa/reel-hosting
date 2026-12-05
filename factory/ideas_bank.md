@@ -44,7 +44,7 @@ Cases marked ⚠ need extra care (named people, families, recent events): keep t
 
 ## 18:30 · Internet, broadcast, scientific, psychological, government mysteries, hidden places
 35. [USED 2026-12-04 #001] The Max Headroom signal intrusion · Chicago · 1987 → a masked figure hijacks two TV stations → hijackers never identified.
-36. UVB-76, "The Buzzer" · Russia → a shortwave station buzzing since the 1970s, sometimes reading out words → purpose officially unexplained.
+36. [USED 2026-12-05 #005] UVB-76, "The Buzzer" · Russia → a shortwave station buzzing since the 1970s, sometimes reading out words → purpose officially unexplained.
 37. The Wow! Signal · Ohio, USA · 1977 → a 72-second radio burst, never repeated → hydrogen-cloud explanation proposed in 2020s; disputed.
 38. Cicada 3301 · internet · 2012–2014 → recruiting puzzles across the world → organisers never identified.
 39. The Taos Hum · New Mexico → a low hum only some people hear → unexplained; studies inconclusive.

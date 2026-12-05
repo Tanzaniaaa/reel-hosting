@@ -192,5 +192,33 @@
   "duration_s": 89.8,
   "file": "reels/2026-12-05_flannan_isles.mp4",
   "narrator": "bm_lewis 1.05"
+ },
+ {
+  "date": "2026-12-05",
+  "slot": "18:30",
+  "slug": "uvb76_buzzer",
+  "case_no": 5,
+  "title": "UVB-76, The Buzzer",
+  "country": "Russia",
+  "category": "broadcast / government mystery (numbers station)",
+  "status": "unsolved",
+  "hook": "For more than forty years, a Russian radio station has broadcast one sound, day and night... a buzz.",
+  "final_question": "So who is on the other end... and what are they waiting to hear?",
+  "theories": [
+   "military command channel / channel marker (best supported) - never officially confirmed",
+   "Dead Hand doomsday switch - the buzz often goes silent with no consequence",
+   "ionospheric research - David Stupples: such signals sound nothing like the Buzzer"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/UVB-76",
+   "https://priyom.org/media/57653/the_buzzer_primer.pdf",
+   "https://meduza.io/en/feature/2024/12/17/stay-tuned",
+   "https://aa.com.tr/en/science-technology/static-silence-code-the-mystery-of-russia-s-buzzer-signal/3653289",
+   "https://www.myjoyonline.com/the-ghostly-radio-station-no-one-claims-to-run",
+   "https://www.iflscience.com/explorers-found-their-way-into-the-abandoned-uvb76-numbers-station-this-is-what-they-saw-59589"
+  ],
+  "duration_s": 85.0,
+  "file": "reels/2026-12-05_uvb76_buzzer.mp4",
+  "narrator": "bm_lewis 1.05"
  }
 ]
