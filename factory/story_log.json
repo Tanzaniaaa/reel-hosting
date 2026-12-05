@@ -137,5 +137,33 @@
   "duration_s": 89.7,
   "file": "reels/2026-12-04_dyatlov_pass.mp4",
   "narrator": "bm_lewis 1.05"
+ },
+ {
+  "date": "2026-12-05",
+  "slot": "08:00",
+  "slug": "antikythera_mechanism",
+  "case_no": 3,
+  "title": "The Antikythera Mechanism",
+  "country": "Greece",
+  "category": "historical mystery / ancient technology",
+  "status": "unsolved",
+  "hook": "In 1901, divers raised a lump of corroded bronze from an ancient shipwreck. Inside it... were gears.",
+  "final_question": "So who built a machine this far ahead of its time... and why is it the only one ever found?",
+  "theories": [
+   "Archimedes / Syracuse tradition (Cicero describes a bronze sky device by him) - nothing ties him to this one",
+   "a workshop on Rhodes (Posidonius/Hipparchus; dial names the Rhodian Halieia) - but the calendar uses Corinthian month names",
+   "2025 preprint: the gears may have jammed if old measurements are right - measurements uncertain"
+  ],
+  "sources": [
+   "https://www.smithsonianmag.com/history/decoding-antikythera-mechanism-first-computer-180953979",
+   "https://scientificamerican.com/article/an-ancient-greek-astronomical-calculation-machine-reveals-new-secrets",
+   "https://history.com/news/antikythera-mechanism-ancient-computer-secrets",
+   "https://www.livescience.com/54782-antikythera-mechanism.html",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7955085",
+   "https://arxiv.org/abs/2504.00327"
+  ],
+  "duration_s": 89.7,
+  "file": "reels/2026-12-05_antikythera_mechanism.mp4",
+  "narrator": "bm_lewis 1.05"
  }
 ]
