@@ -63,7 +63,7 @@ Cases marked ⚠ need extra care (named people, families, recent events): keep t
 50. [USED 2026-12-04 #002] The Dyatlov Pass incident · USSR · 1959 → nine hikers left their tent in the night → 2019–2020 Russian re-investigation: avalanche (slab); disputed by some; 2021 study supports a slab-avalanche model.
 51. The Somerton Man · Adelaide, Australia · 1948 → unknown man, a scrap reading "Tamám Shud" → identified in 2022 (Carl Webb, per researchers; not officially closed). Cause of death still unknown. Status check mandatory.
 52. The Hinterkaifeck farm · Bavaria, Germany · 1922 ⚠ → footprints leading in, none out, someone lived there after → unsolved; NO gore, no depiction of victims.
-53. The Isdal Woman · Bergen, Norway · 1970 ⚠ → a woman with nine identities, labels cut from her clothes → unidentified; isotope work traced her to southern Germany.
+53. [USED 2026-12-05 #006] The Isdal Woman · Bergen, Norway · 1970 ⚠ → a woman with nine identities, labels cut from her clothes → unidentified; isotope work traced her to southern Germany.
 55. D. B. Cooper · Washington, USA · 1971 → a hijacker jumps with $200,000 and vanishes → FBI suspended the case 2016; never name suspects as guilty.
 56. The Zodiac's unsolved ciphers · USA ⚠ → the 340 cipher was solved in 2020; the identity is not. Never name suspects.
 58. The Mothman sightings · West Virginia · 1966–67 → reports then the Silver Bridge collapse → LEGEND + real tragedy; label claims.

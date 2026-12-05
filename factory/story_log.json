@@ -218,7 +218,37 @@
    "https://www.iflscience.com/explorers-found-their-way-into-the-abandoned-uvb76-numbers-station-this-is-what-they-saw-59589"
   ],
   "duration_s": 85.0,
-  "file": "reels/2026-12-05_uvb76_buzzer_v2.mp4", "music": "Apprehensive at Best (Biz Baz Studio), remixed on owner request",
+  "file": "reels/2026-12-05_uvb76_buzzer_v2.mp4",
+  "music": "Apprehensive at Best (Biz Baz Studio), remixed on owner request",
+  "narrator": "bm_lewis 1.05"
+ },
+ {
+  "date": "2026-12-05",
+  "slot": "21:30",
+  "slug": "isdal_woman",
+  "case_no": 6,
+  "title": "The Isdal Woman",
+  "country": "Norway",
+  "category": "cold case / unidentified death",
+  "status": "unsolved",
+  "hook": "In 1970, a woman was found in a Norwegian valley... every label removed from her clothes.",
+  "final_question": "More than fifty years later... who was the woman from room 407?",
+  "theories": [
+   "spy - travels seem to match secret Penguin missile trials; never proven",
+   "murder - 2005 witness claim of two men in coats; bruised neck; no suspect",
+   "suicide - the official 1970 finding; does not explain the erased identity"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Isdal_Woman",
+   "https://www.mentalfloss.com/article/501142/new-evidence-emerges-isdal-woman-case-norway’s-most-famous-unsolved-murder-mystery",
+   "https://www.uib.no/en/node/121355",
+   "https://www.foxnews.com/world/norway-police-hope-new-dna-test-will-reveal-identity-of-woman-burned-to-death-nearly-50-years-ago",
+   "https://www.spectator.com.au/2018/03/who-was-the-isdal-woman-and-how-did-she-die/",
+   "https://ki.se/en/research/popular-science-and-dialogue/interviews-and-portraits/they-solve-cold-cases"
+  ],
+  "duration_s": 88.5,
+  "file": "reels/2026-12-05_isdal_woman.mp4",
+  "music": "Apprehensive at Best (Biz Baz Studio)",
   "narrator": "bm_lewis 1.05"
  }
 ]
