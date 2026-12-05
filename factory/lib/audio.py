@@ -2,7 +2,7 @@
 Usage in a reel's audio script:
     from audio import *            (with sys.path including lib/)
     A = Reel('timeline.json', 'lines.txt', 'vo')       # loads voice, writes words.json
-    A.mystery_bed(); A.ticks(); A.cut_whooshes(); A.riser(A.SH['reveal'][0] + 0.35) ...
+    A.music_track(); A.cut_whooshes(); A.riser(A.SH['reveal'][0] + 0.35) ...
     A.save('mix.wav')
 """
 import numpy as np, soundfile as sf, re, json
@@ -116,7 +116,7 @@ class Reel:
     def stamp(self, x, g=0.8):
         self.sfx += self.lp(self.noise(), 1500)*self.env(x, 0.12, 0.001, 0.025)*g + self.tone(70)*self.env(x, 0.4, 0.001, 0.1)*g*0.6
     def doc_theme(self, a, b, g=0.03):
-        """THE PAGE THEME: slow low piano-like figure (D minor) - same notes every reel, the series' musical signature"""
+        """RETIRED 2026-12-05: do not use (music_track() is the only background music)."""
         seq = [(62, 2), (65, 2), (69, 4), (67, 2), (65, 2), (64, 4), (62, 2), (60, 2), (62, 8)]
         x = a; k = 0
         while x < b:
@@ -129,8 +129,19 @@ class Reel:
         self.sfx += self.reverb(self.lp(self.noise(), 800)*self.env(x, 0.3, 0.001, 0.05)*1.2, 1.5)
 
     # ---------------- music
+    def music_track(self, path=None, start=0.0, rms=0.035, fade_in=0.8):
+        """THE SERIES MUSIC (owner's choice 2026-12-05): 'Apprehensive at Best' (Biz Baz Studio), assets/music/apprehensive_at_best.mp3.
+        The ONLY background music on every reel: replaces mystery_bed() and doc_theme(). Loudness-matched under the voice,
+        faded in, and faded out into end_hit(). start = offset into the track in seconds."""
+        import os, librosa
+        path = path or os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'assets', 'music', 'apprehensive_at_best.mp3')
+        y, _ = librosa.load(path, sr=SR, mono=True, offset=start)
+        if len(y) < self.N: y = np.concatenate([y, np.zeros(self.N - len(y))])
+        y = y[:self.N]; y = y*rms/max(1e-6, np.sqrt(np.mean(y[:SR*30]**2)))
+        e = np.clip(self.t/fade_in, 0, 1)*np.clip((self.end_hit_t + 0.4 - self.t)/1.2, 0, 1)
+        self.music += y*e
     def mystery_bed(self, g=1.0):
-        """THE HOUSE SOUND: dark shifting D-minor haze + sub drone + air. Runs under every reel."""
+        """RETIRED 2026-12-05: do not use (music_track() is the only background music)."""
         t = self.t; e = np.clip(t/1.5, 0, 1)*np.where(t < self.end_hit_t, 1, 0)*g
         sq = sum(np.sign(np.sin(2*np.pi*f*t)) + np.sign(np.sin(2*np.pi*f*1.005*t)) for f in (73.4, 87.3, 110.0, 164.8))
         lfo = 0.5 + 0.5*np.sin(2*np.pi*t/9.0)

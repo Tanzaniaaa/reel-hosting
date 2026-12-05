@@ -29,7 +29,8 @@ The page is one documentary series: **"Case Files"** in a dark miniature-diorama
 - **Evidence inserts** in every reel (at least 2): `case_doc()` (typed report lines), `photo_print()`, `map_card()` with the real place name.
 - **Grade + text:** `make_captions(case=(no, title, subtitle), labels=[...], places=[...], end_stamp=..., look='case')`. Case card at the start,
   calm 1–3 word captions, typewriter place/date stamps, FACT/THEORY chips, red stamp at the end ("UNSOLVED", "CASE OPEN", "NEVER EXPLAINED").
-- **Sound:** `mystery_bed()` + `doc_theme()` (the series theme, same notes every reel) + `typewriter()` on the case card and every place stamp,
+- **Sound:** background music = `music_track()` ONLY (the owner's track "Apprehensive at Best", Biz Baz Studio, `assets/music/apprehensive_at_best.mp3`, chosen 2026-12-05;
+  never `mystery_bed()`, `doc_theme()` or any other music) + `typewriter()` on the case card and every place stamp,
   `paper()` on inserts, `pin()` on board cards, `stamp()` on the end stamp, location ambience (`wind`, rain, sea, footsteps), a `riser()` +
   soft `hit()` before key reveals, near-silence before the final question, `end_hit()`. No cheesy stings; restraint = documentary.
 - **Narrator:** `bm_lewis` speed **1.05**, plain (no +bold), every reel (the series voice: deep, dark British male, chosen by the owner 2026-12-04 evening,
@@ -96,7 +97,7 @@ verified, change the case. Save the agent's report into research.md.
 
 ## 8. Render, sound, captions, assemble
 - `bash $FACTORY/tools/render.sh scene.py` in the background (`nohup ... &`), poll with sleeps; never end the turn while it runs.
-- `audio.py` with `lib/audio.py` (Section 1 sound rules). Save `mix.wav`.
+- `audio.py` with `lib/audio.py` (Section 1 sound rules: `A.music_track()` is the only background music). Save `mix.wav`.
 - `captions.py`: `make_captions(case=('001','DYATLOV PASS','URAL MOUNTAINS, USSR · FEB 1959'), labels=[('4','8','CONFIRMED'),('15','15','WITNESS CLAIM'),
   ('17','19','THEORY')], places=[('slope','KHOLAT SYAKHL · 1 FEB 1959')], highlight={...}, merges=[...], line_styles={'<quote id>':'voice2'},
   teaser='DON\'T SKIP THE LAST DETAIL', end_stamp='UNSOLVED')`. Every line that is not plain confirmed fact is inside a labels range.
