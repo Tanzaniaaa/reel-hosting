@@ -309,5 +309,34 @@
   "file": "reels/2026-12-06_percy_fawcett.mp4",
   "music": "Apprehensive at Best (Biz Baz Studio)",
   "narrator": "bm_lewis 1.05"
+ },
+ {
+  "date": "2026-12-06",
+  "slot": "18:30",
+  "slug": "wow_signal",
+  "case_no": 9,
+  "title": "The Wow! Signal",
+  "country": "USA",
+  "category": "scientific / broadcast mystery (SETI)",
+  "status": "unsolved",
+  "hook": "In 1977, a telescope in Ohio caught a signal from the sky... for seventy-two seconds. Then never again.",
+  "final_question": "So what spoke from Sagittarius for seventy-two seconds? And why... only once?",
+  "theories": [
+   "human interference - but 1420 MHz is a protected band",
+   "an alien message - but it never repeated",
+   "a hydrogen cloud flashing like a natural maser after a burst (Mendez et al. 2024) - no source identified"
+  ],
+  "sources": [
+   "https://www.nationalgeographic.com/science/article/wow-radio-signal-aliens-mystery",
+   "https://www.history.com/this-day-in-history/august-15/wow-signal-detected",
+   "https://academics.uccs.edu/rtirado/PES_1100/wow.pdf",
+   "https://bigear.org/Wow30th/wow30th.htm",
+   "https://phl.upr.edu/wow/summary",
+   "https://arxiv.org/html/2508.10657v1"
+  ],
+  "duration_s": 88.9,
+  "file": "reels/2026-12-06_wow_signal.mp4",
+  "music": "Apprehensive at Best (Biz Baz Studio)",
+  "narrator": "bm_lewis 1.05"
  }
 ]
