@@ -250,5 +250,35 @@
   "file": "reels/2026-12-05_isdal_woman.mp4",
   "music": "Apprehensive at Best (Biz Baz Studio)",
   "narrator": "bm_lewis 1.05"
+ },
+ {
+  "date": "2026-12-06",
+  "slot": "08:00",
+  "slug": "voynich_manuscript",
+  "case_no": 7,
+  "title": "The Voynich Manuscript",
+  "country": "Central Europe (held at Yale, USA; bought in Italy 1912)",
+  "category": "historical mystery / undeciphered manuscript",
+  "status": "unsolved",
+  "hook": "This book is over two hundred pages long... and no one has ever read a word of its script.",
+  "final_question": "So is it a message nobody can read... or the most beautiful lie ever written?",
+  "theories": [
+   "invented or lost language - word patterns behave like a language; no relative found",
+   "cipher - 2025 Naibbe cipher (cards + dice) mimics some patterns; no plaintext, author doubts it's the method",
+   "hoax to sell to a rich collector - repetitive words; but language-like structure hard to fake by hand"
+  ],
+  "sources": [
+   "https://pre1600ms.beinecke.library.yale.edu/docs/pre1600.ms408.HTM",
+   "https://beinecke.library.yale.edu/collections/highlights/voynich-manuscript",
+   "https://www.britannica.com/print/article/2059077",
+   "https://www.sciencedaily.com/releases/2011/02/110210153016.htm",
+   "https://www.history.com/articles/voynich-manuscript-mystery",
+   "https://www.livescience.com/archaeology/mysterious-voynich-manuscript-may-be-a-cipher-a-new-study-suggests",
+   "https://www.theartnewspaper.com/2026/01/07/can-a-new-cipher-help-to-explain-the-mysterious-voynich-manuscript"
+  ],
+  "duration_s": 89.3,
+  "file": "reels/2026-12-06_voynich_manuscript.mp4",
+  "music": "Apprehensive at Best (Biz Baz Studio)",
+  "narrator": "bm_lewis 1.05"
  }
 ]
