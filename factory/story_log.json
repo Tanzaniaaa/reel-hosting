@@ -338,5 +338,33 @@
   "file": "reels/2026-12-06_wow_signal.mp4",
   "music": "Apprehensive at Best (Biz Baz Studio)",
   "narrator": "bm_lewis 1.05"
+ },
+ {
+  "date": "2026-12-06",
+  "slot": "21:30",
+  "slug": "somerton_man",
+  "case_no": 10,
+  "title": "The Somerton Man (Tamám Shud case)",
+  "country": "Australia",
+  "category": "cold case / unidentified death",
+  "status": "unsolved",
+  "hook": "In 1948, a man was found dead on a beach in Australia. Hidden in his clothes, two words: \"Tamam Shud.\" It is finished.",
+  "final_question": "So if he was Carl Webb... why did he come to that beach... carrying the words, \"it is finished\"?",
+  "theories": [
+   "Cold War spy - no evidence has ever supported it",
+   "suicide by poison - favoured by Abbott & Fitzpatrick; no poison found",
+   "murder - no signs of violence, no suspect"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Somerton_Man",
+   "https://www.smithsonianmag.com/history/the-enduring-mystery-somerton-man-one-of-australias-most-puzzling-cold-cases-50795611/",
+   "https://www.smithsonianmag.com/smart-news/have-scholars-finally-identified-the-mysterious-somerton-man-180980540/",
+   "https://www.abc.net.au/news/2026-07-06/sa-police-report-coroner-into-somerton-man-case-very-soon/106869302",
+   "https://www.indailysa.com.au/news/archive/2022/07/27/somerton-mans-identity-revealed-professor-says"
+  ],
+  "duration_s": 90.3,
+  "file": "reels/2026-12-06_somerton_man.mp4",
+  "music": "Apprehensive at Best (Biz Baz Studio)",
+  "narrator": "bm_lewis 1.05"
  }
 ]

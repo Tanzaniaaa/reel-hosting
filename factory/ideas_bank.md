@@ -24,6 +24,13 @@ Cases marked ⚠ need extra care (named people, families, recent events): keep t
 17. The Phaistos Disc · Crete → stamped spiral of unknown symbols → undeciphered; authenticity occasionally questioned.
 18. The Codex Gigas ("Devil's Bible") · Bohemia · 13th c. → huge book, legend says written in one night → LEGEND vs. scholarship (one scribe, decades).
 
+65. The Rongorongo tablets · Easter Island → about two dozen wooden tablets of glyphs nobody can read → undeciphered; few surviving objects.
+66. The Lycurgus Cup · Rome, 4th c. → a glass cup that changes colour in light → explained (nanoparticles of gold/silver) 1990s; how Romans did it on purpose is debated. "Solved" episode.
+67. The Nebra Sky Disc · Germany, found 1999 → oldest known depiction of the sky → authenticity confirmed in court; purpose and dating debated.
+68. The Iron Pillar of Delhi · India → 1,600-year-old iron pillar that barely rusts → largely explained (phosphorus-rich iron, protective film); tell as a science story.
+69. The Saqqara Bird · Egypt → a wooden "bird" that looks like a glider → mainstream: a toy or weathervane; label theories.
+70. The Mask of Agamemnon · Mycenae, Greece → the famous gold mask may be centuries older than Agamemnon, and some scholars question parts of its discovery story → DISPUTED; label.
+
 ## 13:00 · Disappearances: people, ships, flights, villages, expeditions
 19. [SKIPPED 2026-12-05: a 2-year-old child was among the missing; playbook rule 'children as victims: skip'] The Mary Celeste · Atlantic · 1872 → found sailing with no one aboard, cargo intact, lifeboat gone → unsolved; theories: alcohol fumes, waterspout.
 20. [USED 2026-12-05 #004] The Flannan Isles lighthouse keepers · Scotland · 1900 → three keepers gone, the light out → unsolved; the "dinner on the table" detail is a later embellishment: check it.
@@ -61,7 +68,7 @@ Cases marked ⚠ need extra care (named people, families, recent events): keep t
 
 ## 21:30 · Darkest: cold cases, unexplained deaths (respectfully), legends from real events
 50. [USED 2026-12-04 #002] The Dyatlov Pass incident · USSR · 1959 → nine hikers left their tent in the night → 2019–2020 Russian re-investigation: avalanche (slab); disputed by some; 2021 study supports a slab-avalanche model.
-51. The Somerton Man · Adelaide, Australia · 1948 → unknown man, a scrap reading "Tamám Shud" → identified in 2022 (Carl Webb, per researchers; not officially closed). Cause of death still unknown. Status check mandatory.
+51. [USED 2026-12-06 #010] The Somerton Man · Adelaide, Australia · 1948 → unknown man, a scrap reading "Tamám Shud" → identified in 2022 (Carl Webb, per researchers; not officially closed). Cause of death still unknown. Status check mandatory.
 52. The Hinterkaifeck farm · Bavaria, Germany · 1922 ⚠ → footprints leading in, none out, someone lived there after → unsolved; NO gore, no depiction of victims.
 53. [USED 2026-12-05 #006] The Isdal Woman · Bergen, Norway · 1970 ⚠ → a woman with nine identities, labels cut from her clothes → unidentified; isotope work traced her to southern Germany.
 55. D. B. Cooper · Washington, USA · 1971 → a hijacker jumps with $200,000 and vanishes → FBI suspended the case 2016; never name suspects as guilty.
@@ -73,3 +80,12 @@ Cases marked ⚠ need extra care (named people, families, recent events): keep t
 62. The Lady Be Good · Libyan desert · 1943 → a WWII bomber found 16 years later, 440 miles inland → crew's fate traced through diaries; a mystery of navigation (respectful).
 63. The Hoia-Baciu forest · Romania → LEGENDS + reported photos; label.
 64. The Oakville Blobs · Washington · 1994 → gelatinous rain → unverified; lab claims disputed. Label.
+71. The Lady of the Dunes · Provincetown, USA · 1974 ⚠ → unidentified for 48 years, IDENTIFIED 2022 (FBI); killing unsolved, no suspect named. Status-check; likely too violent: skip unless told as the identification story.
+74. The Vanishing of the Bennington Triangle hikers · Vermont 1945-50 → several people vanished; some cases poorly documented: label.
+76. The Kecksburg UFO incident · Pennsylvania 1965 → a fireball and an acorn-shaped object claim → official: meteor; WITNESS CLAIMS; label.
+78. The Mary Rogers / Edgar Allan Poe case · New York 1841 → a real death that Poe fictionalised → unsolved; respectful.
+79. The Death of Edgar Allan Poe · Baltimore 1849 → found delirious in someone else's clothes, repeated a name "Reynolds" → cause unknown; theories labelled.
+80. The Bellamy Brothers' "Moving Coffins of Barbados" (Chase Vault) · 1812-1820 → coffins found moved in a sealed vault → LEGEND/accounts; label.
+81. The MV Joyita · South Pacific · 1955 → a ship found adrift, 25 people gone → unsolved; check passenger list (skip if children).
+82. The Lost Cosmonauts rumours · USSR → LEGEND (no evidence); "the story that wasn't".
+
