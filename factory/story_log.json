@@ -280,5 +280,34 @@
   "file": "reels/2026-12-06_voynich_manuscript.mp4",
   "music": "Apprehensive at Best (Biz Baz Studio)",
   "narrator": "bm_lewis 1.05"
+ },
+ {
+  "date": "2026-12-06",
+  "slot": "13:00",
+  "slug": "percy_fawcett",
+  "case_no": 8,
+  "title": "Percy Fawcett and the Lost City of Z",
+  "country": "Brazil (British explorer)",
+  "category": "disappearance / expedition",
+  "status": "unsolved",
+  "hook": "In 1925, three men walked into the Amazon to find a lost city... and never came back.",
+  "final_question": "So what happened... after Dead Horse Camp?",
+  "theories": [
+   "killed by people they met - Kalapalo deny it and say hostile people further east were to blame; no remains confirmed",
+   "hunger and disease - Jack and Rimell lame and ill when last seen; but Fawcett had survived the jungle for ~20 years",
+   "vanished on purpose to found a commune - fringe; no evidence"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Percy_Fawcett",
+   "https://www.nationalgeographic.com/history/article/percy-fawcett-search-lost-city-of-z",
+   "https://www.history.com/articles/explorer-percy-fawcett-disappears-in-the-amazon",
+   "https://therai.org.uk/archives-and-manuscripts/archive-contents/fawcett-papers-a69/",
+   "https://www.npr.org/2008/08/30/94104997/urban-villages-counter-ancient-amazon-theory",
+   "https://www.historyhit.com/facts-about-percy-fawcett-and-the-lost-city-of-z/"
+  ],
+  "duration_s": 89.0,
+  "file": "reels/2026-12-06_percy_fawcett.mp4",
+  "music": "Apprehensive at Best (Biz Baz Studio)",
+  "narrator": "bm_lewis 1.05"
  }
 ]
