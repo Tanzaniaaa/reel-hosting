@@ -454,5 +454,34 @@
   "file": "reels/2026-12-07_cicada3301.mp4",
   "music": "Apprehensive at Best (Biz Baz Studio)",
   "narrator": "bm_lewis 1.05"
+ },
+ {
+  "date": "2026-12-07",
+  "slot": "21:30",
+  "slug": "db_cooper",
+  "case_no": 14,
+  "title": "D. B. Cooper (Flight 305 hijacking)",
+  "country": "USA",
+  "category": "cold case / unsolved hijacking",
+  "status": "unsolved",
+  "hook": "In 1971, a hijacker jumped from a plane, at night, with two hundred thousand dollars... and vanished.",
+  "final_question": "So... did Dan Cooper survive the jump?",
+  "theories": [
+   "died in the jump (FBI agent Larry Carr: loafers, trench coat, night, rain)",
+   "survived and disappeared (no body ever found)",
+   "aerospace insider (pure titanium particles on the tie; possible link, unproven)"
+  ],
+  "sources": [
+   "https://www.fbi.gov/news/stories/2006/november/dbcooper_112406",
+   "https://en.wikipedia.org/wiki/D._B._Cooper",
+   "https://www.history.com/articles/who-was-d-b-cooper",
+   "https://www.historylink.org/file/1997",
+   "https://www.fbi.gov/seattle/press-releases/2016/update-on-investigation-of-1971-hijacking-by-d.b.-cooper",
+   "https://www.yahoo.com/news/us/articles/d-b-cooper-pulled-off-215139686.html"
+  ],
+  "duration_s": 85.4,
+  "file": "reels/2026-12-07_db_cooper.mp4",
+  "music": "Apprehensive at Best (Biz Baz Studio)",
+  "narrator": "bm_lewis 1.05"
  }
 ]
