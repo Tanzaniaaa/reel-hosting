@@ -366,5 +366,36 @@
   "file": "reels/2026-12-06_somerton_man.mp4",
   "music": "Apprehensive at Best (Biz Baz Studio)",
   "narrator": "bm_lewis 1.05"
+ },
+ {
+  "date": "2026-12-07",
+  "slot": "08:00",
+  "slug": "indus_script",
+  "case_no": 11,
+  "title": "The Indus Script",
+  "country": "Pakistan / India",
+  "category": "historical mystery / undeciphered script",
+  "status": "unsolved",
+  "hook": "Over four thousand years ago, a civilisation left signs on thousands of tiny seals... and nobody can read them.",
+  "final_question": "So... is it a language? Or just symbols?",
+  "theories": [
+   "early Dravidian language (related to Tamil) - favoured by many scholars, unproven",
+   "language related to Sanskrit - minority view, contested",
+   "not writing at all, emblems (Farmer, Sproat, Witzel 2004) - countered by Rao et al. 2009 entropy study, itself disputed",
+   "AI-assisted decipherment claim, Nov 2026 - not peer-reviewed, experts unconvinced"
+  ],
+  "sources": [
+   "https://www.livescience.com/archaeology/will-the-indus-valley-script-ever-be-deciphered",
+   "https://discovermagazine.com/planet-earth/why-we-still-cant-read-the-writing-of-the-ancient-indus-civilization",
+   "https://www.worldhistory.org/Indus_Script/",
+   "https://www.harappa.com/blog/dholavira-and-its-mysterious-sign-board",
+   "https://www.business-standard.com/india-news/cm-stalin-announces-1-million-prize-for-decoding-indus-valley-script-125010500330_1.html",
+   "https://www.washington.edu/news/2009/04/23/indus-script-encodes-language-reveals-new-study-of-ancient-symbols/",
+   "https://www.nationalgeographic.com/history/article/indus-script-ai-debate"
+  ],
+  "duration_s": 84.4,
+  "file": "reels/2026-12-07_indus_script.mp4",
+  "music": "Apprehensive at Best (Biz Baz Studio)",
+  "narrator": "bm_lewis 1.05"
  }
 ]
