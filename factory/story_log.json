@@ -426,5 +426,33 @@
   "file": "reels/2026-12-07_silk_king.mp4",
   "music": "Apprehensive at Best (Biz Baz Studio)",
   "narrator": "bm_lewis 1.05"
+ },
+ {
+  "date": "2026-12-07",
+  "slot": "18:30",
+  "slug": "cicada3301",
+  "case_no": 13,
+  "title": "Cicada 3301",
+  "country": "Internet (worldwide; posters in Poland, France, South Korea, USA, Australia)",
+  "category": "internet mystery",
+  "status": "unsolved",
+  "hook": "In 2012, a message appeared online, signed with one number... 3301. 'Hello. We are looking for highly intelligent individuals.'",
+  "final_question": "A few were chosen. So who... was choosing them?",
+  "theories": [
+   "intelligence-agency recruitment (CIA recruiting chief told Rolling Stone 'it's definitely not us')",
+   "privacy/cypherpunk group (one winner's account of questions on online freedom)",
+   "alternate-reality game / art project (no one has tried to monetise it)"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cicada_3301",
+   "https://www.npr.org/2014/01/05/259959632/the-internets-cicada-a-mystery-without-an-answer",
+   "https://davidkushner.com/article/cicada-solving-the-webs-deepest-mystery/",
+   "https://www.businessinsider.in/After-over-a-year-of-silence-a-mysterious-online-puzzle-has-returned-with-a-cryptic-tweet/articleshow/50570110.cms",
+   "https://www.slashgear.com/1428322/strange-history-cicada-3301/"
+  ],
+  "duration_s": 80.3,
+  "file": "reels/2026-12-07_cicada3301.mp4",
+  "music": "Apprehensive at Best (Biz Baz Studio)",
+  "narrator": "bm_lewis 1.05"
  }
 ]
