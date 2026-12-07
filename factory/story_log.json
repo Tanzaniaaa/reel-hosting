@@ -397,5 +397,34 @@
   "file": "reels/2026-12-07_indus_script.mp4",
   "music": "Apprehensive at Best (Biz Baz Studio)",
   "narrator": "bm_lewis 1.05"
+ },
+ {
+  "date": "2026-12-07",
+  "slot": "13:00",
+  "slug": "silk_king",
+  "case_no": 12,
+  "title": "The Disappearance of Jim Thompson, the Silk King",
+  "country": "Malaysia (American businessman from Thailand)",
+  "category": "disappearance",
+  "status": "unsolved",
+  "hook": "In 1967, over five hundred searchers combed a Malaysian jungle for one man... and found no trace.",
+  "final_question": "So... did the Silk King get lost? Or was he taken?",
+  "theories": [
+   "lost / fell in the forest (officials' 1967 view)",
+   "taken and killed by communist guerrillas (2017 documentary 'Who Killed Jim Thompson', second-hand, uncorroborated)",
+   "intelligence past / business rivals (no evidence)"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Disappearance_of_Jim_Thompson",
+   "https://thailandjourney.bangkokpost.com/timeline/1967/thompson-vanishes-in-jungles-of-malaysia",
+   "https://fmtv5.freemalaysiatoday.com/category/leisure/2022/04/09/gone-in-cameron-highlands-the-mystery-of-jim-thompson",
+   "https://amp.scmp.com/news/asia/southeast-asia/article/2116392/jim-thompson-mystery-finally-solved-filmmakers-claim",
+   "https://thecoldfile.com/articles/1967-jim-thompson/",
+   "https://content.time.com/time/subscriber/article/0,33009,899490,00.html"
+  ],
+  "duration_s": 83.7,
+  "file": "reels/2026-12-07_silk_king.mp4",
+  "music": "Apprehensive at Best (Biz Baz Studio)",
+  "narrator": "bm_lewis 1.05"
  }
 ]

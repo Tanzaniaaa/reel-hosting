@@ -43,7 +43,7 @@ Cases marked ⚠ need extra care (named people, families, recent events): keep t
 27. The Baychimo · Arctic · 1931→1969 → abandoned cargo ship seen drifting for 38 years → last sighting 1969; status unknown.
 28. [USED 2026-12-06 #008] Percy Fawcett · Amazon, Brazil · 1925 → explorer searching for a lost city vanishes → never found.
 29. The Yuba County Five · California · 1978 ⚠ → five men leave a basketball game and drive into the mountains → unexplained.
-30. Jim Thompson, the "Silk King" · Cameron Highlands, Malaysia · 1967 → walked into the jungle, never seen again.
+30. [USED 2026-12-07 #012] Jim Thompson, the "Silk King" · Cameron Highlands, Malaysia · 1967 → walked into the jungle, never seen again.
 31. Lake Anjikuni village · Canada · 1930 → "a whole village vanished" → widely considered a fabricated LEGEND (RCMP found no evidence). Tell it as "the story that wasn't".
 32. Frederick Valentich · Bass Strait, Australia · 1978 → pilot reports a strange craft over the radio, then silence → plane never found.
 33. The Ourang Medan → "a ship found with the whole crew dead, faces frozen" → likely LEGEND/hoax; no registry record. Label it.
