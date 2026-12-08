@@ -34,7 +34,7 @@ Cases marked ⚠ need extra care (named people, families, recent events): keep t
 ## 13:00 · Disappearances: people, ships, flights, villages, expeditions
 19. [SKIPPED 2026-12-05: a 2-year-old child was among the missing; playbook rule 'children as victims: skip'] The Mary Celeste · Atlantic · 1872 → found sailing with no one aboard, cargo intact, lifeboat gone → unsolved; theories: alcohol fumes, waterspout.
 20. [USED 2026-12-05 #004] The Flannan Isles lighthouse keepers · Scotland · 1900 → three keepers gone, the light out → unsolved; the "dinner on the table" detail is a later embellishment: check it.
-21. Flight 19 · Atlantic · 1945 → five Navy bombers + a rescue plane vanish → official: lost and ran out of fuel; wreck never confirmed.
+21. [USED 2026-12-08 #016] Flight 19 · Atlantic · 1945 → five Navy bombers + a rescue plane vanish → official: lost and ran out of fuel; wreck never confirmed.
 22. Malaysia Airlines MH370 · Indian Ocean · 2014 ⚠ → 239 people, the plane turned back and vanished → main wreck not found; debris confirmed. Very careful: families active; no pilot accusations.
 23. Amelia Earhart · Pacific · 1937 → last radio calls, then nothing → main theories: crashed at sea / Nikumaroro castaway; unproven.
 24. The Franklin Expedition · Arctic · 1845 → two ships, 129 men vanish → ships found 2014/2016; the full story of the end is still unknown.

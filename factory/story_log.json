@@ -511,5 +511,33 @@
   "file": "reels/2026-12-08_copper_scroll.mp4",
   "music": "Apprehensive at Best (Biz Baz Studio)",
   "narrator": "bm_lewis 1.05"
+ },
+ {
+  "date": "2026-12-08",
+  "slot": "13:00",
+  "slug": "flight19",
+  "case_no": 16,
+  "title": "Flight 19",
+  "country": "USA (Atlantic, off Florida)",
+  "category": "disappearance / aircraft",
+  "status": "unsolved",
+  "hook": "In 1945, five Navy bombers vanished off Florida... and so did the plane sent to find them.",
+  "final_question": "So where... is Flight 19?",
+  "theories": [
+   "lost and out of fuel, ditched in a rough night sea (mainstream; Navy board) - against: no wreckage confirmed",
+   "PBM Mariner lost to a fuel-vapour fire/explosion (board questioning; tanker saw flames) - never proven",
+   "Bermuda Triangle (LEGEND: name coined 1964 by Vincent Gaddis; no evidence)"
+  ],
+  "sources": [
+   "https://history.navy.mil/about-us/leadership/director/directors-corner/h-grams/h-gram-057/h-057-4.html",
+   "https://prologue.blogs.archives.gov/?p=26903",
+   "https://www.smithsonianmag.com/history/how-the-disappearance-of-flight-19-a-navy-squadron-lost-in-1945-fueled-the-legend-of-the-bermuda-triangle-180987759/",
+   "https://www.history.com/articles/the-mysterious-disappearance-of-flight-19",
+   "https://www.upi.com/Archives/1991/06/04/Lost-Squadron-remains-lost/4646676008000/"
+  ],
+  "duration_s": 87.3,
+  "file": "reels/2026-12-08_flight19.mp4",
+  "music": "Apprehensive at Best (Biz Baz Studio)",
+  "narrator": "bm_lewis 1.05"
  }
 ]
