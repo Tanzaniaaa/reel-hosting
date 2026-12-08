@@ -483,5 +483,33 @@
   "file": "reels/2026-12-07_db_cooper.mp4",
   "music": "Apprehensive at Best (Biz Baz Studio)",
   "narrator": "bm_lewis 1.05"
+ },
+ {
+  "date": "2026-12-08",
+  "slot": "08:00",
+  "slug": "copper_scroll",
+  "case_no": 15,
+  "title": "The Copper Scroll",
+  "country": "Jordan / Dead Sea region (found at Qumran; held in Amman)",
+  "category": "historical mystery / lost treasure list",
+  "status": "unsolved",
+  "hook": "Two thousand years ago, someone wrote a treasure list... on copper. Sixty-four hiding places. None of it ever found.",
+  "final_question": "So... treasure? Or fiction?",
+  "theories": [
+   "Second Temple treasure hidden before 70 CE - against: Josephus says Rome took the Temple treasure",
+   "secret financial record of the Bar Kokhba revolt, vague on purpose (Shimon Gibson, Eretz-Israel 36, 2025/26)",
+   "fiction / folklore (Milik initially)"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Copper_Scroll",
+   "https://dornsife.usc.edu/wsrp/copper-scroll/",
+   "https://www.historyhit.com/the-copper-scroll-decoding-historys-most-elusive-treasure-map/",
+   "https://www.biblicalarchaeology.org/daily/biblical-artifacts/dead-sea-scrolls/dating-the-copper-scroll/",
+   "https://arkeonews.net/mysterious-dead-sea-copper-scroll-may-hide-the-financial-secrets-of-a-failed-jewish-revolt/"
+  ],
+  "duration_s": 79.1,
+  "file": "reels/2026-12-08_copper_scroll.mp4",
+  "music": "Apprehensive at Best (Biz Baz Studio)",
+  "narrator": "bm_lewis 1.05"
  }
 ]

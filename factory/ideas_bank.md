@@ -15,7 +15,7 @@ Cases marked ⚠ need extra care (named people, families, recent events): keep t
 8. The Lost Colony of Roanoke · USA · 1590 → a whole colony gone, one word carved on a post: CROATOAN → unsolved; recent archaeology debated.
 9. The Dancing Plague of 1518 · Strasbourg → people danced for days → causes debated (mass psychogenic illness, ergot); some figures uncertain.
 10. The Tunguska Event · Siberia · 1908 → 80 million trees flattened, no crater → most scientists: airburst of a meteoroid/comet; no fragments found.
-11. The Copper Scroll · Dead Sea, 1952 → a treasure list engraved on copper → none of the treasure found.
+11. [USED 2026-12-08 #015] The Copper Scroll · Dead Sea, 1952 → a treasure list engraved on copper → none of the treasure found.
 12. The Sea Peoples · Mediterranean · c. 1177 BCE → raiders tied to the Bronze Age collapse → who they were is still debated.
 13. Kaspar Hauser · Nuremberg, Germany · 1828 → a teenage boy appears claiming he grew up in a dark cell → origin unknown (DNA tests contradictory).
 14. The Green Children of Woolpit · England · 12th c. → two green-skinned children → LEGEND from medieval chroniclers; label it.
