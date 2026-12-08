@@ -539,5 +539,33 @@
   "file": "reels/2026-12-08_flight19.mp4",
   "music": "Apprehensive at Best (Biz Baz Studio)",
   "narrator": "bm_lewis 1.05"
+ },
+ {
+  "date": "2026-12-08",
+  "slot": "18:30",
+  "slug": "hessdalen",
+  "case_no": 17,
+  "title": "The Hessdalen Lights",
+  "country": "Norway",
+  "category": "scientific mystery / unexplained lights",
+  "status": "unsolved",
+  "hook": "In one Norwegian valley, researchers' radar clocked one glowing light... at up to thirty thousand kilometres an hour.",
+  "final_question": "So what... is lighting up the sky over Hessdalen?",
+  "theories": [
+   "natural geological battery (Monari 2014; zinc/iron rock vs copper rock, river as electrolyte) - never proven",
+   "dusty plasma charged by radon decay (2010) - unproven",
+   "piezoelectricity from quartz under strain - critics (Paiva & Taft 2011) say it can't explain the shapes"
+  ],
+  "sources": [
+   "https://old.hessdalen.org/reports/ProjectHessdalen-story-April2002.pdf",
+   "https://presentations.copernicus.org/EGU2011/EGU2011-9137_presentation.pdf",
+   "https://wikiwand.com/en/Hessdalen_lights",
+   "https://www.iflscience.com/piezoelectricity-a-natural-battery-or-something-weirder-215-years-on-we-still-dont-know-what-causes-the-hessdalen-lights-83620",
+   "https://www.sciencenorway.no/electricity-forskningno-geology/little-valley--a-giant-battery/1401223"
+  ],
+  "duration_s": 85.0,
+  "file": "reels/2026-12-08_hessdalen.mp4",
+  "music": "Apprehensive at Best (Biz Baz Studio)",
+  "narrator": "bm_lewis 1.05"
  }
 ]

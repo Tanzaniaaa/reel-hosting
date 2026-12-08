@@ -55,7 +55,7 @@ Cases marked ⚠ need extra care (named people, families, recent events): keep t
 37. [USED 2026-12-06 #009] The Wow! Signal · Ohio, USA · 1977 → a 72-second radio burst, never repeated → hydrogen-cloud explanation proposed in 2020s; disputed.
 38. [USED 2026-12-07 #013] Cicada 3301 · internet · 2012–2014 → recruiting puzzles across the world → organisers never identified.
 39. The Taos Hum · New Mexico → a low hum only some people hear → unexplained; studies inconclusive.
-40. The Hessdalen Lights · Norway → floating lights in a valley since the 1930s → studied by scientists; cause unknown (ionised dust theories).
+40. [USED 2026-12-08 #017] The Hessdalen Lights · Norway → floating lights in a valley since the 1930s → studied by scientists; cause unknown (ionised dust theories).
 41. The Bloop · Pacific · 1997 → an ultra-loud underwater sound → NOAA: most likely an icequake. Tell as "the monster that wasn't".
 42. The Phantom of Heilbronn · Europe · 1993–2009 → one woman's DNA at 40 crime scenes → SOLVED: contaminated cotton swabs. Psychological/forensic twist.
 43. Jatinga · Assam, India → birds fall from the sky on misty nights → explained partly (disorientation by lights + fog); the folklore is the mystery.
