@@ -567,5 +567,33 @@
   "file": "reels/2026-12-08_hessdalen.mp4",
   "music": "Apprehensive at Best (Biz Baz Studio)",
   "narrator": "bm_lewis 1.05"
+ },
+ {
+  "date": "2026-12-08",
+  "slot": "21:30",
+  "slug": "poe_reynolds",
+  "case_no": 18,
+  "title": "The Death of Edgar Allan Poe",
+  "country": "USA",
+  "category": "unexplained death / historical cold case",
+  "status": "unsolved",
+  "hook": "In 1849, Edgar Allan Poe was found at a Baltimore tavern... in clothes that weren't his.",
+  "final_question": "So who... was Reynolds?",
+  "theories": [
+   "cooping (election-day kidnapping, changed clothes, forced repeat voting) - no direct proof for Poe",
+   "alcohol (Snodgrass) - Poe had joined the Sons of Temperance weeks earlier; doesn't explain the clothes",
+   "illness (rabies, brain lesion, encephalitis/meningitis, TB) - no autopsy, no records"
+  ],
+  "sources": [
+   "https://eapoe.org/geninfo/poedeath.htm",
+   "https://www.nps.gov/articles/poe-death.htm",
+   "https://www.smithsonianmag.com/history/still-mysterious-death-edgar-allan-poe-180952936/",
+   "https://www.nationalgeographic.com/history/article/edgar-allan-poe-death-mystery",
+   "https://en.wikipedia.org/wiki/Death_of_Edgar_Allan_Poe"
+  ],
+  "duration_s": 86.6,
+  "file": "reels/2026-12-08_poe_reynolds.mp4",
+  "music": "Apprehensive at Best (Biz Baz Studio)",
+  "narrator": "bm_lewis 1.05"
  }
 ]

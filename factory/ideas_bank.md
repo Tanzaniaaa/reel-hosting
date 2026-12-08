@@ -72,7 +72,7 @@ Cases marked ⚠ need extra care (named people, families, recent events): keep t
 52. [SKIPPED 2026-12-07: children were among the victims; playbook rule] The Hinterkaifeck farm · Bavaria, Germany · 1922 ⚠ → footprints leading in, none out, someone lived there after → unsolved; NO gore, no depiction of victims.
 53. [USED 2026-12-05 #006] The Isdal Woman · Bergen, Norway · 1970 ⚠ → a woman with nine identities, labels cut from her clothes → unidentified; isotope work traced her to southern Germany.
 55. [USED 2026-12-07 #014] D. B. Cooper · Washington, USA · 1971 → a hijacker jumps with $200,000 and vanishes → FBI suspended the case 2016; never name suspects as guilty.
-56. The Zodiac's unsolved ciphers · USA ⚠ → the 340 cipher was solved in 2020; the identity is not. Never name suspects.
+56. [SKIPPED 2026-12-08: serial murders of real victims; too violent for the series] The Zodiac's unsolved ciphers · USA ⚠ → the 340 cipher was solved in 2020; the identity is not. Never name suspects.
 58. The Mothman sightings · West Virginia · 1966–67 → reports then the Silver Bridge collapse → LEGEND + real tragedy; label claims.
 59. The Bell Witch · Tennessee · 1817 → LEGEND; tell what records exist vs. what grew later.
 60. The Enfield poltergeist · London · 1977 → CLAIMS; investigators split; label.
@@ -84,7 +84,7 @@ Cases marked ⚠ need extra care (named people, families, recent events): keep t
 74. The Vanishing of the Bennington Triangle hikers · Vermont 1945-50 → several people vanished; some cases poorly documented: label.
 76. The Kecksburg UFO incident · Pennsylvania 1965 → a fireball and an acorn-shaped object claim → official: meteor; WITNESS CLAIMS; label.
 78. The Mary Rogers / Edgar Allan Poe case · New York 1841 → a real death that Poe fictionalised → unsolved; respectful.
-79. The Death of Edgar Allan Poe · Baltimore 1849 → found delirious in someone else's clothes, repeated a name "Reynolds" → cause unknown; theories labelled.
+79. [USED 2026-12-08 #018] The Death of Edgar Allan Poe · Baltimore 1849 → found delirious in someone else's clothes, repeated a name "Reynolds" → cause unknown; theories labelled.
 80. The Bellamy Brothers' "Moving Coffins of Barbados" (Chase Vault) · 1812-1820 → coffins found moved in a sealed vault → LEGEND/accounts; label.
 81. The MV Joyita · South Pacific · 1955 → a ship found adrift, 25 people gone → unsolved; check passenger list (skip if children).
 82. The Lost Cosmonauts rumours · USSR → LEGEND (no evidence); "the story that wasn't".
