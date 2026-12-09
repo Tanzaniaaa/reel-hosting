@@ -623,5 +623,33 @@
   "file": "reels/2026-12-09_gobekli_tepe.mp4",
   "music": "Apprehensive at Best (Biz Baz Studio)",
   "narrator": "bm_lewis 1.05"
+ },
+ {
+  "date": "2026-12-09",
+  "slot": "13:00",
+  "slug": "baychimo",
+  "case_no": 20,
+  "title": "The Baychimo, the ghost ship of the Arctic",
+  "country": "USA (Alaska) / Canada (Hudson's Bay Company ship)",
+  "category": "disappearance / ghost ship",
+  "status": "unsolved",
+  "hook": "In 1931, a ship full of furs was abandoned in the Arctic ice... and for thirty-eight years, people kept seeing her.",
+  "final_question": "Is the Baychimo on the seabed... or still out there?",
+  "theories": [
+   "crushed by the ice and sank (presumed) - but no wreck has been found",
+   "some sightings unconfirmed (ADN: 1939 Polson boarding dubious) - but the 1933 Trader boarding is well documented"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/SS_Baychimo",
+   "https://adn.com/alaska-life/2023/10/29/the-mysterious-fate-of-the-baychimo-the-ghost-ship-that-haunted-the-arctic-for-decades",
+   "https://nunatsiaq.com/stories/article/65674taissumani_july_26/",
+   "https://manitobamuseum.ca/archives/35611",
+   "https://www.canadashistory.ca/explore/transportation/unsinkable-ghost-ship",
+   "https://uaf.edu/news/archives/news-archives-2010-2021/ghost-ship-artifacts-emerge-museum.php"
+  ],
+  "duration_s": 87.5,
+  "file": "reels/2026-12-09_baychimo.mp4",
+  "music": "Apprehensive at Best (Biz Baz Studio)",
+  "narrator": "bm_lewis 1.05"
  }
 ]
