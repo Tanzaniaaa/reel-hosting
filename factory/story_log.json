@@ -595,5 +595,33 @@
   "file": "reels/2026-12-08_poe_reynolds.mp4",
   "music": "Apprehensive at Best (Biz Baz Studio)",
   "narrator": "bm_lewis 1.05"
+ },
+ {
+  "date": "2026-12-09",
+  "slot": "08:00",
+  "slug": "gobekli_tepe",
+  "case_no": 19,
+  "title": "Göbekli Tepe",
+  "country": "Turkey",
+  "category": "ancient site / lost civilization",
+  "status": "unsolved",
+  "hook": "Over eleven thousand years ago, people carved stone giants... with arms, and hands... but no faces.",
+  "final_question": "Gods... or ancestors?",
+  "theories": [
+   "first temple (Klaus Schmidt) - but houses stood beside the enclosures",
+   "village with giant communal buildings (Clare, Kinzel) - hearths, grinding tools, rainwater channels; doesn't explain the giants",
+   "place for the dead (UNESCO 'likely funerary') - first intact graves published 2026, only two"
+  ],
+  "sources": [
+   "https://whc.unesco.org/en/list/1572/",
+   "https://archaeology.org/issues/may-june-2021/features/turkey-gobekli-tepe-hunter-gatherers/",
+   "https://dainst.blog/the-tepe-telegrams/tag/t-pillars",
+   "https://archaeology.org/news/2026/09/25/intact-burials-excavated-at-gobekli-tepe/",
+   "https://en.wikipedia.org/wiki/G%C3%B6bekli_Tepe"
+  ],
+  "duration_s": 83.0,
+  "file": "reels/2026-12-09_gobekli_tepe.mp4",
+  "music": "Apprehensive at Best (Biz Baz Studio)",
+  "narrator": "bm_lewis 1.05"
  }
 ]
