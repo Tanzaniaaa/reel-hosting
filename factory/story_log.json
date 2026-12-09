@@ -681,5 +681,34 @@
   "file": "reels/2026-12-09_phantom_heilbronn.mp4",
   "music": "Apprehensive at Best (Biz Baz Studio)",
   "narrator": "bm_lewis 1.05"
+ },
+ {
+  "date": "2026-12-09",
+  "slot": "21:30",
+  "slug": "chase_vault",
+  "case_no": 22,
+  "title": "The Chase Vault (the moving coffins of Barbados)",
+  "country": "Barbados",
+  "category": "legend from real events / paranormal claim (labelled)",
+  "status": "disputed",
+  "hook": "Barbados, 1820. A sealed tomb is opened... and, the story goes, its lead coffins have moved.",
+  "final_question": "So... did the coffins move? Or only the story?",
+  "theories": [
+   "floodwater - one sceptic (Dunning) estimates lead coffins could float; accounts mention no water marks",
+   "someone got in - simplest physical cause; the story says the seals held",
+   "a legend - Nickell: Masonic allegory; Lang 1907 found no record in the parish register or newspapers; versions disagree"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Chase_Vault",
+   "https://skeptoid.com/episodes/399",
+   "https://loyalist.lib.unb.ca/node/4753",
+   "https://cris.winchester.ac.uk/ws/portalfiles/portal/3301458/2497266_Finneran_BarbadianGothic_withstatement.pdf",
+   "https://benjaminradford.com/2019/08/23/squaring-the-strange-the-chase-vault-mystery/",
+   "https://theghostinmymachine.com/?p=6993"
+  ],
+  "duration_s": 88.7,
+  "file": "reels/2026-12-09_chase_vault.mp4",
+  "music": "Apprehensive at Best (Biz Baz Studio)",
+  "narrator": "bm_lewis 1.05"
  }
 ]

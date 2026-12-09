@@ -85,7 +85,7 @@ Cases marked ⚠ need extra care (named people, families, recent events): keep t
 76. The Kecksburg UFO incident · Pennsylvania 1965 → a fireball and an acorn-shaped object claim → official: meteor; WITNESS CLAIMS; label.
 78. The Mary Rogers / Edgar Allan Poe case · New York 1841 → a real death that Poe fictionalised → unsolved; respectful.
 79. [USED 2026-12-08 #018] The Death of Edgar Allan Poe · Baltimore 1849 → found delirious in someone else's clothes, repeated a name "Reynolds" → cause unknown; theories labelled.
-80. The Bellamy Brothers' "Moving Coffins of Barbados" (Chase Vault) · 1812-1820 → coffins found moved in a sealed vault → LEGEND/accounts; label.
+80. [USED 2026-12-09 #022] The Bellamy Brothers' "Moving Coffins of Barbados" (Chase Vault) · 1812-1820 → coffins found moved in a sealed vault → LEGEND/accounts; label.
 81. The MV Joyita · South Pacific · 1955 → a ship found adrift, 25 people gone → unsolved; check passenger list (skip if children).
 82. The Lost Cosmonauts rumours · USSR → LEGEND (no evidence); "the story that wasn't".
 
