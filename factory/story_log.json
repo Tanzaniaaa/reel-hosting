@@ -651,5 +651,35 @@
   "file": "reels/2026-12-09_baychimo.mp4",
   "music": "Apprehensive at Best (Biz Baz Studio)",
   "narrator": "bm_lewis 1.05"
+ },
+ {
+  "date": "2026-12-09",
+  "slot": "18:30",
+  "slug": "phantom_heilbronn",
+  "case_no": 21,
+  "title": "The Phantom of Heilbronn",
+  "country": "Germany (also Austria, France)",
+  "category": "forensic / scientific mystery (solved)",
+  "status": "solved",
+  "hook": "For sixteen years, one woman's DNA turned up at forty crime scenes... in three countries.",
+  "final_question": "If DNA can lie that long... would you trust it on its own?",
+  "theories": [
+   "cross-border career criminal - no witness, crimes made no sense together",
+   "gang member nobody could find - never found",
+   "contaminated evidence - CONFIRMED March 2009: swabs from one factory, likely a female worker's DNA"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Phantom_of_Heilbronn",
+   "https://committee.iso.org/news/2016/07/Ref2094.html",
+   "https://www.irishtimes.com/news/phantom-killer-mystery-solved-tainted-dna-swabs-to-blame-1.732343",
+   "https://www.thenationalnews.com/world/europe/tainted-swabs-lead-police-on-wild-goose-chase-for-serial-killer-1.537909",
+   "https://content.time.com/time/quotes/0,26174,1888126,00.html",
+   "https://www.iflscience.com/health-and-medicine/serial-killer-the-phantom-of-heilbronn-was-hunted-for-16-years-the-problem-she-didnt-exist/",
+   "https://www.ic.ptb.de/media/fileadmin/Publications/PTB_Impact_7_EN_DNA.pdf"
+  ],
+  "duration_s": 82.8,
+  "file": "reels/2026-12-09_phantom_heilbronn.mp4",
+  "music": "Apprehensive at Best (Biz Baz Studio)",
+  "narrator": "bm_lewis 1.05"
  }
 ]
