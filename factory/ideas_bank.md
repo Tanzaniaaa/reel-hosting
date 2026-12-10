@@ -36,7 +36,7 @@ Cases marked ⚠ need extra care (named people, families, recent events): keep t
 20. [USED 2026-12-05 #004] The Flannan Isles lighthouse keepers · Scotland · 1900 → three keepers gone, the light out → unsolved; the "dinner on the table" detail is a later embellishment: check it.
 21. [USED 2026-12-08 #016] Flight 19 · Atlantic · 1945 → five Navy bombers + a rescue plane vanish → official: lost and ran out of fuel; wreck never confirmed.
 22. Malaysia Airlines MH370 · Indian Ocean · 2014 ⚠ → 239 people, the plane turned back and vanished → main wreck not found; debris confirmed. Very careful: families active; no pilot accusations.
-23. Amelia Earhart · Pacific · 1937 → last radio calls, then nothing → main theories: crashed at sea / Nikumaroro castaway; unproven.
+23. [USED 2026-12-10 #024; Oct 2026 Taraia Object = most likely trees] Amelia Earhart · Pacific · 1937 → last radio calls, then nothing → main theories: crashed at sea / Nikumaroro castaway; unproven.
 24. The Franklin Expedition · Arctic · 1845 → two ships, 129 men vanish → ships found 2014/2016; the full story of the end is still unknown.
 25. The SS Waratah · off South Africa · 1909 → a liner with 211 people vanishes without a trace → never found.
 26. The Carroll A. Deering · North Carolina · 1921 → ghost ship run aground, crew gone, food prepared → unsolved.

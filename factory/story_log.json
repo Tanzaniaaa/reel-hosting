@@ -737,5 +737,34 @@
   "file": "reels/2026-12-10_phaistos_disc.mp4",
   "music": "Apprehensive at Best (Biz Baz Studio)",
   "narrator": "bm_lewis 1.05"
+ },
+ {
+  "date": "2026-12-10",
+  "slot": "13:00",
+  "slug": "amelia_earhart",
+  "case_no": 24,
+  "title": "The Disappearance of Amelia Earhart",
+  "country": "Pacific Ocean (Howland Island / Nikumaroro, Kiribati; American aviator)",
+  "category": "disappearance / aircraft",
+  "status": "unsolved",
+  "hook": "Her last confirmed message... was a line of numbers. 'We are on the line, one five seven, three three seven.'",
+  "final_question": "So, did the Electra sink... or land?",
+  "theories": [
+   "out of fuel, sank near Howland (official US Navy finding); no wreck found",
+   "castaways on Nikumaroro (TIGHAR, ALI/Purdue); 1940 bones (lost) + 2018 Jantz re-analysis; no plane part confirmed; Taraia Object = most likely trees (Oct 2026)",
+   "captured by Japan in the Marshall Islands (later witness claims); little physical evidence"
+  ],
+  "sources": [
+   "https://www.archives.gov/college-park/highlights/earhart-log",
+   "https://airandspace.si.edu/stories/editorial/amelia-earhart-missing-80-years-not-forgotten",
+   "https://www.history.com/articles/what-happened-to-amelia-earhart",
+   "https://www.nationalgeographic.com/history/history-magazine/article/aviator-amelia-earhart-last-flight",
+   "https://abc11.com/story/expedition-remote-pacific-island-fails-find-fresh-clues-hunt-amelia-earharts-plane/19955590/",
+   "https://www.newsweek.com/amelia-earhart-search-setback-expedition-rules-out-taraia-object-theory-12586588"
+  ],
+  "duration_s": 86.6,
+  "file": "reels/2026-12-10_amelia_earhart.mp4",
+  "music": "Apprehensive at Best (Biz Baz Studio)",
+  "narrator": "bm_lewis 1.05"
  }
 ]
