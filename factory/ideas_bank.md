@@ -21,7 +21,7 @@ Cases marked ⚠ need extra care (named people, families, recent events): keep t
 14. The Green Children of Woolpit · England · 12th c. → two green-skinned children → LEGEND from medieval chroniclers; label it.
 15. The Shugborough Inscription · England · 18th c. → 10 letters under a carved painting → never decoded.
 16. Mohenjo-daro's abandonment · Pakistan → a planned city with drains and baths, abandoned → causes debated (climate, rivers).
-17. The Phaistos Disc · Crete → stamped spiral of unknown symbols → undeciphered; authenticity occasionally questioned.
+17. [USED 2026-12-10 #023] The Phaistos Disc · Crete → stamped spiral of unknown symbols → undeciphered; authenticity occasionally questioned.
 18. The Codex Gigas ("Devil's Bible") · Bohemia · 13th c. → huge book, legend says written in one night → LEGEND vs. scholarship (one scribe, decades).
 
 65. The Rongorongo tablets · Easter Island → about two dozen wooden tablets of glyphs nobody can read → undeciphered; few surviving objects.

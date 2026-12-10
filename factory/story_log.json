@@ -710,5 +710,32 @@
   "file": "reels/2026-12-09_chase_vault.mp4",
   "music": "Apprehensive at Best (Biz Baz Studio)",
   "narrator": "bm_lewis 1.05"
+ },
+ {
+  "date": "2026-12-10",
+  "slot": "08:00",
+  "slug": "phaistos_disc",
+  "case_no": 23,
+  "title": "The Phaistos Disc",
+  "country": "Greece (Crete)",
+  "category": "historical mystery / undeciphered script",
+  "status": "unsolved",
+  "hook": "Over three thousand years ago, someone stamped two hundred and forty-one symbols into clay... and nobody can read one.",
+  "final_question": "So where are the stamps... and what else did they print?",
+  "theories": [
+   "hymn or prayer - repeated phrases like a refrain (side A); unprovable without a reading",
+   "calendar / lunar cycles - proposed; unprovable without the words",
+   "modern fake (Eisenberg 2008) - rejected by most archaeologists (scribal corrections, Linear A tablet beside it); never TL-dated"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Phaistos_Disc",
+   "https://www.nationalgeographic.com/history/article/phaistos-clay-disk-minoans-mystery",
+   "https://www.nature.com/articles/453990a",
+   "https://www.worldhistory.org/Phaistos_Disk/"
+  ],
+  "duration_s": 84.7,
+  "file": "reels/2026-12-10_phaistos_disc.mp4",
+  "music": "Apprehensive at Best (Biz Baz Studio)",
+  "narrator": "bm_lewis 1.05"
  }
 ]
