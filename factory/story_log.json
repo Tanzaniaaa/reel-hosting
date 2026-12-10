@@ -766,5 +766,33 @@
   "file": "reels/2026-12-10_amelia_earhart.mp4",
   "music": "Apprehensive at Best (Biz Baz Studio)",
   "narrator": "bm_lewis 1.05"
+ },
+ {
+  "date": "2026-12-10",
+  "slot": "18:30",
+  "slug": "jatinga_birds",
+  "case_no": 25,
+  "title": "The Birds of Jatinga",
+  "country": "India (Dima Hasao, Assam)",
+  "category": "scientific mystery / animal behaviour (partly explained)",
+  "status": "disputed",
+  "hook": "Every autumn, on the darkest nights... birds fall out of the sky over one village in India.",
+  "final_question": "So why do the birds come down... almost only here?",
+  "theories": [
+   "moon navigation: on moonless nights lamps misdirect night-flying birds (K. K. Gupta, Indian Forester 2001, after Baker 1981)",
+   "wind + fog: gales through a gap in the Barail range flush roosting birds, which head for the only light (A. Choudhury)",
+   "magnetic / underground change (S. Sengupta; groundwater idea): unproven"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jatinga",
+   "https://www.keybiodiversityareas.org/site/factsheet/18084",
+   "https://atlasobscura.com/places/jatinga-bird-deaths",
+   "https://indianforester.co.in/index.php/indianforester/article/view/3069",
+   "https://etvbharat.com/en/!offbeat/the-bird-suicide-valley-of-jatinga-from-mystery-to-reality-enn24120305344"
+  ],
+  "duration_s": 80.1,
+  "file": "reels/2026-12-10_jatinga_birds.mp4",
+  "music": "Apprehensive at Best (Biz Baz Studio)",
+  "narrator": "bm_lewis 1.05"
  }
 ]

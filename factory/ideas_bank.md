@@ -58,7 +58,7 @@ Cases marked ⚠ need extra care (named people, families, recent events): keep t
 40. [USED 2026-12-08 #017] The Hessdalen Lights · Norway → floating lights in a valley since the 1930s → studied by scientists; cause unknown (ionised dust theories).
 41. The Bloop · Pacific · 1997 → an ultra-loud underwater sound → NOAA: most likely an icequake. Tell as "the monster that wasn't".
 42. [USED 2026-12-09 #021] The Phantom of Heilbronn · Europe · 1993–2009 → one woman's DNA at 40 crime scenes → SOLVED: contaminated cotton swabs. Psychological/forensic twist.
-43. Jatinga · Assam, India → birds fall from the sky on misty nights → explained partly (disorientation by lights + fog); the folklore is the mystery.
+43. [USED 2026-12-10 #025] Jatinga · Assam, India → birds fall from the sky on misty nights → explained partly (disorientation by lights + fog); the folklore is the mystery.
 44. The Toynbee Tiles · USA/South America → messages embedded in asphalt → creator partly identified by researchers; meaning still unclear.
 45. Mass hysteria at Tanganyika · Tanzania · 1962 → a laughter epidemic closes schools → mass psychogenic illness; why it spread.
 46. The Overtoun Bridge · Scotland → dogs leap from the same bridge → theories: mink scent; label.
