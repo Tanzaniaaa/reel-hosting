@@ -62,7 +62,7 @@ Cases marked ⚠ need extra care (named people, families, recent events): keep t
 44. The Toynbee Tiles · USA/South America → messages embedded in asphalt → creator partly identified by researchers; meaning still unclear.
 45. Mass hysteria at Tanganyika · Tanzania · 1962 → a laughter epidemic closes schools → mass psychogenic illness; why it spread.
 46. The Overtoun Bridge · Scotland → dogs leap from the same bridge → theories: mink scent; label.
-47. The Lead Masks case · Niterói, Brazil · 1966 ⚠ → two men found on a hill with lead eye masks and a cryptic note → unsolved.
+47. [USED 2026-12-10 #026, 21:30 slot] The Lead Masks case · Niterói, Brazil · 1966 ⚠ → two men found on a hill with lead eye masks and a cryptic note → unsolved.
 48. Bhangarh Fort · Rajasthan, India → India's "most haunted" fort with a sunset rule (official ASI signboard) → LEGEND; tell the real history + the legend, labelled.
 49. Kuldhara · Rajasthan, India → a village abandoned overnight in the 1800s → reasons debated (legend of a curse vs. water/taxes).
 

@@ -794,5 +794,31 @@
   "file": "reels/2026-12-10_jatinga_birds.mp4",
   "music": "Apprehensive at Best (Biz Baz Studio)",
   "narrator": "bm_lewis 1.05"
+ },
+ {
+  "date": "2026-12-10",
+  "slot": "21:30",
+  "slug": "lead_masks",
+  "case_no": 26,
+  "title": "The Lead Masks of Vintém Hill",
+  "country": "Brazil (Niterói, Rio de Janeiro state)",
+  "category": "cold case / unexplained deaths",
+  "status": "unsolved",
+  "hook": "1966, Brazil. Two men are found dead on a hill... each wearing a mask made of lead.",
+  "final_question": "Sixty years later, we still don't know... what they were waiting for.",
+  "theories": [
+   "ritual / accidental overdose: 'scientific spiritualists' trying to contact other worlds (friend's and wife's accounts; Dunning)",
+   "robbery and murder: a later claim, never confirmed by police; no one charged (never named)",
+   "UFO: a local woman's orange-light claim; no evidence linking it to the deaths"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lead_masks_case",
+   "https://skeptoid.com/episodes/398",
+   "https://www.mentalfloss.com/article/70161/bizarre-lead-mask-deaths-1966",
+   "https://allthatsinteresting.com/lead-masks-case",
+   "https://www.todayifoundout.com/index.php/2017/08/curious-case-lead-mask-deaths/"
+  ],
+  "duration_s": 89.5,
+  "file": "reels/2026-12-10_lead_masks.mp4"
  }
 ]
