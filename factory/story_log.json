@@ -879,5 +879,34 @@
   "file": "reels/2026-12-11_franklin_expedition.mp4",
   "music": "Apprehensive at Best (Biz Baz Studio)",
   "narrator": "bm_lewis 1.05"
+ },
+ {
+  "date": "2026-12-11",
+  "slot": "18:30",
+  "slug": "toynbee_tiles",
+  "case_no": 29,
+  "title": "The Toynbee Tiles",
+  "country": "USA (Philadelphia, Pennsylvania; ~two dozen U.S. cities + South America)",
+  "category": "internet / urban mystery, street messages",
+  "status": "unsolved",
+  "hook": "Since the 1980s, hundreds of strange tiles have appeared in city streets.",
+  "final_question": "So... who was the Tiler?",
+  "theories": [
+   "one reclusive Philadelphia tiler (Resurrect Dead, 2011; he denied it; unconfirmed)",
+   "laid through a hole in a car floor (filmmakers' suggestion)",
+   "more than one tiler: copycats (e.g. House of Hades, Scranton, 2021)"
+  ],
+  "sources": [
+   "https://www.wikiwand.com/en/articles/Toynbee_tile",
+   "https://en.wikipedia.org/wiki/Resurrect_Dead:_The_Mystery_of_the_Toynbee_Tiles",
+   "https://whyy.org/articles/philly-s-toynbee-tiles-are-slowly-dying-out-will-the-streets-dept-be-able-to-resurrect-a-few/",
+   "https://www.inquirer.com/news/pennsylvania/toynbee-tiles-scranton-art-philadelphia-20221207.html",
+   "https://www.atlasobscura.com/articles/toynbee-tiles",
+   "https://toynbeeidea.com/for-posterity-clark-deleon/"
+  ],
+  "duration_s": 86.9,
+  "file": "reels/2026-12-11_toynbee_tiles.mp4",
+  "music": "Apprehensive at Best (Biz Baz Studio)",
+  "narrator": "bm_lewis 1.05"
  }
 ]
