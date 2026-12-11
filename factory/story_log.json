@@ -849,5 +849,35 @@
   "file": "reels/2026-12-11_roopkund_skeleton_lake.mp4",
   "music": "Apprehensive at Best (Biz Baz Studio)",
   "narrator": "bm_lewis 1.05"
+ },
+ {
+  "date": "2026-12-11",
+  "slot": "13:00",
+  "slug": "franklin_expedition",
+  "case_no": 28,
+  "title": "The Lost Franklin Expedition",
+  "country": "Canada (King William Island, Nunavut; British Royal Navy expedition)",
+  "category": "disappearance / expedition & shipwrecks",
+  "status": "unsolved",
+  "hook": "A hundred and twenty-nine men vanished in the Arctic... leaving one known message.",
+  "final_question": "So... did they go back?",
+  "theories": [
+   "lead poisoning from tinned food (Beattie, 1980s; a 2018 PLOS ONE bone study says not a major factor)",
+   "scurvy and starvation on the march south",
+   "some men went back and moved at least one ship south (Woodman; Terror found intact far south)"
+  ],
+  "sources": [
+   "https://www.rmg.co.uk/stories/topics/what-happened-to-erebus-terror-crew-true-story",
+   "https://canadianmysteries.ca/sites/franklin/archive/text/FranklinVictoryPoint_en.htm",
+   "https://www.smithsonianmag.com/history/the-shipwrecks-from-john-franklins-doomed-arctic-expedition-were-exactly-where-the-inuit-said-they-would-be-180986627/",
+   "https://www.nationalgeographic.com/history/article/shipwreck-discovered-hms-terror-franklin-arctic-canada",
+   "https://www.smithsonianmag.com/smart-news/second-ship-sir-john-franklins-19th-century-expedition-found-180960437/",
+   "https://www.smithsonianmag.com/smart-news/lead-poisoning-wasnt-major-factor-mysterious-demise-franklin-expedition-180970150/",
+   "https://uwaterloo.ca/news/media/dna-matches-identify-four-more-sailors-franklin-expedition"
+  ],
+  "duration_s": 84.4,
+  "file": "reels/2026-12-11_franklin_expedition.mp4",
+  "music": "Apprehensive at Best (Biz Baz Studio)",
+  "narrator": "bm_lewis 1.05"
  }
 ]
