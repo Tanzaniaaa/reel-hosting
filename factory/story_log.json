@@ -908,5 +908,34 @@
   "file": "reels/2026-12-11_toynbee_tiles.mp4",
   "music": "Apprehensive at Best (Biz Baz Studio)",
   "narrator": "bm_lewis 1.05"
+ },
+ {
+  "date": "2026-12-11",
+  "slot": "21:30",
+  "slug": "lady_be_good",
+  "case_no": 30,
+  "title": "The Lady Be Good",
+  "country": "Libya (Calanscio Sand Sea; US Army Air Forces B-24D, 376th Bomb Group)",
+  "category": "unexplained deaths / lost aircraft (WWII)",
+  "status": "disputed",
+  "hook": "1958. Oil surveyors spot an American bomber in the Sahara... more than four hundred miles from its base. Its crew of nine... gone.",
+  "final_question": "Nine men jumped. Eight were found. So... where is Vernon Moore?",
+  "theories": [
+   "strong winds pushed them past the coast faster than they thought",
+   "the pilot reported his automatic direction finder was not working properly",
+   "(Moore) lost in the dunes, never found"
+  ],
+  "sources": [
+   "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196178/",
+   "https://unwritten-record.blogs.archives.gov/?p=15424",
+   "https://www.airandspaceforces.com/article/0214lady/",
+   "https://www.smithsonianmag.com/air-space-magazine/world-war-iis-most-famous-ghost-plane-180967012/",
+   "https://www.damninteresting.com/the-remains-of-lady-be-good/",
+   "https://www.thisdayinaviation.com/tag/robert-f-toner/"
+  ],
+  "duration_s": 81.9,
+  "file": "reels/2026-12-11_lady_be_good.mp4",
+  "music": "Apprehensive at Best (Biz Baz Studio)",
+  "narrator": "bm_lewis 1.05"
  }
 ]

@@ -77,7 +77,7 @@ Cases marked ⚠ need extra care (named people, families, recent events): keep t
 59. The Bell Witch · Tennessee · 1817 → LEGEND; tell what records exist vs. what grew later.
 60. The Enfield poltergeist · London · 1977 → CLAIMS; investigators split; label.
 61. The Elisa Lam case ⚠ → SKIP (recent, private victim, heavily sensationalised).
-62. The Lady Be Good · Libyan desert · 1943 → a WWII bomber found 16 years later, 440 miles inland → crew's fate traced through diaries; a mystery of navigation (respectful).
+62. [USED 2026-12-11 #030] The Lady Be Good · Libyan desert · 1943 → a WWII bomber found 16 years later, 440 miles inland → crew's fate traced through diaries; a mystery of navigation (respectful).
 63. The Hoia-Baciu forest · Romania → LEGENDS + reported photos; label.
 64. The Oakville Blobs · Washington · 1994 → gelatinous rain → unverified; lab claims disputed. Label.
 71. The Lady of the Dunes · Provincetown, USA · 1974 ⚠ → unidentified for 48 years, IDENTIFIED 2022 (FBI); killing unsolved, no suspect named. Status-check; likely too violent: skip unless told as the identification story.
