@@ -8,7 +8,7 @@ Cases marked ⚠ need extra care (named people, families, recent events): keep t
 1. [USED 2026-12-05 #003] The Antikythera Mechanism · Greece · found 1901 → a 2,000-year-old "computer" pulled from a shipwreck → its function is now largely understood; the open questions are who built it and why nothing like it survives. Tell it honestly.
 2. [USED 2026-12-06 #007] The Voynich Manuscript · Europe · 15th c. → a book in an unknown script and plants nobody can identify → carbon-dated 1404–1438; still undeciphered.
 3. [USED 2026-12-07 #011] The Indus Script · Indus Valley (India/Pakistan) · c. 2600 BCE → thousands of seals, nobody can read a single word → undeciphered.
-4. Roopkund "Skeleton Lake" · Uttarakhand, India → hundreds of skeletons in a Himalayan lake → 2019 DNA study: groups from different eras, including Mediterranean people; how they got there is unclear.
+4. [USED 2026-12-11 #027] Roopkund "Skeleton Lake" · Uttarakhand, India → hundreds of skeletons in a Himalayan lake → 2019 DNA study: groups from different eras, including Mediterranean people; how they got there is unclear.
 5. [USED 2026-12-09 #019] Göbekli Tepe · Turkey · c. 9500 BCE → monumental stone pillars built before farming → why hunter-gatherers built it and why it was buried.
 6. The Nazca Lines · Peru → giant figures only visible from the air → purpose debated (ritual paths, water, astronomy).
 7. The Baghdad Battery · Iraq → clay jar with copper and iron → mainstream view: storage vessel; "ancient battery" is a popular theory. Label carefully.

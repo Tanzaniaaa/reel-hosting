@@ -820,5 +820,34 @@
   ],
   "duration_s": 89.5,
   "file": "reels/2026-12-10_lead_masks.mp4"
+ },
+ {
+  "date": "2026-12-11",
+  "slot": "08:00",
+  "slug": "roopkund_skeleton_lake",
+  "case_no": 27,
+  "title": "Roopkund, the Skeleton Lake",
+  "country": "India (Chamoli, Uttarakhand)",
+  "category": "historical mystery / archaeology & ancient DNA",
+  "status": "unsolved",
+  "hook": "High in the Himalayas, a small lake holds the bones of hundreds of people. And their DNA says some of them had roots... in Greece.",
+  "final_question": "So who were the fourteen... and why did they climb this high?",
+  "theories": [
+   "pilgrims on the Nanda Devi Raj Jat route caught by a storm/hail (Sax: Mediterranean pilgrims 'wouldn't make any sense')",
+   "many separate deaths on one deadly route over centuries (dates ~1,000 years apart)",
+   "foreign travellers c. 1800 on an unrecorded journey"
+  ],
+  "sources": [
+   "https://www.shh.mpg.de/1438702/roopkund-lake-nayak",
+   "https://www.broadinstitute.org/publications/broad613121",
+   "https://www.nationalgeographic.com/culture/article/dna-study-deepens-mystery-lake-skeletons-roopkund",
+   "https://www.outsideonline.com/outdoor-adventure/environment/skeleton-lake-roopkund-himalayas-research/",
+   "https://www.downtoearth.org.in/coverage/skeleton--lake-10032",
+   "https://www.accuweather.com/en/travel/mystery-at-skeleton-lake-continues-to-puzzle-and-enthrall/978260"
+  ],
+  "duration_s": 81.2,
+  "file": "reels/2026-12-11_roopkund_skeleton_lake.mp4",
+  "music": "Apprehensive at Best (Biz Baz Studio)",
+  "narrator": "bm_lewis 1.05"
  }
 ]
