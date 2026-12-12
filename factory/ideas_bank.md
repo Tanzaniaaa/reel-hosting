@@ -64,7 +64,7 @@ Cases marked ⚠ need extra care (named people, families, recent events): keep t
 46. The Overtoun Bridge · Scotland → dogs leap from the same bridge → theories: mink scent; label.
 47. [USED 2026-12-10 #026, 21:30 slot] The Lead Masks case · Niterói, Brazil · 1966 ⚠ → two men found on a hill with lead eye masks and a cryptic note → unsolved.
 48. Bhangarh Fort · Rajasthan, India → India's "most haunted" fort with a sunset rule (official ASI signboard) → LEGEND; tell the real history + the legend, labelled.
-49. Kuldhara · Rajasthan, India → a village abandoned overnight in the 1800s → reasons debated (legend of a curse vs. water/taxes).
+49. [USED 2026-12-12 #033] Kuldhara · Rajasthan, India → a village abandoned overnight in the 1800s → reasons debated (legend of a curse vs. water/taxes).
 
 ## 21:30 · Darkest: cold cases, unexplained deaths (respectfully), legends from real events
 50. [USED 2026-12-04 #002] The Dyatlov Pass incident · USSR · 1959 → nine hikers left their tent in the night → 2019–2020 Russian re-investigation: avalanche (slab); disputed by some; 2021 study supports a slab-avalanche model.

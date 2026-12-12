@@ -994,5 +994,35 @@
   "file": "reels/2026-12-12_carroll_a_deering.mp4",
   "music": "Apprehensive at Best (Biz Baz Studio)",
   "narrator": "bm_lewis 1.05"
+ },
+ {
+  "date": "2026-12-12",
+  "slot": "18:30",
+  "slug": "kuldhara",
+  "case_no": 33,
+  "title": "Kuldhara, the abandoned village of the Thar Desert",
+  "country": "India (Jaisalmer district, Rajasthan)",
+  "category": "hidden place / historical mystery (abandoned village)",
+  "status": "disputed",
+  "hook": "In India's Thar Desert, there's a village of over four hundred buildings... and no one lives in it.",
+  "final_question": "So what emptied Kuldhara? The minister... the drought... or the earth?",
+  "theories": [
+   "water + taxes (Rezavi 1995): wells failing, taxes didn't fall",
+   "earthquake (Roy et al., Current Science 2017) - disputed by a rejoinder",
+   "minister Salim Singh / one night in 1825 (LEGEND; later gazetteers blame him; 1890 count: 37 residents)"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kuldhara",
+   "https://i-scholar.in/index.php/CURS/article/download/133415/121706",
+   "https://www.i-scholar.in/index.php/CURS/article/view/169190",
+   "https://gulfnews.com/entertainment/arts-culture/kuldhara-an-abandoned-ghost-town-in-india-1.1865751",
+   "https://theculturetrip.com/asia/india/articles/the-dark-secret-behind-rajasthans-abandoned-ghost-village",
+   "https://www.lonelyplanet.com/india/rajasthan/jaisalmer/attractions/kuldhara-village/a/poi-sig/1447874/356465",
+   "https://incredibleindia.gov.in/en/rajasthan/jaisalmer/salim-singh-ki-haveli"
+  ],
+  "duration_s": 83.8,
+  "file": "reels/2026-12-12_kuldhara.mp4",
+  "music": "Apprehensive at Best (Biz Baz Studio)",
+  "narrator": "bm_lewis 1.05"
  }
 ]
