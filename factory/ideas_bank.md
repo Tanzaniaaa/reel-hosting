@@ -82,7 +82,7 @@ Cases marked ⚠ need extra care (named people, families, recent events): keep t
 64. The Oakville Blobs · Washington · 1994 → gelatinous rain → unverified; lab claims disputed. Label.
 71. The Lady of the Dunes · Provincetown, USA · 1974 ⚠ → unidentified for 48 years, IDENTIFIED 2022 (FBI); killing unsolved, no suspect named. Status-check; likely too violent: skip unless told as the identification story.
 74. The Vanishing of the Bennington Triangle hikers · Vermont 1945-50 → several people vanished; some cases poorly documented: label.
-76. The Kecksburg UFO incident · Pennsylvania 1965 → a fireball and an acorn-shaped object claim → official: meteor; WITNESS CLAIMS; label.
+76. [USED 2026-12-12 #034] The Kecksburg UFO incident · Pennsylvania 1965 → a fireball and an acorn-shaped object claim → official: meteor; WITNESS CLAIMS; label.
 78. The Mary Rogers / Edgar Allan Poe case · New York 1841 → a real death that Poe fictionalised → unsolved; respectful.
 79. [USED 2026-12-08 #018] The Death of Edgar Allan Poe · Baltimore 1849 → found delirious in someone else's clothes, repeated a name "Reynolds" → cause unknown; theories labelled.
 80. [USED 2026-12-09 #022] The Bellamy Brothers' "Moving Coffins of Barbados" (Chase Vault) · 1812-1820 → coffins found moved in a sealed vault → LEGEND/accounts; label.

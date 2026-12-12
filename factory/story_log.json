@@ -1024,5 +1024,35 @@
   "file": "reels/2026-12-12_kuldhara.mp4",
   "music": "Apprehensive at Best (Biz Baz Studio)",
   "narrator": "bm_lewis 1.05"
+ },
+ {
+  "date": "2026-12-12",
+  "slot": "21:30",
+  "slug": "kecksburg",
+  "case_no": 34,
+  "title": "The Kecksburg Incident",
+  "country": "USA (Kecksburg, Westmoreland County, Pennsylvania)",
+  "category": "unexplained object / paranormal claim (labelled), Cold War mystery",
+  "status": "unsolved",
+  "hook": "December 1965. A fireball crosses several states... and a village says it fell into their woods.",
+  "final_question": "So what came down in Kecksburg... a meteor, or a machine?",
+  "theories": [
+   "meteor (USAF Project Blue Book: ASTRO, case closed; state police)",
+   "Soviet probe Kosmos 96 (Oberg 1991; NASA 2005 'fragments judged Soviet') - USAF tracking says it decayed earlier that day",
+   "secret American hardware (Stan Gordon and others) - no document has surfaced"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kecksburg_UFO_incident",
+   "https://www.observer-reporter.com/news/local-news/2025/dec/20/kecksburg-ufo-incident-60-years-ago-put-westmoreland-county-community-on-the-map/",
+   "https://www.yahoo.com/news/60-years-questions-remain-kecksburg-115100866.html",
+   "https://www.space.com/7589-case-finally-closed-1965-pennsylvania-ufo-mystery.html",
+   "https://www.nbcnews.com/id/wbna34135497",
+   "https://www.theblackvault.com/casefiles/the-vault-files-the-1965-kecksburg-pennsylvania-crash/",
+   "https://en.wikipedia.org/wiki/Kosmos_96"
+  ],
+  "duration_s": 86.1,
+  "file": "reels/2026-12-12_kecksburg.mp4",
+  "music": "Apprehensive at Best (Biz Baz Studio)",
+  "narrator": "bm_lewis 1.05"
  }
 ]
