@@ -10,7 +10,7 @@ Cases marked ⚠ need extra care (named people, families, recent events): keep t
 3. [USED 2026-12-07 #011] The Indus Script · Indus Valley (India/Pakistan) · c. 2600 BCE → thousands of seals, nobody can read a single word → undeciphered.
 4. [USED 2026-12-11 #027] Roopkund "Skeleton Lake" · Uttarakhand, India → hundreds of skeletons in a Himalayan lake → 2019 DNA study: groups from different eras, including Mediterranean people; how they got there is unclear.
 5. [USED 2026-12-09 #019] Göbekli Tepe · Turkey · c. 9500 BCE → monumental stone pillars built before farming → why hunter-gatherers built it and why it was buried.
-6. The Nazca Lines · Peru → giant figures only visible from the air → purpose debated (ritual paths, water, astronomy).
+6. [USED 2026-12-12 #031; 2024 PNAS AI study: 303 new figures, 500+ by Nov 2025] The Nazca Lines · Peru → giant figures only visible from the air → purpose debated (ritual paths, water, astronomy).
 7. The Baghdad Battery · Iraq → clay jar with copper and iron → mainstream view: storage vessel; "ancient battery" is a popular theory. Label carefully.
 8. The Lost Colony of Roanoke · USA · 1590 → a whole colony gone, one word carved on a post: CROATOAN → unsolved; recent archaeology debated.
 9. The Dancing Plague of 1518 · Strasbourg → people danced for days → causes debated (mass psychogenic illness, ergot); some figures uncertain.

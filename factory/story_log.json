@@ -937,5 +937,34 @@
   "file": "reels/2026-12-11_lady_be_good.mp4",
   "music": "Apprehensive at Best (Biz Baz Studio)",
   "narrator": "bm_lewis 1.05"
+ },
+ {
+  "date": "2026-12-12",
+  "slot": "08:00",
+  "slug": "nazca_lines",
+  "case_no": 31,
+  "title": "The Nazca Lines",
+  "country": "Peru (Nazca pampa, Ica region)",
+  "category": "historical mystery / ancient geoglyphs",
+  "status": "unsolved",
+  "hook": "Two thousand years ago, someone drew a hummingbird ninety-three metres long... into a desert.",
+  "final_question": "So... calendar, rain prayer, or sacred path?",
+  "theories": [
+   "astronomical calendar (Kosok, Reiche); later studies found too few alignments",
+   "water / rain rituals (Reinhard, Aveni)",
+   "sacred paths walked in group ceremonies (Sakai et al. 2024)"
+  ],
+  "sources": [
+   "https://whc.unesco.org/en/list/700",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11459208",
+   "https://andina.pe/ingles/noticia-perus-nasca-lines-geoglyphs-discovered-with-ai-exceed-500-1051420.aspx",
+   "https://www.nationalgeographic.com/history/article/nasca-lines",
+   "https://en.wikipedia.org/wiki/Nazca_lines",
+   "https://www.history.com/articles/nazca-lines"
+  ],
+  "duration_s": 89.1,
+  "file": "reels/2026-12-12_nazca_lines.mp4",
+  "music": "Apprehensive at Best (Biz Baz Studio)",
+  "narrator": "bm_lewis 1.05"
  }
 ]
