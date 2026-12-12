@@ -966,5 +966,33 @@
   "file": "reels/2026-12-12_nazca_lines.mp4",
   "music": "Apprehensive at Best (Biz Baz Studio)",
   "narrator": "bm_lewis 1.05"
+ },
+ {
+  "date": "2026-12-12",
+  "slot": "13:00",
+  "slug": "carroll_a_deering",
+  "case_no": 32,
+  "title": "The Carroll A. Deering, the ghost ship of the Outer Banks",
+  "country": "USA (Diamond Shoals, Cape Hatteras, North Carolina)",
+  "category": "disappearance / ghost ship (crew vanished)",
+  "status": "unsolved",
+  "hook": "January 1921. A ship runs aground, every sail set... and no one aboard.",
+  "final_question": "So what happened between the lightship... and the shoals? Mutiny... pirates... or the sea?",
+  "theories": [
+   "mutiny (favoured by Hoover/Ritchey; unproven)",
+   "pirates / rum-runners (main evidence was a forged bottle note)",
+   "hurricane (Weather Bureau; but she sailed away from the storms)"
+  ],
+  "sources": [
+   "https://www.nps.gov/caha/learn/historyculture/theghostship.htm",
+   "https://mycg.uscg.mil/News/Article/3946247/ghostship-carroll-a-deering",
+   "https://hoover.blogs.archives.gov/2016/01/27/the-wreck-of-the-carroll-a-deering/",
+   "https://www.dncr.nc.gov/blog/2016/01/31/carroll-deering-ghost-ship",
+   "https://en.wikipedia.org/wiki/Carroll_A._Deering"
+  ],
+  "duration_s": 87.6,
+  "file": "reels/2026-12-12_carroll_a_deering.mp4",
+  "music": "Apprehensive at Best (Biz Baz Studio)",
+  "narrator": "bm_lewis 1.05"
  }
 ]

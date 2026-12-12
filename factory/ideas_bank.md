@@ -39,7 +39,7 @@ Cases marked ⚠ need extra care (named people, families, recent events): keep t
 23. [USED 2026-12-10 #024; Oct 2026 Taraia Object = most likely trees] Amelia Earhart · Pacific · 1937 → last radio calls, then nothing → main theories: crashed at sea / Nikumaroro castaway; unproven.
 24. [USED 2026-12-11 #028; May 2026: 6 of 129 identified by DNA] The Franklin Expedition · Arctic · 1845 → two ships, 129 men vanish → ships found 2014/2016; the full story of the end is still unknown.
 25. The SS Waratah · off South Africa · 1909 → a liner with 211 people vanishes without a trace → never found.
-26. The Carroll A. Deering · North Carolina · 1921 → ghost ship run aground, crew gone, food prepared → unsolved.
+26. [USED 2026-12-12 #032] The Carroll A. Deering · North Carolina · 1921 → ghost ship run aground, crew gone, food prepared → unsolved.
 27. [USED 2026-12-09 #020] The Baychimo · Arctic · 1931→1969 → abandoned cargo ship seen drifting for 38 years → last sighting 1969; status unknown.
 28. [USED 2026-12-06 #008] Percy Fawcett · Amazon, Brazil · 1925 → explorer searching for a lost city vanishes → never found.
 29. The Yuba County Five · California · 1978 ⚠ → five men leave a basketball game and drive into the mountains → unexplained.
