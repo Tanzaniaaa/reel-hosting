@@ -1111,5 +1111,34 @@
   "file": "reels/2026-12-13_valentich.mp4",
   "music": "Apprehensive at Best (Biz Baz Studio)",
   "narrator": "bm_lewis 1.05"
+ },
+ {
+  "date": "2026-12-13",
+  "slot": "18:30",
+  "slug": "taos_hum",
+  "case_no": 37,
+  "title": "The Taos Hum",
+  "country": "USA (Taos, New Mexico)",
+  "category": "scientific / psychological mystery (unexplained sound)",
+  "status": "unsolved",
+  "hook": "In 1993, complaints from a small town reached Congress... about a sound most people there could not hear.",
+  "final_question": "So is the hum out there... or inside the people who hear it?",
+  "theories": [
+   "real external sound (industrial, military, geological) - 1993 instruments found no matching acoustic, seismic or EM signal; DoD denied a link",
+   "unknown low-frequency hearing disorder in a few people (Mullins/Kelly, UNM) - never funded or tested",
+   "low-frequency tinnitus (NTNU 2026 PLOS One, 28 hearers in Germany) - not a Taos study; external sources not ruled out"
+  ],
+  "sources": [
+   "https://www.osti.gov/biblio/6963322",
+   "https://www.auditory.org/asamtgs/asa94aus/5aNS/5aNS2.html",
+   "https://www.heraldnet.com/?p=391895",
+   "https://www.livescience.com/43519-taos-hum.html",
+   "https://www.science-frontiers.com/sf088/sf088g14.htm",
+   "https://www.eurekalert.org/news-releases/1130453"
+  ],
+  "duration_s": 85.2,
+  "file": "reels/2026-12-13_taos_hum.mp4",
+  "music": "Apprehensive at Best (Biz Baz Studio)",
+  "narrator": "bm_lewis 1.05"
  }
 ]

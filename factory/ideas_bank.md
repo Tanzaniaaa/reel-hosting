@@ -54,7 +54,7 @@ Cases marked ⚠ need extra care (named people, families, recent events): keep t
 36. [USED 2026-12-05 #005] UVB-76, "The Buzzer" · Russia → a shortwave station buzzing since the 1970s, sometimes reading out words → purpose officially unexplained.
 37. [USED 2026-12-06 #009] The Wow! Signal · Ohio, USA · 1977 → a 72-second radio burst, never repeated → hydrogen-cloud explanation proposed in 2020s; disputed.
 38. [USED 2026-12-07 #013] Cicada 3301 · internet · 2012–2014 → recruiting puzzles across the world → organisers never identified.
-39. The Taos Hum · New Mexico → a low hum only some people hear → unexplained; studies inconclusive.
+39. [USED 2026-12-13 #037; 2026 NTNU PLOS One study: most hum hearers likely low-frequency tinnitus] The Taos Hum · New Mexico → a low hum only some people hear → unexplained; studies inconclusive.
 40. [USED 2026-12-08 #017] The Hessdalen Lights · Norway → floating lights in a valley since the 1930s → studied by scientists; cause unknown (ionised dust theories).
 41. The Bloop · Pacific · 1997 → an ultra-loud underwater sound → NOAA: most likely an icequake. Tell as "the monster that wasn't".
 42. [USED 2026-12-09 #021] The Phantom of Heilbronn · Europe · 1993–2009 → one woman's DNA at 40 crime scenes → SOLVED: contaminated cotton swabs. Psychological/forensic twist.
