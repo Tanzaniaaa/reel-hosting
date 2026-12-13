@@ -22,7 +22,7 @@ Cases marked ⚠ need extra care (named people, families, recent events): keep t
 15. The Shugborough Inscription · England · 18th c. → 10 letters under a carved painting → never decoded.
 16. Mohenjo-daro's abandonment · Pakistan → a planned city with drains and baths, abandoned → causes debated (climate, rivers).
 17. [USED 2026-12-10 #023] The Phaistos Disc · Crete → stamped spiral of unknown symbols → undeciphered; authenticity occasionally questioned.
-18. The Codex Gigas ("Devil's Bible") · Bohemia · 13th c. → huge book, legend says written in one night → LEGEND vs. scholarship (one scribe, decades).
+18. [USED 2026-12-13 #038, 21:30 slot] The Codex Gigas ("Devil's Bible") · Bohemia · 13th c. → huge book, legend says written in one night → LEGEND vs. scholarship (one scribe, decades).
 
 65. The Rongorongo tablets · Easter Island → about two dozen wooden tablets of glyphs nobody can read → undeciphered; few surviving objects.
 66. The Lycurgus Cup · Rome, 4th c. → a glass cup that changes colour in light → explained (nanoparticles of gold/silver) 1990s; how Romans did it on purpose is debated. "Solved" episode.
@@ -30,6 +30,12 @@ Cases marked ⚠ need extra care (named people, families, recent events): keep t
 68. The Iron Pillar of Delhi · India → 1,600-year-old iron pillar that barely rusts → largely explained (phosphorus-rich iron, protective film); tell as a science story.
 69. The Saqqara Bird · Egypt → a wooden "bird" that looks like a glider → mainstream: a toy or weathervane; label theories.
 70. The Mask of Agamemnon · Mycenae, Greece → the famous gold mask may be centuries older than Agamemnon, and some scholars question parts of its discovery story → DISPUTED; label.
+83. The Piri Reis map · Ottoman Empire (Turkey) · 1513 → a map drawn from 20+ older sources, including one by Columbus → the "Antarctica" claim is rejected by historians; tell the real mystery (the lost Columbus map).
+84. The Ishango Bone · DR Congo · c. 20,000 years old → a bone with grouped notches → counting tool or lunar calendar? DEBATED.
+85. Linear A · Crete · c. 1800–1450 BCE → hundreds of tablets in a script nobody can read → undeciphered (Linear B was read in 1952; Linear A was not).
+86. The Rök Runestone · Sweden · c. 800 CE → the longest runic inscription in the world → meaning debated (2020 study: worries about climate cold).
+87. The Plain of Jars · Laos → thousands of stone jars up to 3 m tall → linked to burials (UNESCO); who carved them is still unclear.
+88. The Rohonc Codex · Hungary → 448 pages in an unknown script → undeciphered; possibly a hoax. Label.
 
 ## 13:00 · Disappearances: people, ships, flights, villages, expeditions
 19. [SKIPPED 2026-12-05: a 2-year-old child was among the missing; playbook rule 'children as victims: skip'] The Mary Celeste · Atlantic · 1872 → found sailing with no one aboard, cargo intact, lifeboat gone → unsolved; theories: alcohol fumes, waterspout.
@@ -48,6 +54,10 @@ Cases marked ⚠ need extra care (named people, families, recent events): keep t
 32. [USED 2026-12-13 #036] Frederick Valentich · Bass Strait, Australia · 1978 → pilot reports a strange craft over the radio, then silence → plane never found.
 33. The Ourang Medan → "a ship found with the whole crew dead, faces frozen" → likely LEGEND/hoax; no registry record. Label it.
 34. Joshua Slocum · 1909 → first man to sail solo around the world vanishes at sea → never found.
+89. Louis Le Prince · France · 1890 → a film pioneer boards a train to Paris and is never seen again, weeks before demonstrating his camera → unsolved; no accusations.
+90. Ettore Majorana · Italy · 1938 → a brilliant physicist vanishes after a ferry trip → 2015 Rome prosecutors concluded he was alive in Venezuela 1955–59; why he left is unknown.
+91. Glen and Bessie Hyde · Grand Canyon, USA · 1928 → honeymoon rafters vanish; their boat found upright, fully supplied → never found.
+92. Ambrose Small · Toronto, Canada · 1919 → a theatre millionaire vanishes the day after selling his theatres → never found.
 
 ## 18:30 · Internet, broadcast, scientific, psychological, government mysteries, hidden places
 35. [USED 2026-12-04 #001] The Max Headroom signal intrusion · Chicago · 1987 → a masked figure hijacks two TV stations → hijackers never identified.
@@ -65,6 +75,11 @@ Cases marked ⚠ need extra care (named people, families, recent events): keep t
 47. [USED 2026-12-10 #026, 21:30 slot] The Lead Masks case · Niterói, Brazil · 1966 ⚠ → two men found on a hill with lead eye masks and a cryptic note → unsolved.
 48. Bhangarh Fort · Rajasthan, India → India's "most haunted" fort with a sunset rule (official ASI signboard) → LEGEND; tell the real history + the legend, labelled.
 49. [USED 2026-12-12 #033] Kuldhara · Rajasthan, India → a village abandoned overnight in the 1800s → reasons debated (legend of a curse vs. water/taxes).
+93. The Lincolnshire Poacher · numbers station (Cyprus/UK) → a folk tune then a voice reading numbers, for decades → widely attributed to MI6; never officially confirmed.
+94. The Barisal Guns · Bengal (India/Bangladesh) → booming sounds over the delta, recorded since the 1800s → unexplained ("skyquakes").
+95. Polybius · Portland, USA · 1981 → an arcade game said to cause nightmares → no evidence it existed: "the story that wasn't".
+96. The sailing stones · Death Valley, USA → rocks that move and leave tracks → SOLVED 2014 (thin ice sheets + wind); a "solved" episode.
+97. The Philadelphia Experiment · USA · 1943 → a warship said to turn invisible → US Navy: never happened; LEGEND, trace the letters that started it.
 
 ## 21:30 · Darkest: cold cases, unexplained deaths (respectfully), legends from real events
 50. [USED 2026-12-04 #002] The Dyatlov Pass incident · USSR · 1959 → nine hikers left their tent in the night → 2019–2020 Russian re-investigation: avalanche (slab); disputed by some; 2021 study supports a slab-avalanche model.
@@ -88,4 +103,11 @@ Cases marked ⚠ need extra care (named people, families, recent events): keep t
 80. [USED 2026-12-09 #022] The Bellamy Brothers' "Moving Coffins of Barbados" (Chase Vault) · 1812-1820 → coffins found moved in a sealed vault → LEGEND/accounts; label.
 81. The MV Joyita · South Pacific · 1955 → a ship found adrift, 25 people gone → unsolved; check passenger list (skip if children).
 82. The Lost Cosmonauts rumours · USSR → LEGEND (no evidence); "the story that wasn't".
+98. Okiku doll · Hokkaido, Japan · since 1938 → a temple doll whose hair is said to grow → CLAIM/LEGEND; the temple's account vs. explanations. Object!
+99. The Busby Stoop chair · Thirsk, England → a pub chair said to kill whoever sits in it; hung on a museum wall since 1978 → LEGEND; furniture dating says it is younger than the story. Object!
+100. The Crying Boy paintings · UK · 1985 → prints found unburnt in house fires; tabloid "curse" → explained (fire-retardant varnish, how prints fall). Object; "solved".
+101. Robert the Doll · Key West, USA → a doll in a museum with letters of apology from visitors → LEGEND/claims; label. Object.
+102. The Hope Diamond "curse" · India → USA → a blue diamond with a deadly legend → the curse was largely invented by sellers; tell the record. Object.
+103. The Dybbuk Box · USA · 2003 → a wine cabinet sold on eBay as haunted → its creator said in 2021 he made the story up: "the story that wasn't". Object.
+104. The Basano Vase · Italy → a silver vase with a deadly legend and a note "Beware..." → LEGEND; very poor sources: check before use, label.
 

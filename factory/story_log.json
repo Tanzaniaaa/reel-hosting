@@ -1140,5 +1140,33 @@
   "file": "reels/2026-12-13_taos_hum.mp4",
   "music": "Apprehensive at Best (Biz Baz Studio)",
   "narrator": "bm_lewis 1.05"
+ },
+ {
+  "date": "2026-12-13",
+  "slot": "21:30",
+  "slug": "codex_gigas",
+  "case_no": 38,
+  "title": "The Codex Gigas, the \"Devil's Bible\"",
+  "country": "Czech Republic (Podlažice, Bohemia) / Sweden (Stockholm)",
+  "category": "real object behind a legend (medieval manuscript)",
+  "status": "unsolved",
+  "hook": "In Stockholm, behind glass, lies a book nearly one metre tall... with the Devil across a whole page.",
+  "final_question": "So who was the man who gave his life to this book... and why give the Devil a whole page?",
+  "theories": [
+   "LEGEND: a monk facing being walled up wrote it in one night with the Devil's help - contradicted by 20-30 years of uniform writing",
+   "Herman the Recluse ('Hermannus inclusus'), a monk shut away by choice, copying for decades - only a name; authorship uncertain",
+   "the Devil faces the Heavenly City on purpose, a choice between salvation and damnation - no text from the maker explains it"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Codex_Gigas",
+   "https://www.history.com/articles/codex-gigas-devils-bible",
+   "https://www.atlasobscura.com/articles/object-of-intrigue-the-devil-s-bible",
+   "https://www.thecollector.com/codex-gigas-medieval-manuscript/",
+   "https://www.historicmysteries.com/codex-gigas/"
+  ],
+  "duration_s": 85.9,
+  "file": "reels/2026-12-13_codex_gigas.mp4",
+  "music": "Apprehensive at Best (Biz Baz Studio)",
+  "narrator": "bm_lewis 1.05"
  }
 ]

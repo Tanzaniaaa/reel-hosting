@@ -1,34 +1,35 @@
-# INSIGHTS (weekly learning) · week ending Sun 2026-12-06
-Data: Buffer, Instagram @tinyblockworld, posts sent 29 Nov - 6 Dec 2026 (19 posts with metrics; metrics refresh daily and lag ~24 h,
-so the last ~5 documentary reels (Flannan, Isdal, Voynich, Fawcett, Wow!) have little or no data yet: re-check them next week).
-Week totals: 12,089 views · reach 9,576 · 285 reactions · 5 comments · 4 shares · 15 saves · 0 follows · avg watch 26.0 s · eng. 3.3 %.
+# INSIGHTS (weekly learning) · week ending Sun 2026-12-13
+Data: Buffer, Instagram @tinyblockworld, 36 posts sent 4-13 Dec 2026 with per-post metrics (metrics refreshed 2026-12-13 11:08 UTC; they lag
+~24 h, so the 13 Dec reels (#035-#037) have no data yet). Aggregate 6-13 Dec: 28 posts · 2,692 views · reach 2,269 · 32 reactions · 2 comments ·
+3 shares · 14 saves · 0 follows · avg watch 23.5 s · eng. 2.25 %. (Previous week: 12,089 views from 19 posts, but most came from the fictional reels.)
 
-## What won
-| reel | series | slot (IST) | views | avg watch |
-|---|---|---|---|---|
-| Train pt 1 "never open the last door" | fictional | 21:20 | 1,804 | 29.6 s |
-| TV watches us | fictional | 13:00 | 1,666 | 42.6 s |
-| Sleepless town | fictional | 08:00 | 1,454 | 49.3 s |
-| Humming town | fictional | 14:50 | 1,423 | 36.1 s |
-| **Antikythera Mechanism (#003)** | **Case Files** | **10:00** | **715** | **33.3 s** |
-| UVB-76 (#005) | Case Files | 18:30 | 156 | 29.4 s |
-| Dyatlov Pass (#002) | Case Files | 21:30 | 129 | 16.4 s |
-| Max Headroom (#001) | Case Files | 20:55 | 58 | 20.5 s |
+## What won (Case Files, by views)
+| reel | slot (IST) | views | avg watch | saves | hook type |
+|---|---|---|---|---|---|
+| UVB-76 (#005) | 18:31 | 845 | 34.3 s | 5 | number + sound ("40+ years... a buzz") |
+| Antikythera (#003) | 10:04 | 806 | 32.8 s | 5 | ancient OBJECT + number |
+| Indus Script (#011) | 08:01 | 408 | 26.6 s | 3 | undeciphered signs + number |
+| Göbekli Tepe (#019) | 10:50 | 257 | 35.1 s | 1 | "10-tonne stone giants" |
+| Phaistos Disc (#023) | 10:53 | 204 | **62.1 s** | 0 | object + "241 symbols" (best retention ever) |
+| Kecksburg (#034) | 21:31 | 201 | 39.1 s | **4** | date + fireball + "acorn-shaped object" claim |
+| Toynbee Tiles (#029) | 13:01 | 189 | 39.4 s | 1 | physical objects in the street |
+| Nazca (#031) | 19:45 | 141 | 33.8 s | 2 | "93-metre hummingbird" |
+Weakest: Copper Scroll 6, Hessdalen 8, Poe 8, Chase Vault 8, Jatinga 8, Franklin 4, Lady Be Good 10, Phantom of Heilbronn 15, Flight 19 18.
 
 ## Lessons
-1. **Best Case Files reel so far = an ancient OBJECT with a number in the hook** ("2,000 years ago... bronze gears"): 715 views, 30 reactions,
-   5 saves (the week's most saves). Physical, visual mysteries (an object, a book, a code, a scrap of paper) beat abstract ones. Lean into
-   evidence you can SHOW in the first frame.
-2. **Morning slots win.** 08:00-13:00 IST posts out-viewed 21:30 posts in both series. The 21:30 reels (Dyatlov 129, ghost ship 197) are weakest:
-   for the 21:30 slot pick cases with a single iconic object (a coded note, a doll, a diary) rather than a landscape event.
-3. **Retention:** average watch is 26 s on ~88 s reels (≈30 %). The fictional reels with the best retention (49 s) had a rule/hook
-   repeated on screen early. For Case Files: put the strangest verified detail on screen in the first 2 s, cut a beat every 3-4 s,
-   and aim for 70-80 s total (voice ≤ 72 s) instead of 88-90 s.
-4. **Comments are near zero** (5 all week). End on a two-option question in the caption ("Spy or suicide?") and pin it; the final
-   voice question should also be answerable in one word.
-5. Shares/saves come from "learn something" reels (Antikythera). Keep the documentary tone; the owner's v2 direction stays.
+1. **An object you can see + a precise number still wins** (Antikythera, Phaistos, Göbekli, Nazca, Indus). Phaistos held viewers 62 s:
+   one object on screen from frame 1, then the mystery of reading it. Keep doing "one object, one number" first frames.
+2. **21:30 can work** when it has a concrete object/claim and an exact date (Kecksburg 201 views, 4 saves, 39 s watch), unlike landscape
+   events and long biographies (Dyatlov 134, Isdal 134, D.B. Cooper 14, Poe 8, Somerton 21).
+3. **Posting pattern hurts:** 8 Dec (four reels, all 6-18 views) and the clustered posts on 12 Dec (two at 03:15, three within 2 min at 19:43)
+   flopped or split attention. Posts sent minutes apart compete with each other. Keep at least ~3 h between posts; approve drafts in slot order.
+4. **Retention:** typical average watch is 20-35 s on 84-89 s reels. Reels with on-screen evidence in the first 2 s keep viewers; reels that open
+   on a wide landscape or an empty sea lose them (Flannan 9.8 s, Hessdalen 3.9 s, Jatinga 6.4 s, Chase Vault 3.2 s). Aim for 75-82 s.
+5. **Comments are still ~0** (2 all week). Keep the one-word two-option question in the caption AND pin it; ask it on screen at the end.
+6. **Follows = 0** two weeks running: the series needs a recurring promise. Keep "CASE FILE #0xx" numbering visible and consistent.
 
 ## Do more / less
-- MORE: ancient objects and undeciphered texts, codes and notes, things in museums, "found inside..." hooks, India/Asia cases (mix of countries).
-- MORE: 08:00 and 13:00 quality; 70-80 s length.
-- LESS: long landscape set-ups before the first object; reels over 85 s; hooks without a concrete number or object.
+- MORE: museum objects, codes, manuscripts, maps and "found inside..." hooks with an exact number; cursed/legendary OBJECTS for 21:30
+  (doll, chair, painting, box) told honestly as "the legend vs the record"; India/Asia cases.
+- MORE: first frame = the object, lit, centred, with the case card. Shot change every 3-5 s.
+- LESS: landscapes/sea as the first frame; nature phenomena (birds, lights) without an object; long biography set-ups; posts minutes apart.
