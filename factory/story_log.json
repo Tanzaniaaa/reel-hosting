@@ -1083,5 +1083,33 @@
   "file": "reels/2026-12-13_baghdad_battery.mp4",
   "music": "Apprehensive at Best (Biz Baz Studio)",
   "narrator": "bm_lewis 1.05"
+ },
+ {
+  "date": "2026-12-13",
+  "slot": "13:00",
+  "slug": "valentich",
+  "case_no": 36,
+  "title": "The Disappearance of Frederick Valentich",
+  "country": "Australia (Bass Strait, between Cape Otway, Victoria and King Island, Tasmania)",
+  "category": "disappearance / aircraft & pilot (UFO claim labelled)",
+  "status": "unsolved",
+  "hook": "In 1978, a young pilot over the sea radioed four words... \"It's not an aircraft.\" Minutes later... he was gone.",
+  "final_question": "So what was above Frederick Valentich that night... planets, or something else?",
+  "theories": [
+   "spatial disorientation / graveyard spiral, lights = Venus, Mars, Mercury + Antares (McGaha & Nickell 2013) - no wreck confirmed",
+   "staged disappearance (reports of a light plane landing near Cape Otway) - never seen again, reports unverified",
+   "something unexplained (other reports of a green light that night) - no physical evidence; meteor stream active that night"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Disappearance_of_Frederick_Valentich",
+   "https://www.atsb.gov.au/node/9655",
+   "https://www.snopes.com/articles/383824/frederick-valentich-ufo-disappearance/",
+   "https://skeptoid.com/episodes/4385",
+   "https://tahs.org.au/wp-content/uploads/2020/07/TAHS-2020.0002.0_Mystery-VH-DSJ.pdf"
+  ],
+  "duration_s": 89.2,
+  "file": "reels/2026-12-13_valentich.mp4",
+  "music": "Apprehensive at Best (Biz Baz Studio)",
+  "narrator": "bm_lewis 1.05"
  }
 ]
