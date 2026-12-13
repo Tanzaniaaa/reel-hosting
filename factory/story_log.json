@@ -1054,5 +1054,34 @@
   "file": "reels/2026-12-12_kecksburg.mp4",
   "music": "Apprehensive at Best (Biz Baz Studio)",
   "narrator": "bm_lewis 1.05"
+ },
+ {
+  "date": "2026-12-13",
+  "slot": "08:00",
+  "slug": "baghdad_battery",
+  "case_no": 35,
+  "title": "The Baghdad Battery",
+  "country": "Iraq (Khujut Rabu, near Baghdad)",
+  "category": "historical mystery / ancient object",
+  "status": "disputed",
+  "hook": "A clay jar from ancient Iraq. Sealed inside... a copper tube, and an iron rod. Fill a copy with vinegar... and it makes electricity.",
+  "final_question": "So... a battery? Or a jar that held a prayer?",
+  "theories": [
+   "galvanic cell for electroplating (König 1938) - replicas work, but no wires or plated objects found",
+   "sacred/ritual jar for a scroll or spell (Kühnel 1932, Paszthory, Hafford) - Seleucia/Ctesiphon parallels, incantation bowls",
+   "two-cell battery >1.4 V (Bazes, Sino-Platonic Papers 377, Jan 2026) - not yet replicated, disputed"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Baghdad_Battery",
+   "https://www.history.com/articles/baghdad-battery",
+   "https://languagelog.ldc.upenn.edu/nll/?p=72493",
+   "https://languagelog.ldc.upenn.edu/nll/?p=72543",
+   "https://www.iflscience.com/infamous-baghdad-battery-was-capable-of-producing-more-power-than-we-thought-controversial-study-suggests-82364",
+   "https://www.sciencefocus.com/science/was-the-baghdad-battery-really-a-battery/"
+  ],
+  "duration_s": 84.0,
+  "file": "reels/2026-12-13_baghdad_battery.mp4",
+  "music": "Apprehensive at Best (Biz Baz Studio)",
+  "narrator": "bm_lewis 1.05"
  }
 ]
