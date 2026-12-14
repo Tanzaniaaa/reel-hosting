@@ -1196,5 +1196,34 @@
   "file": "reels/2026-12-14_rongorongo.mp4",
   "music": "Apprehensive at Best (Biz Baz Studio)",
   "narrator": "bm_lewis 1.05"
+ },
+ {
+  "date": "2026-12-14",
+  "slot": "13:00",
+  "slug": "leprince",
+  "case_no": 40,
+  "title": "The Disappearance of Louis Le Prince",
+  "country": "France (Dijon / Paris; film made in Leeds, England)",
+  "category": "disappearance (person) / film history (object: the 1888 camera)",
+  "status": "unsolved",
+  "hook": "In 1888, this camera filmed two seconds of a garden in Leeds. Two years later, the man who built it got on a train... and was never seen again.",
+  "final_question": "So where did Louis Le Prince go... after the train left Dijon?",
+  "theories": [
+   "suicide (reportedly in debt; 2003 police-archive photo of a drowned man from the Seine, 1890, resembles him - but the body is said to be too short)",
+   "chose to disappear (Deslandes 1966) - no proof",
+   "his widow believed a rival wanted him gone - no evidence (rival not named)"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Louis_Le_Prince",
+   "https://en.wikipedia.org/wiki/Roundhay_Garden_Scene",
+   "https://collection.sciencemuseumgroup.org.uk/objects/co18634/single-lens-cine-camera-by-louis-le-prince",
+   "https://museumsandgalleries.leeds.gov.uk/blog-life-mystery-and-legacy-of-louis-le-prince-fylq",
+   "https://www.yorkshirepost.co.uk/heritage-and-retro/heritage/the-unsolved-mystery-of-yorkshires-vanished-film-pioneer-2945313",
+   "https://www.historyhit.com/culture/louis-le-prince-the-father-of-cinematography-who-vanished/"
+  ],
+  "duration_s": 88.1,
+  "file": "reels/2026-12-14_leprince.mp4",
+  "music": "Apprehensive at Best (Biz Baz Studio)",
+  "narrator": "bm_lewis 1.05"
  }
 ]

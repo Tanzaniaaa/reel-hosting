@@ -54,7 +54,7 @@ Cases marked ⚠ need extra care (named people, families, recent events): keep t
 32. [USED 2026-12-13 #036] Frederick Valentich · Bass Strait, Australia · 1978 → pilot reports a strange craft over the radio, then silence → plane never found.
 33. The Ourang Medan → "a ship found with the whole crew dead, faces frozen" → likely LEGEND/hoax; no registry record. Label it.
 34. Joshua Slocum · 1909 → first man to sail solo around the world vanishes at sea → never found.
-89. Louis Le Prince · France · 1890 → a film pioneer boards a train to Paris and is never seen again, weeks before demonstrating his camera → unsolved; no accusations.
+89. [USED 2026-12-14 #040] Louis Le Prince · France · 1890 → a film pioneer boards a train to Paris and is never seen again, weeks before demonstrating his camera → unsolved; no accusations.
 90. Ettore Majorana · Italy · 1938 → a brilliant physicist vanishes after a ferry trip → 2015 Rome prosecutors concluded he was alive in Venezuela 1955–59; why he left is unknown.
 91. Glen and Bessie Hyde · Grand Canyon, USA · 1928 → honeymoon rafters vanish; their boat found upright, fully supplied → never found.
 92. Ambrose Small · Toronto, Canada · 1919 → a theatre millionaire vanishes the day after selling his theatres → never found.
