@@ -1255,5 +1255,35 @@
   "file": "reels/2026-12-14_lincolnshire_poacher.mp4",
   "music": "Apprehensive at Best (Biz Baz Studio)",
   "narrator": "bm_lewis 1.05"
+ },
+ {
+  "date": "2026-12-14",
+  "slot": "21:30",
+  "slug": "hope_diamond",
+  "case_no": 42,
+  "title": "The Hope Diamond, the 'cursed' blue stone",
+  "country": "India (Golconda) / France / United Kingdom / USA (Smithsonian, Washington D.C.)",
+  "category": "cursed object: legend vs. the record",
+  "status": "disputed",
+  "hook": "This blue diamond weighs 45.52 carats... and people say it ruins its owners.",
+  "final_question": "How did Tavernier get it? Bought at the mines... or taken from a temple, as the legend says?",
+  "theories": [
+   "a real curse (some owners met real misfortune; many 'victims' invented or never owned it)",
+   "a sales story: 1909 London Times satire + Pierre Cartier embellishing it to sell to Evalyn Walsh McLean (historians)"
+  ],
+  "sources": [
+   "https://music.si.edu/spotlight/hope-diamond/history",
+   "https://smithsonianeducation.org/students/secrets_of_the_Smithsonian/history_hope_diamond.html",
+   "https://www.smithsonianmag.com/smithsonian-institution/how-a-smithsonian-curator-discovered-the-hope-diamonds-many-secrets-180982962/",
+   "https://postalmuseum.si.edu/collections/object-spotlight/hope-diamond-package",
+   "https://dashboard.si.edu/stories/blue-hope-diamond-glows-red",
+   "https://blog.biodiversitylibrary.org/2017/10/from-jean-baptiste-tavernier-to-the-smithsonian-tracing-the-history-of-the-hope-diamond",
+   "https://www.livescience.com/16981-hope-diamond-cursed.html",
+   "https://skeptoid.com/episodes/499"
+  ],
+  "duration_s": 89.4,
+  "file": "reels/2026-12-14_hope_diamond.mp4",
+  "music": "Apprehensive at Best (Biz Baz Studio)",
+  "narrator": "bm_lewis 1.05"
  }
 ]
