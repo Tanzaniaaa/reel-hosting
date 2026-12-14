@@ -1168,5 +1168,33 @@
   "file": "reels/2026-12-13_codex_gigas.mp4",
   "music": "Apprehensive at Best (Biz Baz Studio)",
   "narrator": "bm_lewis 1.05"
+ },
+ {
+  "date": "2026-12-14",
+  "slot": "08:00",
+  "slug": "rongorongo",
+  "case_no": 39,
+  "title": "The Rongorongo Tablets",
+  "country": "Chile (Rapa Nui / Easter Island)",
+  "category": "historical mystery / undeciphered script (object)",
+  "status": "unsolved",
+  "hook": "Some fifteen thousand signs, carved into wood... and no one has ever been able to read them.",
+  "final_question": "So what were they writing down?",
+  "theories": [
+   "true writing of a lost language - too few texts to test it",
+   "memory aid / proto-writing for chants and genealogies - part of the Mamari tablet seems to be a lunar calendar (Barthel 1958)",
+   "inspired by the 1770 Spanish treaty signing - one Rome tablet's wood dates to 1493-1509 (Ferrara et al. 2024), though wood date is not carving date"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rongorongo",
+   "https://archaeology.org/news/2024/02/09/240212-rongorongo-tablet-glyph/",
+   "https://www.livescience.com/archaeology/undeciphered-script-from-easter-island-may-predate-european-colonization",
+   "https://www.smithsonianmag.com/smart-news/research-reveals-the-natives-of-easter-island-invented-a-written-language-from-scratch-180983793/",
+   "https://australian.museum/learn/cultures/pasifika-collections/rapa-nui-collections/kohau-rongorongo-talking-tablet/"
+  ],
+  "duration_s": 88.7,
+  "file": "reels/2026-12-14_rongorongo.mp4",
+  "music": "Apprehensive at Best (Biz Baz Studio)",
+  "narrator": "bm_lewis 1.05"
  }
 ]

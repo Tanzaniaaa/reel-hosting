@@ -24,7 +24,7 @@ Cases marked ⚠ need extra care (named people, families, recent events): keep t
 17. [USED 2026-12-10 #023] The Phaistos Disc · Crete → stamped spiral of unknown symbols → undeciphered; authenticity occasionally questioned.
 18. [USED 2026-12-13 #038, 21:30 slot] The Codex Gigas ("Devil's Bible") · Bohemia · 13th c. → huge book, legend says written in one night → LEGEND vs. scholarship (one scribe, decades).
 
-65. The Rongorongo tablets · Easter Island → about two dozen wooden tablets of glyphs nobody can read → undeciphered; few surviving objects.
+65. [USED 2026-12-14 #039; 2024 Sci. Rep.: Rome tablet wood 1493-1509; 2 tablets in Santiago, Chile] The Rongorongo tablets · Easter Island → about two dozen wooden tablets of glyphs nobody can read → undeciphered; few surviving objects.
 66. The Lycurgus Cup · Rome, 4th c. → a glass cup that changes colour in light → explained (nanoparticles of gold/silver) 1990s; how Romans did it on purpose is debated. "Solved" episode.
 67. The Nebra Sky Disc · Germany, found 1999 → oldest known depiction of the sky → authenticity confirmed in court; purpose and dating debated.
 68. The Iron Pillar of Delhi · India → 1,600-year-old iron pillar that barely rusts → largely explained (phosphorus-rich iron, protective film); tell as a science story.
