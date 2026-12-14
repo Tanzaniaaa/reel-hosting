@@ -1225,5 +1225,35 @@
   "file": "reels/2026-12-14_leprince.mp4",
   "music": "Apprehensive at Best (Biz Baz Studio)",
   "narrator": "bm_lewis 1.05"
+ },
+ {
+  "date": "2026-12-14",
+  "slot": "18:30",
+  "slug": "lincolnshire_poacher",
+  "case_no": 41,
+  "title": "The Lincolnshire Poacher, the numbers station",
+  "country": "United Kingdom / Cyprus (RAF Akrotiri)",
+  "category": "broadcast / government mystery (numbers station)",
+  "status": "unsolved",
+  "hook": "For over thirty years, a radio station played an English folk tune... then a woman's voice read numbers.",
+  "final_question": "So who was writing the numbers down... and what were they told?",
+  "theories": [
+   "British intelligence (believed MI6) sending one-time-pad orders to agents abroad - never confirmed, no files released",
+   "its traffic moved east to sister station Cherry Ripe, which itself ceased in Dec 2009"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lincolnshire_Poacher_(numbers_station)",
+   "https://en.wikipedia.org/wiki/Numbers_station",
+   "https://en.wikipedia.org/wiki/Cherry_Ripe_(numbers_station)",
+   "https://www.numbers-stations.com/E03",
+   "https://priyom.org/number-stations/english/e03",
+   "https://rijmenants.blogspot.com/2008/08/lincolnshire-poacher-off-air.html",
+   "https://www.arrl.org/news/secretive-numbers-stations-persist-on-hf",
+   "https://www.npr.org/2010/07/17/128586766/numbers-stations-mystery-over-the-airwaves"
+  ],
+  "duration_s": 87.1,
+  "file": "reels/2026-12-14_lincolnshire_poacher.mp4",
+  "music": "Apprehensive at Best (Biz Baz Studio)",
+  "narrator": "bm_lewis 1.05"
  }
 ]
