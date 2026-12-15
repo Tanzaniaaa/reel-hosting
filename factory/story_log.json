@@ -1285,5 +1285,36 @@
   "file": "reels/2026-12-14_hope_diamond.mp4",
   "music": "Apprehensive at Best (Biz Baz Studio)",
   "narrator": "bm_lewis 1.05"
+ },
+ {
+  "date": "2026-12-15",
+  "slot": "08:00",
+  "slug": "nebra_sky_disc",
+  "case_no": 43,
+  "title": "The Nebra Sky Disc, the oldest known picture of the sky",
+  "country": "Germany (Mittelberg near Nebra, Saxony-Anhalt) / Switzerland (Basel)",
+  "category": "ancient object / archaeological mystery",
+  "status": "unsolved",
+  "hook": "Thirty-two gold stars... on a bronze disc buried for about thirty-six hundred years.",
+  "final_question": "So why change a map of the sky again and again... and then bury it in the ground?",
+  "theories": [
+   "calendar / astronomical aid: 82-degree solstice arcs; Pleiades + crescent leap-month rule (Hansen), later found in Babylonian MUL.APIN",
+   "sacred object: the boat as the sun barque of Bronze Age myth; rim holes for mounting; deliberate burial with weapons",
+   "Iron Age date (Gebhard & Krause 2020) - rebutted by Pernicka et al.; not used in the reel"
+  ],
+  "sources": [
+   "https://www.himmelsscheibe-erleben.de/en/ihr-besuch/translate-to-en-besucherinformation/die-himmelsscheibe-von-nebra",
+   "https://emuseum-himmelswege.de/en/archaeostories/the-hunt-for-the-sky-disc",
+   "https://www.emuseum-himmelswege.de/en/archaeostories/basics-nebra-sky-disc/phases",
+   "https://www.oeaw.ac.at/en/news/the-nebra-sky-disc-dates-from-the-early-bronze-age",
+   "https://www.wikiwand.com/en/articles/Nebra_skydisk",
+   "https://www.livescience.com/archaeology/nebra-sky-disc-the-worlds-oldest-depiction-of-astronomical-phenomena-and-it-may-depict-the-pleiades",
+   "https://www.worldhistory.org/article/235/the-nebra-sky-disk---ancient-map-of-the-stars/",
+   "https://nautil.us/the-amazing-sky-calendar-that-ancients-used-to-track-seasons-235219"
+  ],
+  "duration_s": 84.5,
+  "file": "reels/2026-12-15_nebra_sky_disc.mp4",
+  "music": "Apprehensive at Best (Biz Baz Studio)",
+  "narrator": "bm_lewis 1.05"
  }
 ]
