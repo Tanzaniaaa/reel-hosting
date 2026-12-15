@@ -1345,5 +1345,35 @@
   "file": "reels/2026-12-15_majorana.mp4",
   "music": "Apprehensive at Best (Biz Baz Studio)",
   "narrator": "bm_lewis 1.05"
+ },
+ {
+  "date": "2026-12-15",
+  "slot": "18:30",
+  "slug": "philadelphia_experiment",
+  "case_no": 45,
+  "title": "The Philadelphia Experiment, the warship that 'vanished'",
+  "country": "USA (Philadelphia Navy Yard / Office of Naval Research, Washington D.C.)",
+  "category": "government / military legend (annotated book, 'story that wasn't')",
+  "status": "legend (debunked); why two ONR officers had the annotated book copied remains unclear",
+  "hook": "A UFO book, mailed to the US Navy... its margins full of notes in three shades of blue. They claimed the Navy had made a warship... vanish.",
+  "final_question": "So if it was all invented... why did two Navy officers want it copied... at all?",
+  "theories": [
+   "hoax by Carl M. Allen ('Carlos Allende'; APRO Bulletin 1969)",
+   "misunderstood wartime degaussing research (Navy's Fourth Naval District suggestion)",
+   "cover-up (believers; no supporting document)"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Philadelphia_Experiment",
+   "https://en.wikipedia.org/wiki/USS_Eldridge",
+   "https://www.esd.whs.mil/Portals/54/Documents/FOID/Reading%20Room/UFOsandUAPs/onr_ph1.pdf",
+   "https://taskandpurpose.com/culture/navy-philadelphia-experiment-military-myth/",
+   "https://www.military.com/off-duty/2020/05/04/truth-behind-wwiis-creepy-philadelphia-experiment.html",
+   "https://www.skeptic.org.uk/?p=46698",
+   "https://skeptoid.com/episodes/4016"
+  ],
+  "duration_s": 88.7,
+  "file": "reels/2026-12-15_philadelphia_experiment.mp4",
+  "music": "Apprehensive at Best (Biz Baz Studio)",
+  "narrator": "bm_lewis 1.05"
  }
 ]
