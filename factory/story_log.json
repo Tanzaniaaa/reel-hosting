@@ -1316,5 +1316,34 @@
   "file": "reels/2026-12-15_nebra_sky_disc.mp4",
   "music": "Apprehensive at Best (Biz Baz Studio)",
   "narrator": "bm_lewis 1.05"
+ },
+ {
+  "date": "2026-12-15",
+  "slot": "13:00",
+  "slug": "majorana",
+  "case_no": 44,
+  "title": "The Disappearance of Ettore Majorana, the vanishing physicist",
+  "country": "Italy (Naples / Palermo) / Venezuela (Valencia)",
+  "category": "disappearance (person, at sea)",
+  "status": "disputed",
+  "hook": "In 1938, one of the greatest minds in physics sent a letter that said... 'The sea has rejected me.' He promised to come back. Then he vanished.",
+  "final_question": "So if he chose to disappear... what made a genius walk away from everything?",
+  "theories": [
+   "died at sea (family never believed it; 2015 prosecutors ruled it out)",
+   "monastery (Sciascia 1975; no proof)",
+   "new life abroad: Rome prosecutors 2015 - alive in Valencia, Venezuela 1955-59 as 'Bini' (photo + 1920 postcard); disputed"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ettore_Majorana",
+   "https://ansa.it/english/news/science_tecnology/2015/02/04/majorana-alive-1955-59-update_81753c22-b5e6-40a8-a8c0-ca0b323a5823.html",
+   "https://electramagazine.fundacaoedp.pt/en/editions/issue-26/disappearance-ettore-majorana",
+   "https://inference-review.com/article/lost-at-sea",
+   "https://www.ilpost.it/2013/03/26/ettore-majorana/",
+   "https://ar5iv.labs.arxiv.org/html/physics/9810023"
+  ],
+  "duration_s": 88.7,
+  "file": "reels/2026-12-15_majorana.mp4",
+  "music": "Apprehensive at Best (Biz Baz Studio)",
+  "narrator": "bm_lewis 1.05"
  }
 ]

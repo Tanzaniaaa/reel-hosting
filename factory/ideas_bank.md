@@ -44,7 +44,7 @@ Cases marked ⚠ need extra care (named people, families, recent events): keep t
 22. Malaysia Airlines MH370 · Indian Ocean · 2014 ⚠ → 239 people, the plane turned back and vanished → main wreck not found; debris confirmed. Very careful: families active; no pilot accusations.
 23. [USED 2026-12-10 #024; Oct 2026 Taraia Object = most likely trees] Amelia Earhart · Pacific · 1937 → last radio calls, then nothing → main theories: crashed at sea / Nikumaroro castaway; unproven.
 24. [USED 2026-12-11 #028; May 2026: 6 of 129 identified by DNA] The Franklin Expedition · Arctic · 1845 → two ships, 129 men vanish → ships found 2014/2016; the full story of the end is still unknown.
-25. The SS Waratah · off South Africa · 1909 → a liner with 211 people vanishes without a trace → never found.
+25. [CHECK: likely children among 211 aboard; verify passenger list before use] The SS Waratah · off South Africa · 1909 → a liner with 211 people vanishes without a trace → never found.
 26. [USED 2026-12-12 #032] The Carroll A. Deering · North Carolina · 1921 → ghost ship run aground, crew gone, food prepared → unsolved.
 27. [USED 2026-12-09 #020] The Baychimo · Arctic · 1931→1969 → abandoned cargo ship seen drifting for 38 years → last sighting 1969; status unknown.
 28. [USED 2026-12-06 #008] Percy Fawcett · Amazon, Brazil · 1925 → explorer searching for a lost city vanishes → never found.
@@ -55,7 +55,7 @@ Cases marked ⚠ need extra care (named people, families, recent events): keep t
 33. The Ourang Medan → "a ship found with the whole crew dead, faces frozen" → likely LEGEND/hoax; no registry record. Label it.
 34. Joshua Slocum · 1909 → first man to sail solo around the world vanishes at sea → never found.
 89. [USED 2026-12-14 #040] Louis Le Prince · France · 1890 → a film pioneer boards a train to Paris and is never seen again, weeks before demonstrating his camera → unsolved; no accusations.
-90. Ettore Majorana · Italy · 1938 → a brilliant physicist vanishes after a ferry trip → 2015 Rome prosecutors concluded he was alive in Venezuela 1955–59; why he left is unknown.
+90. [USED 2026-12-15 #044; 2015 Rome prosecutors: Venezuela 1955-59 (disputed); presumed-death decree Dec 2024] Ettore Majorana · Italy · 1938 → a brilliant physicist vanishes after a ferry trip → 2015 Rome prosecutors concluded he was alive in Venezuela 1955–59; why he left is unknown.
 91. Glen and Bessie Hyde · Grand Canyon, USA · 1928 → honeymoon rafters vanish; their boat found upright, fully supplied → never found.
 92. Ambrose Small · Toronto, Canada · 1919 → a theatre millionaire vanishes the day after selling his theatres → never found.
 
