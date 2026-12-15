@@ -1375,5 +1375,32 @@
   "file": "reels/2026-12-15_philadelphia_experiment.mp4",
   "music": "Apprehensive at Best (Biz Baz Studio)",
   "narrator": "bm_lewis 1.05"
+ },
+ {
+  "date": "2026-12-15",
+  "slot": "21:30",
+  "slug": "busby_chair",
+  "case_no": 46,
+  "title": "The Busby Stoop Chair, the chair no one may sit in",
+  "country": "United Kingdom (Thirsk / Sandhutton, North Yorkshire, England)",
+  "category": "cursed object: legend vs. the record",
+  "status": "legend; chair dated c.1840 at the earliest (machine-turned spindles), 138+ years after Busby's 1702 hanging",
+  "hook": "In a Yorkshire museum, one old chair hangs out of reach... so no one can ever sit in it again.",
+  "final_question": "So if this chair was made after Busby died... whose curse is hanging up there?",
+  "theories": [
+   "coincidence + selective memory at a busy roadside pub",
+   "the story grew from the pub's name and an old chair took the role",
+   "the curse is real (believers; no deaths traced in records)"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Busby_Stoop_Chair",
+   "https://www.countryfile.com/people/historical-figures/busby-stoop-chair",
+   "https://www.hauntscast.com/show-notes/thomas-busbys-chair-of-death",
+   "https://enigmaatlas.com/haunted-places/busby-s-stoop-chair",
+   "https://hauntedpalaceblog.com/2017/01/20/the-deathly-stoop-chair-of-thomas-busby/"
+  ],
+  "duration_s": 85.9,
+  "file": "reels/2026-12-15_busby_chair.mp4",
+  "music": "Apprehensive at Best (Biz Baz Studio)"
  }
 ]
