@@ -1460,5 +1460,35 @@
   "duration_s": 88.8,
   "file": "reels/2026-12-16_hyde_empty_boat.mp4",
   "music": "Apprehensive at Best (Biz Baz Studio)"
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "18:30",
+  "slug": "bhangarh_sunset_rule",
+  "case_no": 49,
+  "title": "Bhangarh Fort, the town with a sunset rule",
+  "country": "India (Bhangarh, Alwar district, Rajasthan)",
+  "category": "hidden place / government sign + legend (abandoned fortified town)",
+  "status": "disputed",
+  "hook": "Why does a government sign at a ruined fort in India... forbid anyone to enter after sunset?",
+  "final_question": "So why, as far as records show, has no one moved back inside them... in over two hundred and forty years?",
+  "theories": [
+   "the curse (LEGEND: Guru Balu Nath's shadow rule; the sorcerer and the princess)",
+   "decline, war (1720 annexation) and the 1783 famine (1878 gazetteer)",
+   "the sign is an ordinary ASI sunset rule + Sariska tiger reserve next door"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bhangarh",
+   "https://en.wikipedia.org/wiki/Bhangarh_Fort",
+   "https://www.patrika.com/jaipur-news/bhangarh-fort-of-rajasthan-where-entry-is-prohibited-at-night-what-is-haunted-story-19788805",
+   "https://worldatlas.com/articles/is-bhangarh-fort-really-haunted.html",
+   "https://www.atlasobscura.com/places/bhangarh-fort",
+   "https://ranasafvi.com/bhangarh-fort/amp/",
+   "https://www.incredibleindia.gov.in/en/rajasthan/alwar/bhangarh-fort",
+   "https://www.business-standard.com/article/pti-stories/govt-mulls-keeping-asi-monuments-open-post-sunset-118112500135_1.html"
+  ],
+  "duration_s": 89.3,
+  "file": "reels/2026-12-16_bhangarh_sunset_rule.mp4",
+  "music": "Apprehensive at Best (Biz Baz Studio)"
  }
 ]

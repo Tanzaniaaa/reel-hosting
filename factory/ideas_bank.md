@@ -73,7 +73,7 @@ Cases marked ⚠ need extra care (named people, families, recent events): keep t
 45. Mass hysteria at Tanganyika · Tanzania · 1962 → a laughter epidemic closes schools → mass psychogenic illness; why it spread.
 46. The Overtoun Bridge · Scotland → dogs leap from the same bridge → theories: mink scent; label.
 47. [USED 2026-12-10 #026, 21:30 slot] The Lead Masks case · Niterói, Brazil · 1966 ⚠ → two men found on a hill with lead eye masks and a cryptic note → unsolved.
-48. Bhangarh Fort · Rajasthan, India → India's "most haunted" fort with a sunset rule (official ASI signboard) → LEGEND; tell the real history + the legend, labelled.
+48. [USED 2026-12-16 #049; 1878 gazetteer: uninhabited since 1783 famine; Someshwar temple still in worship] Bhangarh Fort · Rajasthan, India → India's "most haunted" fort with a sunset rule (official ASI signboard) → LEGEND; tell the real history + the legend, labelled.
 49. [USED 2026-12-12 #033] Kuldhara · Rajasthan, India → a village abandoned overnight in the 1800s → reasons debated (legend of a curse vs. water/taxes).
 93. [USED 2026-12-14 #041] The Lincolnshire Poacher · numbers station (Cyprus/UK) → a folk tune then a voice reading numbers, for decades → widely attributed to MI6; never officially confirmed.
 94. The Barisal Guns · Bengal (India/Bangladesh) → booming sounds over the delta, recorded since the 1800s → unexplained ("skyquakes").
