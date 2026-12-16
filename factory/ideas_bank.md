@@ -27,7 +27,7 @@ Cases marked ⚠ need extra care (named people, families, recent events): keep t
 65. [USED 2026-12-14 #039; 2024 Sci. Rep.: Rome tablet wood 1493-1509; 2 tablets in Santiago, Chile] The Rongorongo tablets · Easter Island → about two dozen wooden tablets of glyphs nobody can read → undeciphered; few surviving objects.
 66. The Lycurgus Cup · Rome, 4th c. → a glass cup that changes colour in light → explained (nanoparticles of gold/silver) 1990s; how Romans did it on purpose is debated. "Solved" episode.
 67. [USED 2026-12-15 #043; authentic Early Bronze Age (2020 Iron Age claim rebutted); 2024 Sci. Rep.: cast then forged ~10+ cycles] The Nebra Sky Disc · Germany, found 1999 → oldest known depiction of the sky → authenticity confirmed in court; purpose and dating debated.
-68. The Iron Pillar of Delhi · India → 1,600-year-old iron pillar that barely rusts → largely explained (phosphorus-rich iron, protective film); tell as a science story.
+68. [USED 2026-12-16 #047; Anangpal inscription only names him (tradition), Udayagiri/Mathura disputed] The Iron Pillar of Delhi · India → 1,600-year-old iron pillar that barely rusts → largely explained (phosphorus-rich iron, protective film); tell as a science story.
 69. The Saqqara Bird · Egypt → a wooden "bird" that looks like a glider → mainstream: a toy or weathervane; label theories.
 70. The Mask of Agamemnon · Mycenae, Greece → the famous gold mask may be centuries older than Agamemnon, and some scholars question parts of its discovery story → DISPUTED; label.
 83. The Piri Reis map · Ottoman Empire (Turkey) · 1513 → a map drawn from 20+ older sources, including one by Columbus → the "Antarctica" claim is rejected by historians; tell the real mystery (the lost Columbus map).

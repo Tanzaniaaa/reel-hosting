@@ -1402,5 +1402,35 @@
   "duration_s": 85.9,
   "file": "reels/2026-12-15_busby_chair.mp4",
   "music": "Apprehensive at Best (Biz Baz Studio)"
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "08:00",
+  "slug": "iron_pillar",
+  "case_no": 47,
+  "title": "The Iron Pillar of Delhi, 1,600 years without rust",
+  "country": "India (Mehrauli, Delhi; original site Udayagiri or Mathura, disputed)",
+  "category": "ancient object / archaeological mystery (rust explained; origin and relocation unresolved)",
+  "status": "partly solved: corrosion largely explained (phosphorus-rich iron, passive film, Balasubramaniam/IIT Kanpur); original site and who moved it to Delhi disputed",
+  "hook": "This iron pillar has stood in the open air for about sixteen hundred years... and it has barely rusted.",
+  "final_question": "So where did King Chandra first raise his iron banner... and who brought six tonnes of it to Delhi?",
+  "theories": [
+   "original site Udayagiri near Vidisha (Dass & Balasubramaniam 2004; Willis 2009)",
+   "original site Mathura (Fleet 1898)",
+   "moved by Tomara king Anangpal c. 1052 (tradition; inscription only names him)",
+   "moved by Iltutmish in the 13th c. (Flood 2009)"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Iron_pillar_of_Delhi",
+   "https://old.iupac.org/publications/ci/2005/2706/3_veazey.html",
+   "https://livehistoryindia.com/story/history-daily/iron-pillar",
+   "https://core.ac.uk/download/297714682.pdf",
+   "https://www.historyhit.com/locations/qutub-complex/",
+   "https://www.downtoearth.org.in/environment/iron-mask-15049",
+   "https://www.tribuneindia.com/2009/20090419/spectrum/main3.htm"
+  ],
+  "duration_s": 87.8,
+  "file": "reels/2026-12-16_iron_pillar.mp4",
+  "music": "Apprehensive at Best (Biz Baz Studio)"
  }
 ]
