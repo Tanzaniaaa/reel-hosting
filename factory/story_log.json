@@ -1432,5 +1432,33 @@
   "duration_s": 87.8,
   "file": "reels/2026-12-16_iron_pillar.mp4",
   "music": "Apprehensive at Best (Biz Baz Studio)"
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "13:00",
+  "slug": "hyde_empty_boat",
+  "case_no": 48,
+  "title": "Glen and Bessie Hyde, the honeymoon boat found empty",
+  "country": "USA (Grand Canyon, Arizona; launched at Green River, Utah)",
+  "category": "disappearance (couple, river expedition)",
+  "status": "unsolved",
+  "hook": "In December 1928, a search plane spotted a boat in the Grand Canyon... upright, and fully packed.",
+  "final_question": "So what happened to Glen and Bessie... after the last line in her journal?",
+  "theories": [
+   "thrown overboard in a rapid near River Mile 232 (Otis Marston; most historians)",
+   "1971 woman's claim to be Bessie (recanted)",
+   "Georgie Clark was Bessie (rumour; no evidence)"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Disappearance_of_Glen_and_Bessie_Hyde",
+   "https://library.nau.edu/speccoll/exhibits/grand-canyon-100/index.php/hyde/",
+   "https://library.nau.edu/speccoll/exhibits/daysofarchives/mystery.html",
+   "https://www.hcn.org/issues/issue-200/mystery-on-the-colorado/",
+   "https://www.mentalfloss.com/posts/glen-bessie-hyde-grand-canyon-disappearance",
+   "https://www.intermountainhistories.org/items/show/524"
+  ],
+  "duration_s": 88.8,
+  "file": "reels/2026-12-16_hyde_empty_boat.mp4",
+  "music": "Apprehensive at Best (Biz Baz Studio)"
  }
 ]
