@@ -103,9 +103,9 @@ Cases marked ⚠ need extra care (named people, families, recent events): keep t
 80. [USED 2026-12-09 #022] The Bellamy Brothers' "Moving Coffins of Barbados" (Chase Vault) · 1812-1820 → coffins found moved in a sealed vault → LEGEND/accounts; label.
 81. The MV Joyita · South Pacific · 1955 → a ship found adrift, 25 people gone → unsolved; check passenger list (skip if children).
 82. The Lost Cosmonauts rumours · USSR → LEGEND (no evidence); "the story that wasn't".
-98. Okiku doll · Hokkaido, Japan · since 1938 → a temple doll whose hair is said to grow → CLAIM/LEGEND; the temple's account vs. explanations. Object!
+98. [CHECK 2026-12-16: only folklore/blog sources reachable; Japanese academic PDFs blocked - find 3 reputable sources first] Okiku doll · Hokkaido, Japan · since 1938 → a temple doll whose hair is said to grow → CLAIM/LEGEND; the temple's account vs. explanations. Object!
 99. [USED 2026-12-15 #046; Bowett: machine-turned spindles, c.1840 earliest; hangs from the ceiling at Thirsk Museum] The Busby Stoop chair · Thirsk, England → a pub chair said to kill whoever sits in it; hung on a museum wall since 1978 → LEGEND; furniture dating says it is younger than the story. Object!
-100. The Crying Boy paintings · UK · 1985 → prints found unburnt in house fires; tabloid "curse" → explained (fire-retardant varnish, how prints fall). Object; "solved".
+100. [USED 2026-12-16 #050; fact-check: varnish only surmised by Punt/Shipp, Sun date 4 vs 5 Sept disputed] The Crying Boy paintings · UK · 1985 → prints found unburnt in house fires; tabloid "curse" → explained (fire-retardant varnish, how prints fall). Object; "solved".
 101. Robert the Doll · Key West, USA → a doll in a museum with letters of apology from visitors → LEGEND/claims; label. Object.
 102. [USED 2026-12-14 #042; curse first appears in 1908-09 press, Cartier sale 1911] The Hope Diamond "curse" · India → USA → a blue diamond with a deadly legend → the curse was largely invented by sellers; tell the record. Object.
 103. The Dybbuk Box · USA · 2003 → a wine cabinet sold on eBay as haunted → its creator said in 2021 he made the story up: "the story that wasn't". Object.

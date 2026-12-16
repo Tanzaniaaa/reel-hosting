@@ -1490,5 +1490,31 @@
   "duration_s": 89.3,
   "file": "reels/2026-12-16_bhangarh_sunset_rule.mp4",
   "music": "Apprehensive at Best (Biz Baz Studio)"
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "21:30",
+  "slug": "crying_boy",
+  "case_no": 50,
+  "title": "The Crying Boy paintings, the print that survived the fires",
+  "country": "United Kingdom (Rotherham, South Yorkshire, England)",
+  "category": "cursed object / tabloid legend vs. the record",
+  "status": "solved",
+  "hook": "In 1985, English firefighters said they kept finding one thing... in burned homes. A cheap painting. Untouched.",
+  "final_question": "So... a cursed painting? Or just hardboard? Would you hang one in your house?",
+  "theories": [
+   "curse (LEGEND; the boy's backstory invented in a 2000 book)",
+   "numbers: an estimated 50,000+ prints on British walls",
+   "material: high-density hardboard (fire officer 1985); 2010 BBC Punt PI test on one print suggested fire-retardant varnish + string burns first, print falls face down"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/The_Crying_Boy",
+   "https://atlasobscura.com/articles/crying-boy-painting-fires",
+   "https://drdavidclarke.co.uk/the-curse-of-the-crying-boy/",
+   "https://drdavidclarke.co.uk/2015/10/11/happy-birthday-crying-boy/",
+   "https://ontelly.co.uk/programme/punt-pi/series-3/episode-4-3451"
+  ],
+  "duration_s": 88.0,
+  "file": "reels/2026-12-16_crying_boy.mp4"
  }
 ]
