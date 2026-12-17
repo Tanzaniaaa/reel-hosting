@@ -1516,5 +1516,32 @@
   ],
   "duration_s": 88.0,
   "file": "reels/2026-12-16_crying_boy.mp4"
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "08:00",
+  "slug": "plain_of_jars",
+  "case_no": 51,
+  "title": "The Plain of Jars, 2,100 stone jars nobody can explain",
+  "country": "Laos (Xieng Khouang plateau, near Phonsavan)",
+  "category": "historical mystery / ancient objects (megalithic jars)",
+  "status": "unsolved",
+  "hook": "In Laos, more than two thousand stone jars stand in the grass... and nobody knows who carved them.",
+  "final_question": "So who made two thousand stone jars... and how did they move them?",
+  "theories": [
+   "funerary jars (mainstream, UNESCO; Brandão: unclear if carved for burial)",
+   "one stage of a multi-step funeral / secondary burial (Skopal 2026)",
+   "LEGEND: giants of Khun Cheung brewing rice wine"
+  ],
+  "sources": [
+   "https://whc.unesco.org/en/list/1587/",
+   "https://en.wikipedia.org/wiki/Plain_of_Jars",
+   "https://www.unimelb.edu.au/newsroom/news/2021/march/researchers-solve-more-of-the-mystery-of-laos-megalithic-jars",
+   "https://www.jcu.edu.au/news/releases/2026/may/ancient-burial-practices-emerge-from-laos-mysterious-plain-of-jars",
+   "https://www.nationalgeographic.com/history/article/laos-giant-stone-death-jars",
+   "https://www.smithsonianmag.com/travel/ancient-urns-or-drinking-vessels-giants-behind-laos-mysterious-plain-jars-180955462/"
+  ],
+  "duration_s": 90.1,
+  "file": "reels/2026-12-17_plain_of_jars.mp4"
  }
 ]

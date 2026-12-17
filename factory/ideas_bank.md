@@ -34,7 +34,7 @@ Cases marked ⚠ need extra care (named people, families, recent events): keep t
 84. The Ishango Bone · DR Congo · c. 20,000 years old → a bone with grouped notches → counting tool or lunar calendar? DEBATED.
 85. Linear A · Crete · c. 1800–1450 BCE → hundreds of tablets in a script nobody can read → undeciphered (Linear B was read in 1952; Linear A was not).
 86. The Rök Runestone · Sweden · c. 800 CE → the longest runic inscription in the world → meaning debated (2020 study: worries about climate cold).
-87. The Plain of Jars · Laos → thousands of stone jars up to 3 m tall → linked to burials (UNESCO); who carved them is still unclear.
+87. [USED 2026-12-17 #051; 2021 PLOS One OSL c.1240-660 BC at 2 sites; 2026 Antiquity: 37 people in one jar, AD 890-1160] The Plain of Jars · Laos → thousands of stone jars up to 3 m tall → linked to burials (UNESCO); who carved them is still unclear.
 88. The Rohonc Codex · Hungary → 448 pages in an unknown script → undeciphered; possibly a hoax. Label.
 
 ## 13:00 · Disappearances: people, ships, flights, villages, expeditions
