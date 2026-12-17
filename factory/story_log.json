@@ -1568,5 +1568,33 @@
   ],
   "duration_s": 89.2,
   "file": "reels/2026-12-17_ambrose_small.mp4"
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "18:30",
+  "slug": "sailing_stones",
+  "case_no": 53,
+  "title": "The Sailing Stones of Racetrack Playa, rocks no one saw move",
+  "country": "USA (Racetrack Playa, Death Valley National Park, California)",
+  "category": "scientific mystery (solved 2014) / moving objects",
+  "status": "solved",
+  "hook": "In Death Valley, rocks slide across a dry lakebed... and leave trails hundreds of metres long.",
+  "final_question": "So if the ice stops coming... will anyone see these stones move again?",
+  "theories": [
+   "hurricane-force winds (historic; needed 33-80 m/s)",
+   "dust devils (McAllister & Agnew 1948)",
+   "slippery algal films (Shelton)",
+   "ice: CONFIRMED 2014 (thin floating panels pushed by light wind, Norris et al., PLOS ONE)",
+   "THEORY: movement rarer since the 1970s with a warming climate (Lorenz)"
+  ],
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4146553",
+   "https://home.nps.gov/deva/learn/news/racetrack.htm",
+   "https://today.ucsd.edu/story/mystery_solved_sailing_stones_of_death_valley_seen_in_action_for_the_first",
+   "https://www.smithsonianmag.com/travel/how-do-death-valleys-sailing-stones-move-themselves-across-the-desert-98287558/",
+   "https://en.wikipedia.org/wiki/Sailing_stones"
+  ],
+  "duration_s": 86.4,
+  "file": "reels/2026-12-17_sailing_stones.mp4"
  }
 ]
