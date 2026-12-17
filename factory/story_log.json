@@ -1543,5 +1543,30 @@
   ],
   "duration_s": 90.1,
   "file": "reels/2026-12-17_plain_of_jars.mp4"
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "13:00",
+  "slug": "ambrose_small",
+  "case_no": 52,
+  "title": "The Disappearance of Ambrose Small, the missing millionaire",
+  "country": "Canada (Toronto, Ontario)",
+  "category": "disappearance (person)",
+  "status": "unsolved",
+  "hook": "In December 1919, a million-dollar cheque was banked in Toronto... and that evening, its owner vanished.",
+  "final_question": "So how does a millionaire vanish from his own office... and leave no trace at all?",
+  "theories": [
+   "left on purpose / new life (Theresa's belief; sightings; against: no luggage, no travel, fortune untouched)",
+   "murder (1936 OPP Inspector Hammond's conclusion; never proven, no one charged)",
+   "CLAIM: body burned in a theatre furnace (caretaker story, 1936 'Reuter' letter)"
+  ],
+  "sources": [
+   "https://www.biographi.ca/en/bio/small_ambrose_joseph_14E.html",
+   "https://thecanadianencyclopedia.ca/en/article/ambrose-small-case",
+   "https://en.wikipedia.org/wiki/Disappearance_of_Ambrose_Small",
+   "https://www.mentalfloss.com/history/mystery/ambrose-small-disappearance-mystery"
+  ],
+  "duration_s": 89.2,
+  "file": "reels/2026-12-17_ambrose_small.mp4"
  }
 ]
