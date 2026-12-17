@@ -110,4 +110,4 @@ Cases marked ⚠ need extra care (named people, families, recent events): keep t
 102. [USED 2026-12-14 #042; curse first appears in 1908-09 press, Cartier sale 1911] The Hope Diamond "curse" · India → USA → a blue diamond with a deadly legend → the curse was largely invented by sellers; tell the record. Object.
 103. The Dybbuk Box · USA · 2003 → a wine cabinet sold on eBay as haunted → its creator said in 2021 he made the story up: "the story that wasn't". Object.
 104. The Basano Vase · Italy → a silver vase with a deadly legend and a note "Beware..." → LEGEND; very poor sources: check before use, label.
-
+105. [USED 2026-12-17 #054, 21:30 slot; fake shrine 'translation' from Silverman (WHE), 6 of 26 = Winlock 1934 tally] The Curse of Tutankhamun · Egypt · 1922-23 → newspapers blamed Carnarvon's death on a curse → LEGEND; BMJ 2002 cohort study found no effect.

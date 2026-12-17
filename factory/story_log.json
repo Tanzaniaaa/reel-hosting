@@ -1596,5 +1596,32 @@
   ],
   "duration_s": 86.4,
   "file": "reels/2026-12-17_sailing_stones.mp4"
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "21:30",
+  "slug": "tut_curse",
+  "case_no": 54,
+  "title": "The Curse of Tutankhamun, the curse the papers printed",
+  "country": "Egypt (Valley of the Kings, Luxor; Cairo)",
+  "category": "legend vs. the record / cursed tomb (media myth)",
+  "status": "solved",
+  "hook": "In 1923, newspapers said a pharaoh's tomb... had killed the man who paid to open it. They even printed the curse. It was never in the tomb.",
+  "final_question": "So who really wrote the curse of Tutankhamun... the pharaoh? Or the papers? (on screen: PHARAOH or PAPERS?)",
+  "theories": [
+   "curse (LEGEND: no inscription; Carter lived to 1939; BMJ 2002 found no link between exposure and survival)",
+   "mould / tomb toxins (THEORY: Aspergillus found on some mummies; but Carnarvon's illness began with an infected mosquito bite)",
+   "newspaper war (THEORY, Tyldesley: The Times exclusive shut rivals out, who turned to Corelli, Conan Doyle and a fake shrine 'translation')"
+  ],
+  "sources": [
+   "https://www.manchester.ac.uk/discover/news/90th-anniversary-of-the-curse-of-tutankhamen--how-a-modern-myth-was-born/",
+   "https://www.worldhistory.org/article/1063/the-mummys-curse-tutankhamuns-tomb--the-modern-day/",
+   "https://tutankhamun.griffith.ox.ac.uk/people/lord-carnarvon",
+   "https://www.nationalgeographic.com/history/article/curse-of-the-mummy",
+   "https://www.historytoday.com/archive/months-past/tutankhamuns-curse",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC139048"
+  ],
+  "duration_s": 85.6,
+  "file": "reels/2026-12-17_tut_curse.mp4"
  }
 ]
