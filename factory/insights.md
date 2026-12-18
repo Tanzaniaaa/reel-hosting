@@ -1,3 +1,17 @@
+# LAST REELS DIAGNOSIS (2026-12-18, evening run · Buffer metrics still as of 2026-12-18 06:09 UTC: no refresh since the morning run)
+| reel (sent UTC) | views | reach | avg watch | completion | saves/shares/comments | fan_score | drop_line |
+|---|---|---|---|---|---|---|---|
+| Crying Boy (18 Dec 02:32) | 72 | 43 | 22.8 s | 26 % of 88 s | 1/0/0 | **2.33** (best) | unknown (no script folder) |
+| Tutankhamun curse (17 Dec 16:03) | 0 | 0 | - | - | - | - | metrics lag (~24 h) |
+| Sailing Stones (17 Dec 14:33) | 0 | 0 | - | - | - | - | metrics lag |
+| Plain of Jars (17 Dec 14:32) | 3 | 6 | 42.7 s | 47 % | 0/0/0 | 0 | too few views |
+| Bhangarh (17 Dec 14:31) | 121 | 108 | **11.3 s** | 13 % | 0/1/0 | 0.93 | opening (first 2 s) |
+| Kecksburg (12 Dec 16:01) | 216 | 189 | 39.0 s | 45 % | 4/0/0 | 2.12 | unknown |
+| Nazca (12 Dec 14:15) | 144 | 115 | 33.5 s | 38 % | 2/0/0 | 1.74 | unknown |
+Case Files median (37 reels with views): 72 views, 22.8 s avg watch, fan_score 0.
+No retention-v3 reel (45-60 s) has data yet: Rök runestone is a draft and Slocum is scheduled for 19 Dec 09:00 IST.
+**Fixes applied to #057 Lycurgus Cup:** (1) Bhangarh lost viewers in the first seconds (11 s avg) opening on a place + a rule: today opens on ONE lit object, centred, with the number in the first words and on screen ("1,600 YEARS OLD. IT CHANGES COLOUR."). (2) 26-45 % completion on 86-89 s reels: today is 53 s, no provenance/biography block, re-hook at 20.5 s ("...found something inside the glass"). (3) 0 comments everywhere; cursed/legend-vs-record objects have the best fan_score (Crying Boy 2.33, Kecksburg 2.12): keep object + "the record says" framing and a one-word ask (ACCIDENT or SKILL?) on screen, in the caption and in the pinned comment.
+
 # LAST REELS DIAGNOSIS (2026-12-18, all 49 sent reels; Buffer metrics as of 2026-12-18 06:09 UTC)
 | group | reels | median views | median avg watch | likes per 100 views | comments |
 |---|---|---|---|---|---|

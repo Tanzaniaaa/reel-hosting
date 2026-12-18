@@ -1,0 +1,10 @@
+h1|bm_lewis|1.05|A sixteen-hundred-year-old cup... that changes colour.
+h2|bm_lewis|1.05|Lit from the front, it's green. Lit from behind... it glows red.
+c1|bm_lewis|1.05|Roman glass, made around 300 AD.
+e1|bm_lewis|1.05|Its figures are cut from the glass itself: a king, trapped by a vine.
+e3|bm_lewis|1.05|For decades, nobody could explain the colours.
+r1|bm_lewis|1.05|Then, in 1990, scientists looked at fragments under a microscope... and found something inside the glass.
+p1|bm_lewis|1.05|Silver and gold... in particles more than a thousand times smaller than a grain of salt.
+t1|bm_lewis|1.05|Theory one: an accident. Metal dust got into the glass, and the makers may never have known.
+t2|bm_lewis|1.05|Theory two: skill. Researchers say the amounts look too careful for luck.
+f1|bm_lewis|1.05|So did the Romans know what they were doing... or did they stumble on it?

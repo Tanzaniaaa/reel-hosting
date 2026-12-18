@@ -1679,5 +1679,29 @@
   ],
   "duration_s": 88.9,
   "file": "reels/2026-12-18_joshua_slocum.mp4"
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "18:30",
+  "slug": "lycurgus_cup",
+  "case_no": 57,
+  "title": "The Lycurgus Cup: the Roman glass that changes colour",
+  "country": "Late Roman Empire (probably Rome or Alexandria); British Museum, London, UK",
+  "category": "historical / ancient object (colour explained 1990; intent debated)",
+  "status": "disputed",
+  "hook": "A sixteen-hundred-year-old cup... that changes colour.",
+  "final_question": "So did the Romans know what they were doing... or did they stumble on it? (ACCIDENT or SKILL?)",
+  "theories": [
+   "accident: gold/silver contamination the makers may not have understood (Wikipedia summary)",
+   "skill: quantities too careful for luck (British Museum text; Freestone in Smithsonian)"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lycurgus_Cup",
+   "https://artsandculture.google.com/story/mwWBqnUNwgBpLQ",
+   "https://www.smithsonianmag.com/history/this-1600-year-old-goblet-shows-that-the-romans-were-nanotechnology-pioneers-787224/",
+   "https://link.springer.com/article/10.1007/bf03215599"
+  ],
+  "duration_s": 53.3,
+  "file": "reels/2026-12-18_lycurgus_cup.mp4"
  }
 ]
