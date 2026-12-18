@@ -38,9 +38,25 @@ The page is one documentary series: **"Case Files"** in a dark miniature-diorama
   `paper()` on inserts, `pin()` on board cards, `stamp()` on the end stamp, location ambience (`wind`, rain, sea, footsteps), a `riser()` +
   soft `hit()` before key reveals, near-silence before the final question, `end_hit()`. No cheesy stings; restraint = documentary.
 - **Narrator:** `bm_lewis` speed **1.05**, plain (no +bold), every reel (the series voice: deep, dark British male, chosen by the owner 2026-12-04 evening,
-  replacing am_eric+bold). bm_lewis reads slowly: keep scripts to ~190 words so the voice stays at 55–78 s. Quotes from documents or witnesses: `bm_george 0.9` (men) or
+  replacing am_eric+bold). bm_lewis reads slowly: keep scripts to ~110–140 words so the voice stays at 38–52 s (reel 45–60 s, retention v3). Quotes from documents or witnesses: `bm_george 0.9` (men) or
   `bf_emma 0.9` (women), always introduced ("The search report reads...", "One witness said...").
 - **Case number:** 1 + the highest `case_no` in story_log.json (first documentary reel = 1). Shown as CASE FILE #001.
+
+## 1b. STATS REVIEW (mandatory, every run, BEFORE picking the case: the owner wants every reel analysed and the next reel fixed)
+1. Buffer `list_posts` (org 6b1093d12f50aa0f8cc6bfa4, channel 6b1096578541f09ecb243f2e, status sent, includeMetrics true, first 100,
+   `_save_result_to_file: true`). Metrics lag ~24 h, so yesterday's reel may still read 0: say so and use the newest reel that has data.
+2. Update `factory/reel_stats.json` (one entry per reel: sent_utc, slug, duration_s, views, reach, avg_watch_s, completion_pct = avg/duration,
+   likes, saves, shares, comments, format) and for each reel with data compute **drop_line**: the script line playing at second avg_watch_s,
+   from `reels/<date>_<slug>_script/timeline.json` + lines.txt (older reels have no script folder: say "unknown").
+3. Diagnose the newest reel(s) with data (compare with the Case Files median in reel_stats.json):
+   - views < 30 → Instagram stopped testing it: the first 1–2 s failed (first frame, hook words, headline). Fix the opening.
+   - avg watch < 10 s → same: opening failed.
+   - completion < 35 % → people left at drop_line: name that line and the beat it belongs to (set-up, biography, theories...) and cut or
+     move that kind of beat in today's script.
+   - likes/views < 1.5 % or 0 comments → strengthen the on-screen `ask=` question and the caption question.
+   - a winner (views ≥ 2× median or completion ≥ 50 %) → copy its hook pattern, first frame and category.
+4. Write the result at the top of `insights.md` under "LAST REELS DIAGNOSIS (date)": a table of the last 7 reels + 1–3 fixes, and write in
+   research.md "Fix applied from stats review: ...". Today's reel MUST apply those fixes. Never fake numbers: if Buffer returns no metrics, say so.
 
 ## 2. Pick the case (research-first)
 - **Daily rotation (one reel a day, by IST weekday):** Mon historical/ancient · Tue disappearances · Wed internet/broadcast/scientific/hidden places ·
@@ -65,18 +81,22 @@ The page is one documentary series: **"Case Files"** in a dark miniature-diorama
   strongest evidence for and against each) · Current status · Sensitivity notes (families, names, things not to show) · Sources list.
 - Pick the ONE unforgettable question the reel will end on (true, specific, still open).
 
-## 4. Script (`lines.txt`, documentary formula, every line must add value)
-1. **Hook (0–3 s):** a verified, concrete, strange detail as an open question. No clickbait, no false promises. Show it in the first frame.
-   ("In 1959, nine hikers cut their way OUT of their own tent... into minus thirty degrees.")
-2. **Case card + setup (3–10 s):** who, where, when, in one or two lines.
-3. **Verified facts (10–35 s):** escalating, each line a new detail, each ends on a mini-cliffhanger. Attribution words built in:
-   "Investigators found...", "The search report notes...", "Records show...".
-4. **The impossible part (35–50 s):** the details nobody can explain. Witness claims are introduced as claims ("One witness claimed...").
-5. **Theories (50–70 s, case room):** 2–3 leading theories, each named as a theory, with one fact for and one problem against. Never present
-   speculation as fact; never accuse a named person.
-6. **Unresolved ending (last 8 s):** the one question, asked plainly, then silence, then the stamp. No "Part 2", no "follow for more" in the voice.
-- 16–24 lines, voice 55–78 s, reel 60–90 s. Plain, calm, intelligent sentences. "..." before reveal words. No filler, no hype adjectives
-  ("terrifying", "insane"); let the facts do it. Numbers and dates exact as in research.md.
+## 4. Script (`lines.txt`, RETENTION formula v3, 2026-12-18: every line must add value)
+Why (reel_stats.json, 36 Case Files reels): median 87 views; 15 reels died under 30 views with ~16 s average watch (swiped in the opening);
+the ones that reached 100+ held ~30 s, i.e. viewers leave 20-30 s in, during the background/biography set-up. Best ever: Phaistos Disc, 73 %
+completion (one object on screen from frame 1, one mystery, no biography). So: SHORTER, object-first, no set-up block, a re-hook mid-reel.
+1. **Hook (0–2 s):** the strangest verified detail WITH a number, said in the first 2 seconds, spoken under 9 words if possible; the object/place on
+   screen and the big `hook=` headline (3–6 words) from frame 1. Never open on a name, a date alone, a landscape, the sea or the night sky.
+2. **Context (one line, max 4 s):** who/where/when compressed into a single line. NO biography (birthplaces, careers, how they got famous).
+3. **Escalation (2–4 lines):** each line a new, stranger verified detail; attribution words built in ("Records show...").
+4. **Re-hook at 15–22 s (mandatory):** one short line that opens a loop: "But the strangest detail is the last one." / "And then investigators
+   found something else." (only if true: the loop must be paid off later).
+5. **The impossible part (1–2 lines):** pay off the loop. Witness claims introduced as claims.
+6. **Theories (case room, max 2 theories, ONE line each, ~8 s total):** "Theory one: ... Theory two: ...". Problems with each go in the pinned comment.
+7. **Ending (last ~6 s):** the one question in the voice, the `ask=` one-word two-option question on screen (e.g. "STORM or STEAMER?"), silence,
+   the stamp. The last shot should echo the first frame (same object/angle) so the reel loops cleanly.
+- **10–14 lines, ~110–140 words, voice 38–52 s, reel 45–60 s.** Plain, calm sentences. "..." before reveal words. No hype adjectives.
+  Numbers and dates exact as in research.md.
 - Format: `id|voice|speed|text`; `shots.json` as before. Then `python3 $FACTORY/tools/tts.py lines.txt vo && python3 $FACTORY/tools/timeline.py shots.json`.
 
 ## 5. FACT-CHECK GATE (mandatory, before building the scene)
@@ -107,7 +127,7 @@ verified, change the case. Save the agent's report into research.md.
 - `audio.py` with `lib/audio.py` (Section 1 sound rules: `A.music_track()` is the only background music). Save `mix.wav`.
 - `captions.py`: `make_captions(case=('001','DYATLOV PASS','URAL MOUNTAINS, USSR · FEB 1959'), labels=[('4','8','CONFIRMED'),('15','15','WITNESS CLAIM'),
   ('17','19','THEORY')], places=[('slope','KHOLAT SYAKHL · 1 FEB 1959')], highlight={...}, merges=[...], line_styles={'<quote id>':'voice2'},
-  teaser='DON\'T SKIP THE LAST DETAIL', end_stamp='UNSOLVED')`. Every line that is not plain confirmed fact is inside a labels range.
+  hook='46,000 MILES ALONE.\\NTHEN GONE.', ask='STORM or STEAMER?', end_stamp='UNSOLVED')` (`hook` and `ask` mandatory; no teaser). Every line that is not plain confirmed fact is inside a labels range.
 - `bash $FACTORY/tools/assemble.sh <slug>.mp4`. **Then compress for hosting:** `ffmpeg -i <slug>.mp4 -c:v libx264 -preset veryfast -crf 24
   -maxrate 3500k -bufsize 7000k -pix_fmt yuv420p -c:a copy -movflags +faststart final.mp4` (the grain makes the raw file ~500 MB; GitHub max 100 MB).
 - `bash $FACTORY/tools/contact_sheet.sh final.mp4 sheet.jpg` and LOOK at it (final check: identity, captions, chips, stamp).
@@ -118,6 +138,7 @@ verified, change the case. Save the agent's report into research.md.
   #animation #casefiles + 1–2 topic tags such as #truecrime #coldcase #ancienthistory #internetmystery). Then PINNED COMMENT IDEA (the open question
   + one detail that didn't fit), COVER FRAME IDEA, and SOURCES (the URLs).
 - Push to the repo: `reels/<date>_<slug>.mp4` (the compressed final.mp4), `reels/<date>_<slug>_post.txt`, `reels/<date>_<slug>_research.md`,
+  `reels/<date>_<slug>_script/` (lines.txt, shots.json, timeline.json: the stats review needs them to find the line where viewers left), `factory/reel_stats.json`,
   updated `factory/story_log.json` and `factory/ideas_bank.md`. Check the raw.githubusercontent.com URL returns 200 and the right size.
 - Buffer: org 6b1093d12f50aa0f8cc6bfa4, Instagram channel 6b1096578541f09ecb243f2e. `create_post` with `mode: "customScheduled"`, `dueAt: "<today>T18:30:00+05:30"` (if that time has already passed, `mode: "shareNow"`), schedulingType automatic,
   metadata.instagram {type:'reel', shouldShareToFeed:true, isAiGenerated:true}, assets [{video:{url:<raw url>}}], text = the CAPTION.

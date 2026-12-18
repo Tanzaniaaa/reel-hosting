@@ -1,0 +1,17 @@
+h1|bm_lewis|1.05|He sailed forty-six thousand miles around the world... alone.
+h2|bm_lewis|1.05|Then he sailed out alone again... and was never seen again.
+s1|bm_lewis|1.05|Captain Joshua Slocum, from Nova Scotia.
+s2|bm_lewis|1.05|In 1892, he was given a rotting oyster boat, propped up in a field.
+s3|bm_lewis|1.05|He rebuilt her himself... and kept her old name: the Spray.
+f1|bm_lewis|1.05|He left Boston in 1895. Three years later, he sailed into Newport...
+f2|bm_lewis|1.05|the first person known to sail around the world alone.
+f4|bm_lewis|1.05|On the fourteenth of November 1909, he sailed out of Vineyard Haven, heading south.
+f5|bm_lewis|1.05|He said he planned to explore the Orinoco and the Amazon.
+i1|bm_lewis|1.05|He was never heard from again. The Spray was never found.
+i2|bm_lewis|1.05|In 1910, his wife said she believed he was lost at sea.
+i3|bm_lewis|1.05|And the greatest solo sailor of his age... had never learned to swim.
+t1|bm_lewis|1.05|Theory one: a storm. But his son Victor said her ballast was cement, fixed in place.
+t2|bm_lewis|1.05|Theory two: a steamer ran her down at night. A third-hand account from Haiti told of a steamer with a gouged bow.
+t3|bm_lewis|1.05|Theory three: he sailed on, to start over somewhere else. No confirmed sighting supports it.
+e1|bm_lewis|1.05|In 1924, he was declared legally dead.
+e2|bm_lewis|1.05|So what happened to the Spray... somewhere south of Martha's Vineyard?

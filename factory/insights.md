@@ -1,3 +1,23 @@
+# LAST REELS DIAGNOSIS (2026-12-18, all 49 sent reels; Buffer metrics as of 2026-12-18 06:09 UTC)
+| group | reels | median views | median avg watch | likes per 100 views | comments |
+|---|---|---|---|---|---|
+| Fiction story reels (1–4 Dec) | 13 | 498 | 29.6 s | 2.3 | 5 |
+| Case Files documentaries (4–17 Dec) | 36 | 87 | 22.7 s | 1.7 | 2 |
+| Case Files that got 100+ views | 18 | 169 | 30.3 s | 1.7 | 2 |
+| Case Files that died under 30 views | 15 | 9 | 16.3 s | 1.2 | 0 |
+
+**Where viewers leave:** (1) 15 of 36 reels never got past Instagram's test audience (avg watch 3–16 s: Chase Vault 3.2 s, Hessdalen 3.9 s, Jatinga 6.4 s,
+Franklin 8.1 s): the opening failed: landscape/sea/night-sky first frames, hooks that start with a date or a name, no big on-screen text.
+(2) The reels that did get reach held only 20–40 % of 80–90 s (avg watch ~30 s): viewers leave around 20–30 s, which in the v2 script is the
+set-up / biography block (lines 3–6). (3) Comments ~0 on every format.
+**Best retention:** Phaistos Disc 62 s avg (73 %), one object on screen from frame 1, one mystery, no biography. Kecksburg 39 s (45 %), Toynbee
+Tiles 39 s (45 %): physical object + exact date.
+**Note:** the drop from ~500 to ~90 median views coincides with the 4 Dec switch from fiction stories to Case Files. Clustered posting (several
+posts within an hour) did NOT measurably hurt (median 121 vs 56 views), so the earlier lesson 3 is withdrawn.
+**Fixes now in the playbook (retention v3):** reels 45–60 s instead of 85–90 s; strangest detail + number in the first 2 s with a big
+on-screen `hook=` headline; no biography/set-up block; mandatory re-hook line at 15–22 s; max 2 theories, one line each; one-word
+two-option `ask=` question on screen at the end; last shot echoes the first (loop). Every run now does the STATS REVIEW (Section 1b).
+
 # INSIGHTS (weekly learning) · week ending Sun 2026-12-13
 Data: Buffer, Instagram @tinyblockworld, 36 posts sent 4-13 Dec 2026 with per-post metrics (metrics refreshed 2026-12-13 11:08 UTC; they lag
 ~24 h, so the 13 Dec reels (#035-#037) have no data yet). Aggregate 6-13 Dec: 28 posts · 2,692 views · reach 2,269 · 32 reactions · 2 comments ·
@@ -21,10 +41,10 @@ Weakest: Copper Scroll 6, Hessdalen 8, Poe 8, Chase Vault 8, Jatinga 8, Franklin
    one object on screen from frame 1, then the mystery of reading it. Keep doing "one object, one number" first frames.
 2. **21:30 can work** when it has a concrete object/claim and an exact date (Kecksburg 201 views, 4 saves, 39 s watch), unlike landscape
    events and long biographies (Dyatlov 134, Isdal 134, D.B. Cooper 14, Poe 8, Somerton 21).
-3. **Posting pattern hurts:** 8 Dec (four reels, all 6-18 views) and the clustered posts on 12 Dec (two at 03:15, three within 2 min at 19:43)
+3. **(withdrawn 2026-12-18, not supported by the data)** Posting pattern hurts: 8 Dec (four reels, all 6-18 views) and the clustered posts on 12 Dec (two at 03:15, three within 2 min at 19:43)
    flopped or split attention. Posts sent minutes apart compete with each other. Keep at least ~3 h between posts; approve drafts in slot order.
 4. **Retention:** typical average watch is 20-35 s on 84-89 s reels. Reels with on-screen evidence in the first 2 s keep viewers; reels that open
-   on a wide landscape or an empty sea lose them (Flannan 9.8 s, Hessdalen 3.9 s, Jatinga 6.4 s, Chase Vault 3.2 s). Aim for 75-82 s.
+   on a wide landscape or an empty sea lose them (Flannan 9.8 s, Hessdalen 3.9 s, Jatinga 6.4 s, Chase Vault 3.2 s). (superseded 2026-12-18: aim for 45-60 s).
 5. **Comments are still ~0** (2 all week). Keep the one-word two-option question in the caption AND pin it; ask it on screen at the end.
 6. **Follows = 0** two weeks running: the series needs a recurring promise. Keep "CASE FILE #0xx" numbering visible and consistent.
 
