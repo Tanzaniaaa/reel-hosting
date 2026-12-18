@@ -145,9 +145,9 @@ verified, change the case. Save the agent's report into research.md.
   with chip CONFIRMED, a timeline slide, theories with chip THEORY, last = the open question with chip OPEN QUESTION + "Tell us: A or B?" +
   "Sources in the caption"); backgrounds = rendered frames (`frames/f_XXXX.jpg`, pick clear ones: object, face, evidence insert). Only facts from
   research.md, max ~30 words per slide, no arrow glyphs. `python3 $FACTORY/tools/carousel.py slides.json carousel`, tile the slides and LOOK
-  (text readable, nothing covering faces). Push `reels/<date>_<slug>_carousel/slide_NN.jpg`, then for each raw URL Buffer `upload_asset`
-  (url) and `create_post` (same channel) with `metadata.instagram {type:'post', shouldShareToFeed:true, isAiGenerated:true}`, assets
-  `[{image:{id, metadata:{altText:'<slide text>'}}}...]`, `mode:'customScheduled'`, `dueAt: <TOMORROW>T12:30:00+05:30`, text = carousel caption
+  (text readable, nothing covering faces). Push `reels/<date>_<slug>_carousel/slide_NN.jpg`, then Buffer `create_post` (same channel;
+  do NOT use upload_asset: it is refused on this connection; image URLs work like the reel's video URL) with `metadata.instagram {type:'post', shouldShareToFeed:true, isAiGenerated:true}`, assets
+  `[{image:{url:<raw slide url>, metadata:{altText:'<slide text>'}}}...]`, `mode:'customScheduled'`, `dueAt: <TOMORROW>T12:30:00+05:30`, text = carousel caption
   (hook line + 2-line summary + the one-word question + "Sources:" with the URLs + "Follow for a new real case every day." + the reel's hashtags).
   A carousel failure must never block the reel: if it fails, say so in the notification.
 - Push to the repo: `reels/<date>_<slug>.mp4` (the compressed final.mp4), `reels/<date>_<slug>_post.txt`, `reels/<date>_<slug>_research.md`,
