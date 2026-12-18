@@ -1623,5 +1623,33 @@
   ],
   "duration_s": 85.6,
   "file": "reels/2026-12-17_tut_curse.mp4"
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "08:00",
+  "slug": "rok_runestone",
+  "case_no": 55,
+  "title": "The Rök Runestone, 760 runes nobody can agree on",
+  "country": "Sweden (Rök, Ödeshög, Östergötland)",
+  "category": "historical mystery / ancient object (undeciphered inscription)",
+  "status": "unsolved",
+  "hook": "Twelve hundred years ago, a father in Sweden carved seven hundred and sixty runes into a stone... and nobody can agree what he was saying.",
+  "final_question": "So what was a grieving father trying to say... in seven hundred and sixty runes?",
+  "theories": [
+   "memorial built from heroic legends (Wessén; older consensus)",
+   "riddles about the stone itself (Holmberg 2015/16)",
+   "fear of a killing cold after the 536 crisis (Holmberg, Gräslund, Sundqvist, Williams 2020)"
+  ],
+  "sources": [
+   "https://www.uu.se/en/news/2020/2020-01-08-legendary-runestone-bears-witness-to-climate-anxiety-1200-years-ago",
+   "https://www.uu.se/en/news/2022/2022-01-27-new-book-gives-insight-into-rok-stones-runes",
+   "https://archaeology.org/issues/online/collection/digs-sweden-runestone/",
+   "https://en.wikipedia.org/wiki/R%C3%B6k_runestone",
+   "https://sciencenordic.com/what-secrets-are-hiding-these-runes",
+   "https://phys.org/news/2020-01-vikings-erected-runestone-climate-catastrophe.html",
+   "https://pub.raa.se/dokumentation/611338c9-1e11-48c9-a390-157a3bad783d/original/1"
+  ],
+  "duration_s": 89.3,
+  "file": "reels/2026-12-18_rok_runestone.mp4"
  }
 ]
