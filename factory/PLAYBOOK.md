@@ -46,7 +46,7 @@ The page is one documentary series: **"Case Files"** in a dark miniature-diorama
 1. Buffer `list_posts` (org 6b1093d12f50aa0f8cc6bfa4, channel 6b1096578541f09ecb243f2e, status sent, includeMetrics true, first 100,
    `_save_result_to_file: true`). Metrics lag ~24 h, so yesterday's reel may still read 0: say so and use the newest reel that has data.
 2. Update `factory/reel_stats.json` (one entry per reel: sent_utc, slug, duration_s, views, reach, avg_watch_s, completion_pct = avg/duration,
-   likes, saves, shares, comments, format) and for each reel with data compute **drop_line**: the script line playing at second avg_watch_s,
+   likes, saves, shares, comments, format, kind reel|carousel, fan_score = (saves + shares + comments) per 100 reach) and for each reel with data compute **drop_line**: the script line playing at second avg_watch_s,
    from `reels/<date>_<slug>_script/timeline.json` + lines.txt (older reels have no script folder: say "unknown").
 3. Diagnose the newest reel(s) with data (compare with the Case Files median in reel_stats.json):
    - views < 30 → Instagram stopped testing it: the first 1–2 s failed (first frame, hook words, headline). Fix the opening.
@@ -54,7 +54,8 @@ The page is one documentary series: **"Case Files"** in a dark miniature-diorama
    - completion < 35 % → people left at drop_line: name that line and the beat it belongs to (set-up, biography, theories...) and cut or
      move that kind of beat in today's script.
    - likes/views < 1.5 % or 0 comments → strengthen the on-screen `ask=` question and the caption question.
-   - a winner (views ≥ 2× median or completion ≥ 50 %) → copy its hook pattern, first frame and category.
+   - fan_score is the GENUINE-AUDIENCE signal the owner cares about: rank topics/hooks by it, not by views alone.
+   - a winner (views ≥ 2× median or completion ≥ 50 % or fan_score ≥ 2× median) → copy its hook pattern, first frame and category.
 4. Write the result at the top of `insights.md` under "LAST REELS DIAGNOSIS (date)": a table of the last 7 reels + 1–3 fixes, and write in
    research.md "Fix applied from stats review: ...". Today's reel MUST apply those fixes. Never fake numbers: if Buffer returns no metrics, say so.
 
@@ -137,6 +138,18 @@ verified, change the case. Save the agent's report into research.md.
   ("Based on public records. Theories are labelled as theories.") + 7–9 hashtags (#unsolvedmysteries #mystery #unsolved #documentary #history
   #animation #casefiles + 1–2 topic tags such as #truecrime #coldcase #ancienthistory #internetmystery). Then PINNED COMMENT IDEA (the open question
   + one detail that didn't fit), COVER FRAME IDEA, and SOURCES (the URLs).
+- **Growth lines in every CAPTION (2026-12-18):** end the caption with "Sources in the pinned comment. Corrections welcome." and
+  "Follow for a new real case every day." The PINNED COMMENT IDEA must contain the one-word question, one extra detail AND 2–3 short source names
+  (e.g. "Sources: Dictionary of Canadian Biography, Wikipedia (Spray), WoodenBoat"). Accuracy is the page's selling point: show it.
+- **CAROUSEL (every run, after the reel):** write `slides.json` (6–8 slides: 1 = hook + number over the strongest frame; then the verified facts
+  with chip CONFIRMED, a timeline slide, theories with chip THEORY, last = the open question with chip OPEN QUESTION + "Tell us: A or B?" +
+  "Sources in the caption"); backgrounds = rendered frames (`frames/f_XXXX.jpg`, pick clear ones: object, face, evidence insert). Only facts from
+  research.md, max ~30 words per slide, no arrow glyphs. `python3 $FACTORY/tools/carousel.py slides.json carousel`, tile the slides and LOOK
+  (text readable, nothing covering faces). Push `reels/<date>_<slug>_carousel/slide_NN.jpg`, then for each raw URL Buffer `upload_asset`
+  (url) and `create_post` (same channel) with `metadata.instagram {type:'post', shouldShareToFeed:true, isAiGenerated:true}`, assets
+  `[{image:{id, metadata:{altText:'<slide text>'}}}...]`, `mode:'customScheduled'`, `dueAt: <TOMORROW>T12:30:00+05:30`, text = carousel caption
+  (hook line + 2-line summary + the one-word question + "Sources:" with the URLs + "Follow for a new real case every day." + the reel's hashtags).
+  A carousel failure must never block the reel: if it fails, say so in the notification.
 - Push to the repo: `reels/<date>_<slug>.mp4` (the compressed final.mp4), `reels/<date>_<slug>_post.txt`, `reels/<date>_<slug>_research.md`,
   `reels/<date>_<slug>_script/` (lines.txt, shots.json, timeline.json: the stats review needs them to find the line where viewers left), `factory/reel_stats.json`,
   updated `factory/story_log.json` and `factory/ideas_bank.md`. Check the raw.githubusercontent.com URL returns 200 and the right size.
