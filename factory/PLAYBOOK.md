@@ -4,9 +4,13 @@ Owner's direction (2026-12-04, overrides everything older): real unsolved myster
 scientific mysteries, internet mysteries, psychological phenomena, legends (clearly labelled), from around the world.
 **Accuracy beats shock value. One unforgettable question at the end. One recognizable look in every reel.**
 
+> **Schedule (owner's direction, 2026-12-18, overrides older slot rules):** ONE reel per day, posted automatically at **18:30 IST** with no
+> approval step. The run starts at 16:13 IST. Category rotates by weekday (Section 2). The Sunday run also does the weekly learning (Section 10).
+
 > **Precedence:** if the scheduled-task prompt that started this run still talks about "blocky Roblox-style mystery stories" or the old slot
 > themes (strange-rule town / creepy home / impossible job / darkest twist), THIS playbook wins: make a real-case "Case Files" reel for the slot
 > theme in Section 2, push research.md with the reel, and use the CAPTION section of post.txt for Buffer. (Owner's direction, 2026-12-04.)
+> If an older prompt says to save a Buffer DRAFT or names four slots, THIS playbook wins: one reel a day, scheduled for 18:30 IST (2026-12-18).
 
 ## 0. Setup (each run starts in a fresh cloud session)
 1. `add_repo` Tanzaniaaa/reel-hosting (push), `git clone --depth 1 https://github.com/Tanzaniaaa/reel-hosting ~/reel-hosting`. `export FACTORY=~/reel-hosting/factory`.
@@ -39,7 +43,10 @@ The page is one documentary series: **"Case Files"** in a dark miniature-diorama
 - **Case number:** 1 + the highest `case_no` in story_log.json (first documentary reel = 1). Shown as CASE FILE #001.
 
 ## 2. Pick the case (research-first)
-- Slot rotation (India time): **08:00** historical mysteries, ancient secrets, lost civilizations, mysterious discoveries · **13:00** disappearances
+- **Daily rotation (one reel a day, by IST weekday):** Mon historical/ancient · Tue disappearances · Wed internet/broadcast/scientific/hidden places ·
+  Thu darkest (cold cases, unexplained deaths, legends) · Fri historical/ancient · Sat disappearances · Sun internet/scientific/psychological.
+  The ideas_bank sections keep their old slot headings; they map to these categories:
+- Old slot headings (India time): **08:00** historical mysteries, ancient secrets, lost civilizations, mysterious discoveries · **13:00** disappearances
   (people, ships, flights, villages, expeditions) · **18:30** internet / broadcast / scientific / psychological / government mysteries, hidden places ·
   **21:30** the darkest: cold cases, unexplained deaths (respectfully), real events behind legends, paranormal claims (labelled as claims).
 - Take the first suitable unused case for the slot in `ideas_bank.md` (or a better one), never a case in story_log.json. Mix countries and continents;
@@ -112,14 +119,15 @@ verified, change the case. Save the agent's report into research.md.
   + one detail that didn't fit), COVER FRAME IDEA, and SOURCES (the URLs).
 - Push to the repo: `reels/<date>_<slug>.mp4` (the compressed final.mp4), `reels/<date>_<slug>_post.txt`, `reels/<date>_<slug>_research.md`,
   updated `factory/story_log.json` and `factory/ideas_bank.md`. Check the raw.githubusercontent.com URL returns 200 and the right size.
-- Buffer: org 6b1093d12f50aa0f8cc6bfa4, Instagram channel 6b1096578541f09ecb243f2e. `create_post` with `saveToDraft: true`, schedulingType automatic,
+- Buffer: org 6b1093d12f50aa0f8cc6bfa4, Instagram channel 6b1096578541f09ecb243f2e. `create_post` with `mode: "customScheduled"`, `dueAt: "<today>T18:30:00+05:30"` (if that time has already passed, `mode: "shareNow"`), schedulingType automatic,
   metadata.instagram {type:'reel', shouldShareToFeed:true, isAiGenerated:true}, assets [{video:{url:<raw url>}}], text = the CAPTION.
-  **Never publish or queue: the user approves drafts.**
+  **No approval step (owner, 2026-12-18): schedule it directly.** Never save it as a draft. Every gate (fact-check, quality, contact sheet) must pass first;
+  if any gate fails or a core fact can't be verified, DON'T post: save a draft instead and say why in the notification.
 - story_log.json entry: {date, slot, slug, case_no, title, country, category, status ("unsolved"/"solved"/"disputed"), hook, final_question,
   theories, sources, duration_s, file}. Mark the idea USED in ideas_bank.md.
-- Notify the user (PushNotification in scheduled runs): title, case number, hook, length, pinned-comment idea, "Draft ready: Buffer → Drafts → Add to Queue".
+- Notify the user (PushNotification in scheduled runs): title, case number, hook, length, pinned-comment idea, "Scheduled for 18:30 IST" (or what failed).
 
-## 10. Weekly learning (Sunday 21:30-slot run only, after the reel)
+## 10. Weekly learning (Sunday run only, after the reel)
 - `get_aggregated_post_metrics` + `list_posts` (with metrics) for the last 7 days. Rank by views, average watch time, shares, saves, comments.
 - Write `factory/insights.md`: which categories, countries, hooks, lengths, slots and ending questions won; what to do more/less. Refill
   `ideas_bank.md` to 40+ unused cases in the winning styles (each with a one-line status note). Commit and push.
@@ -127,5 +135,5 @@ verified, change the case. Save the agent's report into research.md.
 ## Never
 - Never present speculation, legends or witness claims as fact. Never accuse identifiable people. Never show gore or victims' bodies.
 - Never change the series look, narrator, theme or text style. Never put the investigator inside real events.
-- Never reuse another creator's footage, audio or characters; never draw real people's likeness from photos. Never post without approval.
+- Never reuse another creator's footage, audio or characters; never draw real people's likeness from photos. Never post a reel that failed a gate.
 - The old fictional examples (smiling_house, humming_town, train_finale) are for set-building technique only, not for story or tone.
