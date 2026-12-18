@@ -1651,5 +1651,33 @@
   ],
   "duration_s": 89.3,
   "file": "reels/2026-12-18_rok_runestone.mp4"
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "13:00",
+  "slug": "joshua_slocum",
+  "case_no": 56,
+  "title": "The Disappearance of Joshua Slocum, the man who sailed the world alone",
+  "country": "USA (Vineyard Haven, Martha's Vineyard, Massachusetts) / Atlantic; Slocum born Nova Scotia, Canada",
+  "category": "disappearance (sailor / vessel lost at sea)",
+  "status": "unsolved",
+  "hook": "He sailed forty-six thousand miles around the world... alone. Then he sailed out alone again... and was never seen again.",
+  "final_question": "So what happened to the Spray... somewhere south of Martha's Vineyard?",
+  "theories": [
+   "storm / capsize (Victor Slocum: ballast was cement, fixed in place)",
+   "run down by a steamer at night (Victor Slocum; third-hand Haiti account via E. R. Snow / C. H. Bond)",
+   "sailed on to start over (no confirmed sighting)"
+  ],
+  "sources": [
+   "https://www.biographi.ca/en/bio/slocum_joshua_13E.html",
+   "https://thecanadianencyclopedia.ca/en/article/joshua-slocum",
+   "https://en.wikipedia.org/wiki/Joshua_Slocum",
+   "https://en.wikipedia.org/wiki/Spray_(sailing_vessel)",
+   "https://woodenboat.com/online-exclusives/slocums-luck",
+   "https://www.yacht.de/en/special/people/portrait-joshua-slocum-the-tragic-hero/",
+   "https://explorersweb.com/?p=48367"
+  ],
+  "duration_s": 88.9,
+  "file": "reels/2026-12-18_joshua_slocum.mp4"
  }
 ]
