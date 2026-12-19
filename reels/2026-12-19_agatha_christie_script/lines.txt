@@ -1,0 +1,12 @@
+h1|bm_lewis|1.05|Eleven days missing... and she never fully explained why.
+h2|bm_lewis|1.05|December 1926... A car is found abandoned in Surrey, headlights still on.
+c1|bm_lewis|1.05|Inside: a fur coat, a suitcase, a driving licence. The name on it... Agatha Christie.
+e1|bm_lewis|1.05|Thousands of volunteers search the hills. Police drag the Silent Pool.
+r1|bm_lewis|1.05|But the strangest part... is where she turned up.
+p1|bm_lewis|1.05|More than two hundred miles north, in a spa hotel in Harrogate.
+p2|bm_lewis|1.05|She had signed in as Mrs Teresa Neele... the surname of her husband's lover.
+p3|bm_lewis|1.05|Two doctors said she had genuinely lost her memory.
+t1|bm_lewis|1.05|Theory one: a real breakdown, and genuine memory loss.
+t2|bm_lewis|1.05|Theory two: a plan, to punish her unfaithful husband.
+f1|bm_lewis|1.05|In her autobiography... she never wrote about those eleven days.
+f2|bm_lewis|1.05|So did she forget... or did she plan it?

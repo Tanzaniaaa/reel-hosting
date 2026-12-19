@@ -1703,5 +1703,30 @@
   ],
   "duration_s": 53.3,
   "file": "reels/2026-12-18_lycurgus_cup.mp4"
+ },
+ {
+  "date": "2026-12-19",
+  "slot": "18:30",
+  "slug": "agatha_christie",
+  "case_no": 58,
+  "title": "The Christie Disappearance: 11 days in December 1926",
+  "country": "United Kingdom (Newlands Corner, Surrey; Harrogate, Yorkshire, England)",
+  "category": "disappearance (person; found alive after 11 days, reason never fully explained)",
+  "status": "disputed",
+  "hook": "Eleven days missing... and she never fully explained why.",
+  "final_question": "So did she forget... or did she plan it? (FORGOT or PLANNED?)",
+  "theories": [
+   "genuine memory loss / breakdown (family, two doctors, Janet Morgan, Andrew Norman)",
+   "staged to punish her unfaithful husband (Jared Cade, other biographers)"
+  ],
+  "sources": [
+   "https://www.nationalarchives.gov.uk/explore-the-collection/stories/police-report-disappearance-agatha-christie/",
+   "https://www.smithsonianmag.com/history/agatha-christie-disappeared-for-11-days-in-december-1926-what-really-happened-when-the-beloved-novelist-went-missing-180989926/",
+   "https://www.nationalgeographic.com/history/article/agatha-christie-mystery-disappearance-theories",
+   "https://www.history.com/articles/agatha-christie-disappearance-mystery",
+   "https://www.countryfile.com/famous-people/agatha-christie-disappearance"
+  ],
+  "duration_s": 58.0,
+  "file": "reels/2026-12-19_agatha_christie.mp4"
  }
 ]

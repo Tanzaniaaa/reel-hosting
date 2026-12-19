@@ -1,3 +1,23 @@
+# LAST REELS DIAGNOSIS (2026-12-19, Saturday run · Buffer metrics as of 2026-12-19 05:09 UTC)
+| reel (sent UTC) | views | reach | avg watch | completion | saves/shares/comments | fan_score | drop_line |
+|---|---|---|---|---|---|---|---|
+| Slocum #056 (19 Dec 03:32) | 0 | 0 | - | - | - | - | metrics lag (~24 h) |
+| Lycurgus Cup #057 (18 Dec 13:02, first retention-v3 reel, 53 s) | 121 | 112 | **14.6 s** | 27 % | 0/0/0 | 0 | **e1 "Its figures are cut from the glass itself: a king, trapped by a vine."** (12.3-16.7 s) |
+| Crying Boy #050 (18 Dec 02:32, 88 s) | 144 | 120 | 25.9 s | 29 % | 1/0/0 | 0.83 | unknown (no script folder) |
+| Tutankhamun curse (17 Dec 16:03) | 0 | 0 | - | - | - | - | still 0 after 2 days: check it actually published |
+| Sailing Stones (17 Dec 14:33) | 2 | 2 | 41.1 s | 48 % | 0/0/0 | 0 | too few views |
+| Plain of Jars (17 Dec 14:32) | 5 | 8 | 22.1 s | 24 % | 0/0/0 | 0 | too few views |
+| Bhangarh (17 Dec 14:31) | 125 | 112 | 11.0 s | 12 % | 0/1/0 | 0.89 | opening |
+Case Files median (39 reels with views): 114 views, 22.1 s avg watch, fan_score 0. Best fan_score still Kecksburg 2.12 (object + exact date + claim).
+**Diagnosis:** Lycurgus passed the opening test (121 views, at the median) but lost people at 12-16 s. The hook ("changes colour") was PAID OFF ON SCREEN by 8 s
+(green → red flip), then lines 3-4 were context + description (era, carved figures): nothing new and strange, no open loop. Viewers left right there.
+Shorter length alone (53 s vs 88 s) did not raise completion (27 % vs 26-29 %).
+**Fixes applied to #058 Christie (19 Dec):** (1) the hook asks a question that is only answered (or not) at the end ("11 days missing... never fully explained why"),
+so nothing is paid off early; (2) every line from 4-22 s is a new, stranger verified fact (car with headlights on → the name on the licence revealed at ~15 s →
+manhunt) and the re-hook lands at 22.5 s; no descriptive line; (3) object-first frame (the abandoned car, headlights on) + number on screen;
+(4) FORGOT or PLANNED? on screen, in the caption and the pinned comment.
+**Rule added:** never resolve the hook's promise before ~30 s; a line that only describes (what something looks like, when/where it was made) never goes in 8-22 s.
+
 # LAST REELS DIAGNOSIS (2026-12-18, evening run · Buffer metrics still as of 2026-12-18 06:09 UTC: no refresh since the morning run)
 | reel (sent UTC) | views | reach | avg watch | completion | saves/shares/comments | fan_score | drop_line |
 |---|---|---|---|---|---|---|---|
