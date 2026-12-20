@@ -1728,5 +1728,29 @@
   ],
   "duration_s": 58.0,
   "file": "reels/2026-12-19_agatha_christie.mp4"
+ },
+ {
+  "date": "2026-12-20",
+  "slot": "18:30",
+  "slug": "bloop",
+  "case_no": 59,
+  "title": "The Bloop: the 1997 underwater sound heard more than 5,000 km away",
+  "country": "South Pacific Ocean (~50 S 100 W; recorded by NOAA, USA); Antarctica (explanation)",
+  "category": "scientific / sound mystery (officially explained as an icequake)",
+  "status": "disputed",
+  "hook": "One underwater sound... heard more than five thousand kilometres away.",
+  "final_question": "So was it ice... or something alive? (ICE or ANIMAL?)",
+  "theories": [
+   "icequake: Antarctic ice cracking (NOAA official finding, 2012)",
+   "unknown large animal (2002 speculation; no known animal that loud)"
+  ],
+  "sources": [
+   "https://pmel.noaa.gov/acoustics/sounds/bloop.html",
+   "https://oceanservice.noaa.gov/facts/bloop.html",
+   "https://www.popsci.com/environment/sea-monster-bloop-sound/",
+   "https://en.wikipedia.org/wiki/Bloop"
+  ],
+  "duration_s": 58.4,
+  "file": "reels/2026-12-20_bloop.mp4"
  }
 ]

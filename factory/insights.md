@@ -1,3 +1,50 @@
+# LAST REELS DIAGNOSIS (2026-12-20, Sunday run · Buffer metrics as of 2026-12-20 04:09 UTC)
+| reel (sent UTC) | views | reach | avg watch | completion | saves/shares/comments | fan_score | drop_line |
+|---|---|---|---|---|---|---|---|
+| Christie carousel (20 Dec 07:02) | - | - | - | - | - | - | metrics lag (sent after the last refresh) |
+| Slocum carousel (20 Dec 03:31) | 0 | 0 | - | - | - | - | metrics lag |
+| Christie #058 (19 Dec 13:01, 57 s, ~15 h of data) | 104 | 98 | **7.9 s** | 14 % | 0/0/0 | 0 | **h2 "December 1926... A car is found abandoned in Surrey, headlights still on."** (4.3-10.5 s) |
+| Lycurgus carousel (19 Dec 07:02) | 0 | 0 | - | - | 0/0/0 | 0 | carousels: 0 views on every one so far |
+| Slocum #056 (19 Dec 03:32, 88 s) | 1 | 1 | 2.7 s | 3 % | 0/0/0 | 0 | not tested by Instagram after 24 h (sea/biography opening, old v2 script) |
+| Lycurgus Cup #057 (18 Dec 13:02, 53 s) | 124 | 114 | 15.2 s | 29 % | 0/0/0 | 0 | e1 "Its figures are cut from the glass itself..." (12.3-16.7 s) |
+| Crying Boy #050 (18 Dec 02:32, 88 s) | 144 | 120 | 25.9 s | 29 % | 1/0/0 | 0.83 | unknown (no script folder) |
+Case Files median (41 reels with views): 104 views, 21.7 s avg watch, fan_score 0. Best fan_score still Kecksburg 2.12; best views UVB-76 (845, a SOUND + number).
+**Diagnosis:** Christie reached the median (104 views) but viewers left after 7.9 s, the worst hold of the v3 reels: the hook "Eleven days missing... and she never
+fully explained why" was abstract (no image to check, the number was a duration), and line 2 OPENED ON A DATE ("December 1926...") at 4.3 s, exactly the
+pattern the playbook bans for line 1. People swiped as the date line started. Lycurgus (15.2 s) held twice as long with an object-first, concrete hook.
+Carousels have had 0 views on all three so far (Instagram reports image posts differently, or they are not being distributed): keep watching; don't judge yet.
+**Fixes applied to #059 The Bloop (20 Dec):** (1) hook = a concrete, checkable, strange fact with a big number in the first words ("One underwater sound...
+heard more than five thousand kilometres away") over ONE lit object (the 1997 chart recorder with a huge red spike) + "HEARD 5,000+ KM AWAY. WHAT MADE IT?";
+(2) NO line starts with a date (1997 sits mid-sentence in line 2); (3) a sound effect from frame 1 (a low rising tone) so the first second is not silent;
+(4) every line 5-22 s is a new escalation (sped up 16x = "bloop"; 3x farther than a blue whale), re-hook at 22 s; (5) sound case = the UVB-76 pattern (best views).
+**Rule added:** no line in the first 10 s may begin with a date or a year; the hook must name something the viewer can SEE in frame 1.
+
+# INSIGHTS (weekly learning) · week ending Sun 2026-12-20
+Data: Buffer, Instagram @tinyblockworld, posts sent 13-20 Dec 2026 (metrics refreshed 2026-12-20 04:09 UTC; ~24 h lag, so the 20 Dec carousels have no data).
+Aggregate (get_aggregated_post_metrics, 13-20 Dec): 10 posts · 505 views · reach 455 · 0 reactions · 0 comments · 1 share · 1 save · 0 follows ·
+avg watch 15.7 s · eng. 0.44 %. (Previous week: 2,692 views from 28 posts.) Fewer posts, but views per post are flat (~50) and engagement fell to almost zero.
+
+| reel | len | views | avg watch | completion | fan_score | note |
+|---|---|---|---|---|---|---|
+| Crying Boy | 88 s | 144 | 25.9 s | 29 % | 0.83 | cursed OBJECT + "firefighters said" |
+| Bhangarh | 89 s | 125 | 11.0 s | 12 % | 0.89 | place + rule; lost in the opening |
+| Lycurgus Cup (v3) | 53 s | 124 | 15.2 s | 28 % | 0 | object-first; lost at a descriptive line (12-16 s) |
+| Christie (v3) | 58 s | 104 | 7.9 s | 14 % | 0 | abstract hook + date-led line 2: lost at 4-8 s |
+| Plain of Jars / Sailing Stones / Tut curse / Slocum | 85-90 s | 0-5 | - | - | 0 | not distributed (4 of 8 reels): three were posted within 2 min on 17 Dec; Slocum opened on the sea |
+| 3 carousels | - | 0 | - | - | 0 | 0 views each: carousels are not being shown; keep one per day only while it costs nothing, and re-check next Sunday |
+
+## Lessons (week 3)
+1. **Reach is flat at ~100-145 views for reels that get tested; 4 of 8 reels got almost none.** Not distributed = posted minutes apart (17 Dec) or a sea/landscape first frame (Slocum). One reel a day at 18:30 since 18 Dec removes the clustering.
+2. **The first 5 seconds decide everything now:** avg watch 7.9-15 s on v3 reels. A concrete thing you can SEE + a number beats an abstract hook ("11 days missing"). Never start a line with a date in the first 10 s.
+3. **Shorter alone didn't raise completion** (53-58 s reels: 14-29 %, same as 88 s reels). What holds is a chain of new strange facts with no descriptive/background line.
+4. **Engagement collapsed:** 0 reactions and 0 comments all week. The one-word ask is on screen, in the caption and pinned, but nobody answered. Next: make the ask a genuine disagreement the viewer can win (two answers that both have evidence), and answer the first comment fast (owner).
+5. **Best formats over three weeks:** SOUND + number (UVB-76 845 views) and ancient OBJECT + number (Antikythera 806, Indus 408, Phaistos 73 % completion). Today's reel (The Bloop) tests the sound pattern again.
+
+## Do more / less (week 4)
+- MORE: sounds and signals (Upsweep, Wow-style signals), museum objects with one number, India/Asia objects (Sigiriya, Priest-King, Konark legend), clear "the record says" framing.
+- MORE: first frame = one lit object, centred, with the hook headline; a sound from frame 1.
+- LESS: date-first lines, landscapes/sea first frames, descriptive lines between 5 and 22 s, abstract hooks without a visible thing.
+
 # LAST REELS DIAGNOSIS (2026-12-19, Saturday run · Buffer metrics as of 2026-12-19 05:09 UTC)
 | reel (sent UTC) | views | reach | avg watch | completion | saves/shares/comments | fan_score | drop_line |
 |---|---|---|---|---|---|---|---|

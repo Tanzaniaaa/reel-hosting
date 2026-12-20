@@ -1,0 +1,11 @@
+h1|bm_lewis|1.05|One underwater sound... heard more than five thousand kilometres away.
+c1|bm_lewis|1.05|NOAA's hydrophones caught it in 1997, deep in the South Pacific.
+e1|bm_lewis|1.05|It rose in pitch for about a minute. Sped up sixteen times... "bloop".
+e2|bm_lewis|1.05|A blue whale carries about sixteen hundred kilometres. This went more than three times as far.
+r1|bm_lewis|1.05|Then a NOAA scientist made a striking comparison.
+p1|bm_lewis|1.05|If it was an animal... it was far more powerful than any animal on Earth.
+p2|bm_lewis|1.05|One theory on CNN: a giant squid. But giant squid aren't known to make sounds.
+t1|bm_lewis|1.05|NOAA's answer: ice. An iceberg cracking off Antarctica.
+t2|bm_lewis|1.05|The other theory: an animal. But no known animal is that loud.
+f1|bm_lewis|1.05|Ice fits the recordings... but no one saw what made the sound in 1997.
+f2|bm_lewis|1.05|So was it ice... or something alive?

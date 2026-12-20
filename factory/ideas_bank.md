@@ -67,7 +67,7 @@ Cases marked ⚠ need extra care (named people, families, recent events): keep t
 38. [USED 2026-12-07 #013] Cicada 3301 · internet · 2012–2014 → recruiting puzzles across the world → organisers never identified.
 39. [USED 2026-12-13 #037; 2026 NTNU PLOS One study: most hum hearers likely low-frequency tinnitus] The Taos Hum · New Mexico → a low hum only some people hear → unexplained; studies inconclusive.
 40. [USED 2026-12-08 #017] The Hessdalen Lights · Norway → floating lights in a valley since the 1930s → studied by scientists; cause unknown (ionised dust theories).
-41. The Bloop · Pacific · 1997 → an ultra-loud underwater sound → NOAA: most likely an icequake. Tell as "the monster that wasn't".
+41. [USED 2026-12-20 #059; NOAA PMEL/Ocean Service: icequake; sensors ~4,800 km apart, heard >5,000 km] The Bloop · Pacific · 1997 → an ultra-loud underwater sound → NOAA: most likely an icequake. Tell as "the monster that wasn't".
 42. [USED 2026-12-09 #021] The Phantom of Heilbronn · Europe · 1993–2009 → one woman's DNA at 40 crime scenes → SOLVED: contaminated cotton swabs. Psychological/forensic twist.
 43. [USED 2026-12-10 #025] Jatinga · Assam, India → birds fall from the sky on misty nights → explained partly (disorientation by lights + fog); the folklore is the mystery.
 44. [USED 2026-12-11 #029] The Toynbee Tiles · USA/South America → messages embedded in asphalt → creator partly identified by researchers; meaning still unclear.
@@ -112,3 +112,15 @@ Cases marked ⚠ need extra care (named people, families, recent events): keep t
 103. The Dybbuk Box · USA · 2003 → a wine cabinet sold on eBay as haunted → its creator said in 2021 he made the story up: "the story that wasn't". Object.
 104. The Basano Vase · Italy → a silver vase with a deadly legend and a note "Beware..." → LEGEND; very poor sources: check before use, label.
 105. [USED 2026-12-17 #054, 21:30 slot; fake shrine 'translation' from Silverman (WHE), 6 of 26 = Winlock 1934 tally] The Curse of Tutankhamun · Egypt · 1922-23 → newspapers blamed Carnarvon's death on a curse → LEGEND; BMJ 2002 cohort study found no effect.
+
+## Added 2026-12-20 (weekly learning: winning styles = one OBJECT or SOUND you can see/hear + a precise number; status notes are starting points only)
+106. The Upsweep · equatorial Pacific · 1991-94 → a rising sound recorded by NOAA every spring/autumn → source still unidentified (NOAA: possibly volcanic). SOUND + number. Sunday/Wednesday.
+107. The Yonaguni Monument · Japan → stepped underwater rock terraces → natural sandstone (most geologists) vs man-made (Masaaki Kimura): DISPUTED; label. Object/place, Asia.
+108. Kryptos · CIA headquarters, Virginia, USA · 1990 → a sculpture with 4 coded passages; K4 unsolved for 35 years → STATUS-CHECK: 2025 reports of the K4 answer found in archives / auction; tell honestly. Object + number.
+109. The Nazca-style "Sajama Lines" · Bolivia → thousands of km of straight paths → purpose debated; check sources. Place + number, South America.
+110. The Marfa lights · Texas, USA → night lights reported since the 1880s claim → UT Dallas students' 2004 study: most are car headlights; tell as mostly explained.
+111. The Mohenjo-daro "Priest-King" bust · Pakistan → the most famous Indus sculpture; nobody knows who he was → unknown; Asia object.
+112. The Sigiriya mirror wall · Sri Lanka → a 1,500-year-old polished wall with 1,800+ graffiti poems → why the rock fortress was built and abandoned is debated; Asia object.
+113. The Konark Sun Temple's "magnet" legend · Odisha, India → a legend says a giant lodestone held the iron statue in the air → LEGEND vs record (ASI); "the story that wasn't". India object.
+114. The Shigir Idol · Urals, Russia → a wooden idol ~11,500-12,000 years old (2018 dating), twice as old as the pyramids → meaning of its carvings unknown. Object + number.
+115. The Dendera 'light' reliefs · Egypt → temple reliefs claimed to show lamps → mainstream: a lotus and snake (myth); 'the story that wasn't'. Object.
