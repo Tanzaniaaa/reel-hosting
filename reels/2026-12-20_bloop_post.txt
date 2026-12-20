@@ -1,5 +1,5 @@
 CAPTION
-In 1997, one underwater sound was heard more than 5,000 km away. Nobody saw what made it.
+One underwater sound was heard more than 5,000 km away in 1997. Nobody saw what made it.
 
 Watch till the end for NOAA's answer, and what it still can't prove.
 
@@ -22,3 +22,5 @@ https://pmel.noaa.gov/acoustics/sounds/bloop.html
 https://oceanservice.noaa.gov/facts/bloop.html
 https://www.popsci.com/environment/sea-monster-bloop-sound/
 https://en.wikipedia.org/wiki/Bloop
+
+Buffer: reel post 6b27bcd9425e7504c49f187a scheduled 2026-12-20 18:30 IST; carousel post 6b27bce5544619e1600380b5 scheduled 2026-12-21 12:30 IST.
