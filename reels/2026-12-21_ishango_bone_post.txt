@@ -24,3 +24,7 @@ https://www.naturalsciences.be/en/museum/exhibitions-activities/exhibitions/250-
 https://en.wikipedia.org/wiki/Ishango_bone
 https://arxiv.org/pdf/1204.1019
 https://www.historyofinformation.com/detail.php?id=2
+
+BUFFER:
+reel 6b290adf7730a6ffb0e09264 (scheduled 2026-12-21 18:30 IST)
+carousel 6b290aed7730a6ffb0e09590 (scheduled 2026-12-22 12:30 IST)
