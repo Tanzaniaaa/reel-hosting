@@ -1,0 +1,12 @@
+h1|bm_lewis|1.05|A bone nearly twenty thousand years old... with one hundred and sixty-eight notches.
+c1|bm_lewis|1.05|It was dug up in 1950 at Ishango, by Lake Edward, in the Congo.
+e1|bm_lewis|1.05|A chip of quartz is still fixed to one end. The notches run in three columns.
+r1|bm_lewis|1.05|And one column hides something stranger.
+e2|bm_lewis|1.05|The groups pair up. Three and six. Four and eight. Five and ten.
+e3|bm_lewis|1.05|Two of the columns each add up to exactly sixty.
+p1|bm_lewis|1.05|And the left column reads eleven, thirteen, seventeen, nineteen... exactly the prime numbers between ten and twenty.
+p2|bm_lewis|1.05|Design... or coincidence? Researchers still disagree.
+t1|bm_lewis|1.05|Theory one: a six-month lunar calendar, proposed by Alexander Marshack.
+t2|bm_lewis|1.05|Theory two: a counting tool... maybe early arithmetic.
+f1|bm_lewis|1.05|No one knows who carved it... or what they were counting.
+f2|bm_lewis|1.05|So was it a calendar... or maths?

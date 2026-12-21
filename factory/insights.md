@@ -1,3 +1,25 @@
+# LAST REELS DIAGNOSIS (2026-12-21, Monday run · Buffer metrics as of 2026-12-21 03:09 UTC)
+| reel (sent UTC) | views | reach | avg watch | completion | saves/shares/comments | fan_score | drop_line |
+|---|---|---|---|---|---|---|---|
+| Bloop carousel (21 Dec 07:04) | - | - | - | - | - | - | metrics lag (sent after the last refresh) |
+| Bloop #059 (20 Dec 13:01, 58 s, ~14 h of data) | 110 | 100 | **17.0 s** | 29 % | 0/0/0 | 0 | **e2 "A blue whale carries about sixteen hundred kilometres. This went more than three times as far."** (15.9-21.5 s) |
+| Christie carousel (20 Dec 07:02) | 0 | 0 | - | - | 0/0/0 | 0 | carousels: 0 views on all four so far |
+| Slocum carousel (20 Dec 03:31) | 0 | 0 | - | - | 0/0/0 | 0 | 0 views |
+| Christie #058 (19 Dec 13:01, 58 s) | 105 | 99 | 7.9 s | 14 % | 0/0/0 | 0 | h2 date-led line (4.3-10.5 s) |
+| Slocum #056 (19 Dec 03:32, 89 s) | 1 | 1 | 2.7 s | 3 % | 0/0/0 | 0 | not tested |
+| Lycurgus Cup #057 (18 Dec 13:02, 53 s) | 124 | 114 | 15.2 s | 28 % | 0/0/0 | 0 | e1 descriptive line (12.3-16.7 s) |
+Case Files median (42 reels with views): 108 views, 21.6 s avg watch, fan_score 0.
+**Diagnosis:** The Bloop got tested (110 views, at the median) and held 17.0 s, the BEST of the three retention-v3 reels (Lycurgus 15.2, Christie 7.9): the
+concrete hook + sound from frame 1 + no date-first line worked for the opening. Viewers then left at e2 (15.9-21.5 s), a COMPARISON/EXPLANATION line
+(blue whale distance vs the Bloop) that repeated the hook's idea ("far") instead of adding a new strange thing; the re-hook only arrived at 22 s, after
+they had gone. Engagement is still zero on every post (0 likes/comments since 18 Dec); carousels still get 0 views.
+**Fixes applied to #060 Ishango Bone (21 Dec):** (1) re-hook moved earlier, to 16.6 s ("And one column hides something stranger."), right after the first two
+facts, and paid off at 28 s (the primes); (2) no comparison/explanation line before 28 s: every line 5-28 s is a new thing you can SEE on the object
+(quartz tip, three columns, doubled groups appearing as glowing numbers, two columns = 60); (3) object-first frame (lit bone, centred) + "168 NOTCHES.
+20,000 YEARS OLD." + a scratching sound from frame 1; (4) ask = a genuine two-sided disagreement with evidence for both: CALENDAR or MATHS?, and the
+caption asks "which side, and why".
+**Rule added:** between 8 and 22 s never use a comparison line ("X is bigger/farther than Y"); the re-hook must land before 18 s.
+
 # LAST REELS DIAGNOSIS (2026-12-20, Sunday run · Buffer metrics as of 2026-12-20 04:09 UTC)
 | reel (sent UTC) | views | reach | avg watch | completion | saves/shares/comments | fan_score | drop_line |
 |---|---|---|---|---|---|---|---|

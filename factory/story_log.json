@@ -1752,5 +1752,29 @@
   ],
   "duration_s": 58.4,
   "file": "reels/2026-12-20_bloop.mp4"
+ },
+ {
+  "date": "2026-12-21",
+  "slot": "18:30",
+  "slug": "ishango_bone",
+  "case_no": 60,
+  "title": "The Ishango Bone: 168 notches, nearly 20,000 years old",
+  "country": "Democratic Republic of the Congo (Ishango, Lake Edward); kept in Brussels, Belgium",
+  "category": "historical / ancient object (purpose debated)",
+  "status": "unsolved",
+  "hook": "A bone nearly twenty thousand years old... with one hundred and sixty-eight notches.",
+  "final_question": "So was it a calendar... or maths? (CALENDAR or MATHS?)",
+  "theories": [
+   "six-month lunar calendar (Alexander Marshack)",
+   "counting tool / arithmetic (de Heinzelin 1957; base-12 reading by Pletser & Huylebrouck)"
+  ],
+  "sources": [
+   "https://www.naturalsciences.be/en/museum/exhibitions-activities/exhibitions/250-years-of-natural-sciences/the-ishango-bone",
+   "https://en.wikipedia.org/wiki/Ishango_bone",
+   "https://arxiv.org/pdf/1204.1019",
+   "https://www.historyofinformation.com/detail.php?id=2"
+  ],
+  "duration_s": 58.7,
+  "file": "reels/2026-12-21_ishango_bone.mp4"
  }
 ]

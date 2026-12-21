@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20 (metrics as of 2026-12-20T04:09Z)",
+ "updated": "2026-12-21 (metrics as of 2026-12-21T03:09Z)",
  "reels": [
   {
    "sent_utc": "2026-12-01T15:52",
@@ -943,7 +943,7 @@
    "views": 0,
    "reach": 0,
    "avg_watch_s": 0,
-   "completion_pct": 0,
+   "completion_pct": 0.0,
    "likes": 0,
    "saves": 0,
    "shares": 0,
@@ -1030,14 +1030,14 @@
    "duration_s": 57.767,
    "format": "case_files",
    "kind": "reel",
-   "views": 104,
-   "reach": 98,
+   "views": 105,
+   "reach": 99,
    "likes": 0,
    "saves": 0,
    "shares": 0,
    "comments": 0,
-   "avg_watch_s": 7.93,
-   "completion_pct": 13.7,
+   "avg_watch_s": 7.88,
+   "completion_pct": 13.6,
    "fan_score": 0.0,
    "drop_line": "h2 \"December 1926... A car is found abandoned in Surrey, headlights still on.\" (4.3-10.5 s): opening failed"
   },
@@ -1072,6 +1072,40 @@
    "comments": 0,
    "fan_score": 0,
    "drop_line": "metrics lag"
+  },
+  {
+   "sent_utc": "2026-12-20T13:01",
+   "slug": "2026-12-20_bloop",
+   "caption_start": "One underwater sound was heard more than 5,000 km away in 19",
+   "duration_s": 58.37,
+   "format": "case_files",
+   "kind": "reel",
+   "views": 110,
+   "reach": 100,
+   "avg_watch_s": 17.01,
+   "likes": 0,
+   "saves": 0,
+   "shares": 0,
+   "comments": 0,
+   "completion_pct": 29.1,
+   "fan_score": 0.0,
+   "drop_line": "e2 \"A blue whale carries about sixteen hundred kilometres. This went more than three times as far.\" (15.9-21.5 s): a comparison/explanation line"
+  },
+  {
+   "sent_utc": "2026-12-21T07:04",
+   "slug": "2026-12-20_bloop",
+   "caption_start": "One underwater sound was heard more than 5,000 km away in 19",
+   "duration_s": null,
+   "format": "case_files",
+   "kind": "carousel",
+   "views": 0,
+   "reach": 0,
+   "likes": 0,
+   "saves": 0,
+   "shares": 0,
+   "comments": 0,
+   "fan_score": 0,
+   "drop_line": "metrics lag (sent after last refresh)"
   }
  ]
 }

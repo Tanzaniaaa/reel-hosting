@@ -31,7 +31,7 @@ Cases marked ⚠ need extra care (named people, families, recent events): keep t
 69. The Saqqara Bird · Egypt → a wooden "bird" that looks like a glider → mainstream: a toy or weathervane; label theories.
 70. The Mask of Agamemnon · Mycenae, Greece → the famous gold mask may be centuries older than Agamemnon, and some scholars question parts of its discovery story → DISPUTED; label.
 83. The Piri Reis map · Ottoman Empire (Turkey) · 1513 → a map drawn from 20+ older sources, including one by Columbus → the "Antarctica" claim is rejected by historians; tell the real mystery (the lost Columbus map).
-84. The Ishango Bone · DR Congo · c. 20,000 years old → a bone with grouped notches → counting tool or lunar calendar? DEBATED.
+84. [USED 2026-12-21 #060; groups 3&6,4&8,10&5 (museum); G=11,13,17,19; dating debated] The Ishango Bone · DR Congo · c. 20,000 years old → a bone with grouped notches → counting tool or lunar calendar? DEBATED.
 85. Linear A · Crete · c. 1800–1450 BCE → hundreds of tablets in a script nobody can read → undeciphered (Linear B was read in 1952; Linear A was not).
 86. [USED 2026-12-18 #055; wall history per RAÄ: tithe-barn wall 1670s, church porch 1843, removed 1862; Nordby ~60 articles (2016)] The Rök Runestone · Sweden · c. 800 CE → the longest runic inscription in the world → meaning debated (2020 study: worries about climate cold).
 87. [USED 2026-12-17 #051; 2021 PLOS One OSL c.1240-660 BC at 2 sites; 2026 Antiquity: 37 people in one jar, AD 890-1160] The Plain of Jars · Laos → thousands of stone jars up to 3 m tall → linked to burials (UNESCO); who carved them is still unclear.
