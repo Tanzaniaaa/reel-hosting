@@ -1,3 +1,24 @@
+# LAST REELS DIAGNOSIS (2026-12-22, Tuesday run · Buffer metrics as of 2026-12-22 02:10 UTC)
+| reel (sent UTC) | views | reach | avg watch | completion | saves/shares/comments | fan_score | drop_line |
+|---|---|---|---|---|---|---|---|
+| Ishango carousel (22 Dec 07:04) | - | - | - | - | - | - | metrics lag (sent after the last refresh) |
+| Ishango #060 (21 Dec 13:03, 58.7 s, ~13 h of data) | 135 | 119 | **21.0 s** | 36 % | 0/0/0 (1 like) | 0 | **e2 "The groups pair up. Three and six. Four and eight. Five and ten."** (19.6-23.6 s) |
+| Bloop carousel (21 Dec 07:04) | 0 | 0 | - | - | 0/0/0 | 0 | carousels: 0 views on all five so far |
+| Bloop #059 (20 Dec 13:01, 58 s) | 110 | 100 | 17.0 s | 29 % | 0/0/0 | 0 | e2 comparison line (15.9-21.5 s) |
+| Christie #058 (19 Dec 13:01, 58 s) | 105 | 99 | 7.9 s | 14 % | 0/0/0 | 0 | h2 date-led line (4.3-10.5 s) |
+| Slocum #056 (19 Dec 03:32, 89 s) | 1 | 1 | 2.7 s | 3 % | 0/0/0 | 0 | not tested |
+| Lycurgus Cup #057 (18 Dec 13:02, 53 s) | 124 | 114 | 15.2 s | 28 % | 0/0/0 | 0 | e1 descriptive line (12.3-16.7 s) |
+Case Files median (43 reels with views): 110 views, 21.5 s avg watch, fan_score 0.
+**Diagnosis:** Ishango is the best retention-v3 reel so far: 135 views (above median), 21.0 s avg watch, 36 % completion, and the first like since
+18 Dec. The object-first frame + number hook + earlier re-hook (16.6 s) worked: v3 hold has risen 7.9 → 15.2 → 17.0 → 21.0 s. Viewers left at e2
+(19.6-23.6 s), a LIST of numbers ("three and six, four and eight...") that sat BETWEEN the re-hook and its payoff (27.5 s): the loop was opened, then
+the viewer was asked to do arithmetic for 8 s before getting the answer. Engagement is still almost zero; carousels still get 0 views.
+**Fixes applied to #061 Andrée Balloon (22 Dec):** (1) the re-hook ("But the strangest part is the ending.", 20.3 s) is paid off in the VERY NEXT line
+(23.0 s): no line between a loop and its payoff; (2) no number lists or sequences anywhere: one number per line max, each with a picture (33 years,
+65 hours, three months); (3) object-first frame again (1890s camera + film rolls on the ice) with sound from frame 1 (Arctic wind + shutter clicks);
+(4) the ask is a concrete two-sided choice the viewer can argue (COLD or BEAR MEAT?) and the caption asks "tell us why".
+**Rule added:** a re-hook must be paid off within the next line (≤ 5 s); never put a list of 3+ numbers in a reel line.
+
 # LAST REELS DIAGNOSIS (2026-12-21, Monday run · Buffer metrics as of 2026-12-21 03:09 UTC)
 | reel (sent UTC) | views | reach | avg watch | completion | saves/shares/comments | fan_score | drop_line |
 |---|---|---|---|---|---|---|---|

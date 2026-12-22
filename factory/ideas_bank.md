@@ -58,6 +58,7 @@ Cases marked ⚠ need extra care (named people, families, recent events): keep t
 90. [USED 2026-12-15 #044; 2015 Rome prosecutors: Venezuela 1955-59 (disputed); presumed-death decree Dec 2024] Ettore Majorana · Italy · 1938 → a brilliant physicist vanishes after a ferry trip → 2015 Rome prosecutors concluded he was alive in Venezuela 1955–59; why he left is unknown.
 91. [USED 2026-12-16 #048] Glen and Bessie Hyde · Grand Canyon, USA · 1928 → honeymoon rafters vanish; their boat found upright, fully supplied → never found.
 92. [USED 2026-12-17 #052; DCB/CE: $1M deposited 2 Dec, Flock left 5:30 pm, case closed 1960] Ambrose Small · Toronto, Canada · 1919 → a theatre millionaire vanishes the day after selling his theatres → never found.
+93b. [USED 2026-12-22 #061; Svalbard Museum: cause 'remains a mystery'; 93 of ~240 frames saved] Andrée's Arctic balloon expedition · Svalbard / Kvitøya · 1897 → balloon down on the ice, three men reach White Island and die; camp + film found 1930 → cause of death unknown.
 93. [USED 2026-12-19 #058; police report: car at Newlands Corner, headlights on; found Swan Hydro Harrogate as Teresa Neele; autobiography silent] Agatha Christie · Surrey/Harrogate, England · 1926 → the crime writer vanishes for 11 days → found alive; why never fully explained.
 
 ## 18:30 · Internet, broadcast, scientific, psychological, government mysteries, hidden places

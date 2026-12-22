@@ -1776,5 +1776,31 @@
   ],
   "duration_s": 58.7,
   "file": "reels/2026-12-21_ishango_bone.mp4"
+ },
+ {
+  "date": "2026-12-22",
+  "slot": "18:30",
+  "slug": "andree_balloon",
+  "case_no": 61,
+  "title": "The Andrée Balloon Expedition: film found in Arctic ice after 33 years",
+  "country": "Sweden / Svalbard, Norway (Danes Island; pack ice; Kvitøya)",
+  "category": "disappearance (polar expedition; found 1930, cause of death unknown)",
+  "status": "unsolved",
+  "hook": "This film lay in Arctic ice for thirty-three years... and some of it still developed.",
+  "final_question": "So was it the cold... or the meat? (COLD or BEAR MEAT?)",
+  "theories": [
+   "cold and exhaustion (Kjellström; sealers at the camp)",
+   "trichinosis from polar bear meat (Ernst Tryde, 1952; disputed)"
+  ],
+  "sources": [
+   "https://svalbardmuseum.no/en/the-andre-expedition",
+   "https://www.grennamuseum.se/en/?p=7965",
+   "https://www.nationalgeographic.com/premium/article/balloonists-disappear-north-pole-photographs",
+   "https://en.wikipedia.org/wiki/Nils_Strindberg",
+   "https://news.ki.se/the-final-diary-entries-by-polar-adventurer-andree",
+   "https://www.historicmysteries.com/history/andree-balloon-expedition/40194/"
+  ],
+  "duration_s": 54.1,
+  "file": "reels/2026-12-22_andree_balloon.mp4"
  }
 ]

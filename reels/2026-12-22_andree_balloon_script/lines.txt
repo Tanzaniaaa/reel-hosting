@@ -1,0 +1,12 @@
+h1|bm_lewis|1.05|This film lay in Arctic ice for thirty-three years... and some of it still developed.
+c1|bm_lewis|1.05|It belonged to three Swedes trying to fly a balloon to the North Pole.
+e1|bm_lewis|1.05|Their balloon iced up and came down on the pack ice after sixty-five hours.
+e2|bm_lewis|1.05|The photos show the wreck... their camp... and nearly three months on the ice.
+r1|bm_lewis|1.05|But the strangest part is the ending.
+p1|bm_lewis|1.05|In early October they reached White Island... with food and equipment.
+p2|bm_lewis|1.05|And within two weeks... the writing stops.
+p3|bm_lewis|1.05|Thirty-three years later, a Norwegian expedition found the camp, the diaries, and the film.
+t1|bm_lewis|1.05|Theory one: cold and exhaustion finally caught up with them.
+t2|bm_lewis|1.05|Theory two: a parasite in the polar bear meat they ate.
+f1|bm_lewis|1.05|The cause of death has never been established.
+f2|bm_lewis|1.05|So was it the cold... or the meat?
