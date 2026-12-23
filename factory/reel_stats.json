@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-22 (metrics as of 2026-12-22T02:10Z)",
+ "updated": "2026-12-23T10:50Z (Buffer metrics as of 2026-12-23 01:10 UTC)",
  "reels": [
   {
    "sent_utc": "2026-12-01T15:52",
    "slug": null,
-   "caption_start": "Would YOU open the last door? \ud83e\udd14\ud83d\udeaa Be honest \ud83d\udc47 (Part 2 coming ",
+   "caption_start": "Would YOU open the last door? 🤔🚪 Be honest 👇 (Part 2 coming ",
    "duration_s": null,
    "views": 1806,
    "reach": 1341,
@@ -22,7 +22,7 @@
   {
    "sent_utc": "2026-12-01T15:52",
    "slug": "unknown",
-   "caption_start": "Would YOU open the last door? \ud83e\udd14\ud83d\udeaa\nBe honest \ud83d\udc47 (Part 2 coming ",
+   "caption_start": "Would YOU open the last door? 🤔🚪\nBe honest 👇 (Part 2 coming ",
    "duration_s": null,
    "format": "fiction (caption not matched to an older entry)",
    "kind": "reel",
@@ -57,7 +57,7 @@
   {
    "sent_utc": "2026-12-01T19:50",
    "slug": null,
-   "caption_start": "Part 3 , He's opened the door 100 times\u2026 so who's been comin",
+   "caption_start": "Part 3 , He's opened the door 100 times… so who's been comin",
    "duration_s": null,
    "views": 209,
    "reach": 172,
@@ -75,7 +75,7 @@
   {
    "sent_utc": "2026-12-01T22:11",
    "slug": null,
-   "caption_start": "Part-4....He's been driving this train for 100 years\u2026 and he",
+   "caption_start": "Part-4....He's been driving this train for 100 years… and he",
    "duration_s": null,
    "views": 182,
    "reach": 151,
@@ -93,7 +93,7 @@
   {
    "sent_utc": "2026-12-02T07:51",
    "slug": null,
-   "caption_start": "The FINAL part \ud83e\uddf6\ud83d\ude82 I never expected the tracks to be\u2026 THAT \ud83d\ude33 ",
+   "caption_start": "The FINAL part 🧶🚂 I never expected the tracks to be… THAT 😳 ",
    "duration_s": null,
    "views": 1395,
    "reach": 1126,
@@ -111,7 +111,7 @@
   {
    "sent_utc": "2026-12-02T09:22",
    "slug": null,
-   "caption_start": "In this town, everyone hums\u2026 except me \ud83e\udd10 Wait for the ending",
+   "caption_start": "In this town, everyone hums… except me 🤐 Wait for the ending",
    "duration_s": null,
    "views": 1424,
    "reach": 1155,
@@ -129,7 +129,7 @@
   {
    "sent_utc": "2026-12-02T14:20",
    "slug": null,
-   "caption_start": "Who was REALLY in the mirror? \ud83e\ude9e\ud83d\udc40 Explain the ending in the c",
+   "caption_start": "Who was REALLY in the mirror? 🪞👀 Explain the ending in the c",
    "duration_s": null,
    "views": 1351,
    "reach": 1093,
@@ -147,7 +147,7 @@
   {
    "sent_utc": "2026-12-02T14:20",
    "slug": "unknown",
-   "caption_start": "Who was REALLY in the mirror? \ud83e\ude9e\ud83d\udc40\nExplain the ending in the c",
+   "caption_start": "Who was REALLY in the mirror? 🪞👀\nExplain the ending in the c",
    "duration_s": null,
    "format": "fiction (caption not matched to an older entry)",
    "kind": "reel",
@@ -182,7 +182,7 @@
   {
    "sent_utc": "2026-12-03T07:32",
    "slug": null,
-   "caption_start": "In my house, the TV watches us... and it laughs \ud83d\udcfa Watch till",
+   "caption_start": "In my house, the TV watches us... and it laughs 📺 Watch till",
    "duration_s": 91.867,
    "views": 1667,
    "reach": 1242,
@@ -1112,10 +1112,10 @@
    "slug": "2026-12-21_ishango_bone",
    "caption_start": "This bone is nearly 20,000 years old. It has 168 n",
    "duration_s": 58.7,
-   "views": 135,
-   "reach": 119,
-   "avg_watch_s": 21.03,
-   "completion_pct": 35.8,
+   "views": 150,
+   "reach": 134,
+   "avg_watch_s": 21.17,
+   "completion_pct": 36.1,
    "likes": 1,
    "saves": 0,
    "shares": 0,
@@ -1128,17 +1128,45 @@
   {
    "sent_utc": "2026-12-22T07:04",
    "slug": "2026-12-21_ishango_bone",
-   "views": null,
-   "reach": null,
+   "views": 0,
+   "reach": 0,
    "avg_watch_s": null,
-   "likes": null,
-   "saves": null,
-   "shares": null,
-   "comments": null,
+   "likes": 0,
+   "saves": 0,
+   "shares": 0,
+   "comments": 0,
    "format": "case_files_carousel",
    "kind": "carousel",
+   "fan_score": 0,
+   "drop_line": "carousel: 0 views"
+  },
+  {
+   "sent_utc": "2026-12-22T13:03",
+   "slug": "2026-12-22_andree_balloon",
+   "caption_start": "This film lay in Arctic ice for 33 years, and some",
+   "duration_s": 54.1,
+   "views": 144,
+   "reach": 129,
+   "avg_watch_s": 16.99,
+   "completion_pct": 31.4,
+   "likes": 1,
+   "saves": 0,
+   "shares": 0,
+   "comments": 0,
+   "format": "case_files_v3",
+   "kind": "reel",
+   "fan_score": 0.0,
+   "drop_line": "e2 'The photos show the wreck... their camp... and nearly three months on the ice.' (15.5-19.8 s)"
+  },
+  {
+   "sent_utc": null,
+   "slug": "2026-12-22_andree_balloon",
+   "format": "case_files_carousel",
+   "kind": "carousel",
+   "views": null,
+   "reach": null,
    "fan_score": null,
-   "drop_line": "metrics lag (sent after last refresh)"
+   "drop_line": "NOT POSTED: Buffer error 'Instagram flagged this post as potential spam' (due 23 Dec 12:30 IST)"
   }
  ]
 }

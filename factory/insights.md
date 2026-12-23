@@ -1,3 +1,26 @@
+# LAST REELS DIAGNOSIS (2026-12-23, Wednesday run · Buffer metrics as of 2026-12-23 01:10 UTC)
+| reel (sent UTC) | views | reach | avg watch | completion | saves/shares/comments | fan_score | drop_line |
+|---|---|---|---|---|---|---|---|
+| Andree carousel (due 23 Dec 07:00) | - | - | - | - | - | - | **NOT POSTED: Buffer error "Instagram flagged this post as potential spam"** |
+| Andree #061 (22 Dec 13:03, 54.1 s, ~12 h of data) | 144 | 129 | **17.0 s** | 31 % | 0/0/0 (1 like) | 0 | **e2 "The photos show the wreck... their camp... and nearly three months on the ice."** (15.5-19.8 s) |
+| Ishango carousel (22 Dec 07:04) | 0 | 0 | - | - | 0/0/0 | 0 | carousels: 0 views on all six |
+| Ishango #060 (21 Dec 13:03, 58.7 s) | 150 | 134 | 21.2 s | 36 % | 0/0/0 (1 like) | 0 | e2 number list (19.6-23.6 s) |
+| Bloop #059 (20 Dec 13:01, 58 s) | 110 | 100 | 17.0 s | 29 % | 0/0/0 | 0 | e2 comparison line (15.9-21.5 s) |
+| Christie #058 (19 Dec 13:01, 58 s) | 105 | 99 | 7.9 s | 14 % | 0/0/0 | 0 | h2 date-led line (4.3-10.5 s) |
+| Lycurgus Cup #057 (18 Dec 13:02, 53 s) | 124 | 114 | 15.2 s | 28 % | 0/0/0 | 0 | e1 descriptive line (12.3-16.7 s) |
+Case Files median (44 reels with views): ~110 views, ~21 s avg watch, fan_score 0.
+**Diagnosis:** Andree reached 144 views (above median, 2nd-best v3 after Ishango's updated 150) but held only 17.0 s: viewers left at e2 (15.5-19.8 s),
+a RECAP/LIST line ("the wreck... their camp... three months") that showed things instead of adding a new strange fact, sitting just before the re-hook
+(20.3 s). Every v3 reel now loses people in the same 15-21 s window, always on the line right BEFORE the re-hook. Distribution is steady (105-150 views)
+since one-a-day at 18:30; engagement still ~1 like per reel, 0 comments. NEW: the Andree carousel was refused by Instagram as "potential spam"
+(6 carousels with 0 views, now one flagged): carousels are a liability.
+**Fixes applied to #062 Barisal Guns (23 Dec):** (1) the line before the re-hook is a new sensory detail ("loudest when all was silent"), not a recap;
+no list lines anywhere; (2) the re-hook (19.2 s) is paid off at 21.7 s by a CHANGE of voice (bm_george witness quote) + a boom on the sound track,
+so 15-25 s has the most sound and picture change in the reel; (3) shorter: voice 45.6 s, reel 54.8 s; (4) SOUND case (UVB-76 pattern) with a boom
+from frame 1 and the object (a telescope aimed at an empty sea, an expanding ring on the water) in frame 1; (5) ask = SEA or EARTH?
+**Rule added:** the line right before the re-hook must be the strangest NEW detail so far (never a recap); carousel: make it, but if Buffer/Instagram
+flags it again, stop carousels until the owner decides (they have had 0 views in 7 tries).
+
 # LAST REELS DIAGNOSIS (2026-12-22, Tuesday run · Buffer metrics as of 2026-12-22 02:10 UTC)
 | reel (sent UTC) | views | reach | avg watch | completion | saves/shares/comments | fan_score | drop_line |
 |---|---|---|---|---|---|---|---|

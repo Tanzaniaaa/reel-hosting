@@ -1,0 +1,13 @@
+h1|bm_lewis|1.05|Eighty years of booms like cannon fire... and never a gun.
+c1|bm_lewis|1.05|In Bengal's delta, they became known as the Barisal guns.
+e1|bm_lewis|1.05|British officials suspected ships firing out at sea. Investigations found none.
+e2|bm_lewis|1.05|One witness said they came in calm weather... loudest when all was silent.
+r1|bm_lewis|1.05|And he noticed something stranger.
+p1|bm_george|0.9|Never near... always distant.
+p2|bm_lewis|1.05|And apparently always from the south... toward the sea.
+p3|bm_lewis|1.05|The poet Sufia Kamal recalled they were last heard in the early nineteen fifties.
+p4|bm_lewis|1.05|Similar booms are reported off Belgium... and at New York's Finger Lakes.
+t1|bm_lewis|1.05|Theory one: the sound of waves, broken up by the landscape.
+t2|bm_lewis|1.05|Theory two: something in the earth itself, like small, shallow quakes.
+f1|bm_lewis|1.05|Neither has ever been proven.
+f2|bm_lewis|1.05|So was it the sea... or the earth?

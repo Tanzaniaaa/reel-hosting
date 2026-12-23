@@ -78,7 +78,7 @@ Cases marked ⚠ need extra care (named people, families, recent events): keep t
 48. [USED 2026-12-16 #049; 1878 gazetteer: uninhabited since 1783 famine; Someshwar temple still in worship] Bhangarh Fort · Rajasthan, India → India's "most haunted" fort with a sunset rule (official ASI signboard) → LEGEND; tell the real history + the legend, labelled.
 49. [USED 2026-12-12 #033] Kuldhara · Rajasthan, India → a village abandoned overnight in the 1800s → reasons debated (legend of a curse vs. water/taxes).
 93. [USED 2026-12-14 #041] The Lincolnshire Poacher · numbers station (Cyprus/UK) → a folk tune then a voice reading numbers, for decades → widely attributed to MI6; never officially confirmed.
-94. The Barisal Guns · Bengal (India/Bangladesh) → booming sounds over the delta, recorded since the 1800s → unexplained ("skyquakes").
+94. [USED 2026-12-23 #062; Nature 53:197 witness (Scott) was inland on the Brahmaputra; last heard early 1950s per Sufia Kamal] The Barisal Guns · Bengal (India/Bangladesh) → booming sounds over the delta, recorded since the 1800s → unexplained ("skyquakes").
 95. Polybius · Portland, USA · 1981 → an arcade game said to cause nightmares → no evidence it existed: "the story that wasn't".
 96. [USED 2026-12-17 #053; PLOS ONE 2014: 15 GPS look-alike rocks, 60+ moved 20 Dec 2013, ice 3-6 mm; Lorenz: rarer since 1970s (theory)] The sailing stones · Death Valley, USA → rocks that move and leave tracks → SOLVED 2014 (thin ice sheets + wind); a "solved" episode.
 97. [USED 2026-12-15 #045; ONR sheet: officers reprinted 25 copies vs Varo 127 (Wikipedia) - label it] The Philadelphia Experiment · USA · 1943 → a warship said to turn invisible → US Navy: never happened; LEGEND, trace the letters that started it.

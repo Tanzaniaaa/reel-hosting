@@ -1802,5 +1802,31 @@
   ],
   "duration_s": 54.1,
   "file": "reels/2026-12-22_andree_balloon.mp4"
+ },
+ {
+  "date": "2026-12-23",
+  "slot": "18:30",
+  "slug": "barisal_guns",
+  "case_no": 62,
+  "title": "The Barisal Guns: 80 years of booms like cannon fire, no gun ever found",
+  "country": "Bangladesh / India (Bengal, Ganges-Brahmaputra delta)",
+  "category": "scientific / sound mystery (skyquake)",
+  "status": "unsolved",
+  "hook": "Eighty years of booms like cannon fire... and never a gun.",
+  "final_question": "So was it the sea... or the earth? (SEA or EARTH?)",
+  "theories": [
+   "waves broken up by local topography (most common; never proven)",
+   "geological: small shallow quakes (proposed; disputed, Schurr 1899)"
+  ],
+  "sources": [
+   "https://www.nature.com/articles/053197a0.pdf",
+   "https://nature.com/articles/061127c0.pdf",
+   "https://thedailystar.net/node/1534687",
+   "https://thefinancialexpress.com.bd/home/barisal-guns-a-150-year-old-mystery-1669543767",
+   "https://www.usgs.gov/programs/earthquake-hazards/earthquake-booms-seneca-guns-and-other-sounds",
+   "https://en.wikipedia.org/wiki/Barisal_guns"
+  ],
+  "duration_s": 54.8,
+  "file": "reels/2026-12-23_barisal_guns.mp4"
  }
 ]
