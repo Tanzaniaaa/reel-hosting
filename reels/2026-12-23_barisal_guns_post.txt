@@ -20,3 +20,7 @@ https://thedailystar.net/node/1534687
 https://thefinancialexpress.com.bd/home/barisal-guns-a-150-year-old-mystery-1669543767
 https://www.usgs.gov/programs/earthquake-hazards/earthquake-booms-seneca-guns-and-other-sounds
 https://en.wikipedia.org/wiki/Barisal_guns
+
+BUFFER
+reel post 6b2bae06e6c8c01e3aa158b1 (scheduled 2026-12-23 18:30 IST)
+carousel post 6b2bae1217fd51e0afd6362c (scheduled 2026-12-24 12:30 IST; source names instead of URLs in its caption, to lower the spam-flag risk)
